@@ -85,11 +85,19 @@ function selectRows(skipType = false) {
 // 신규(NEW)와 내용이 바뀐 공고를 목록 맨 위로 올린다. 그 안에서는 기존 정렬을 따른다.
 function freshRank(p) { return newIds.has(identity(p)) ? 0 : p.changeType === 'updated' ? 1 : 2; }
 // 근무지역은 원문 표기를 먼저, 기관 소재지(조사값)는 조사일·출처 링크와 함께 보여 준다. 미검증 값은 그렇게 표시한다.
+const ICON = {
+  open: '<path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>',
+  star: '<path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/>',
+  hide: '<path d="M10.733 5.076a10.744 10.744 0 0 1 11.205 6.575 1 1 0 0 1 0 .696 10.747 10.747 0 0 1-1.444 2.49"/><path d="M14.084 14.158a3 3 0 0 1-4.242-4.242"/><path d="M17.479 17.499a10.75 10.75 0 0 1-15.417-5.151 1 1 0 0 1 0-.696 10.75 10.75 0 0 1 4.446-5.143"/><path d="m2 2 20 20"/>',
+  restore: '<path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/>',
+  alert: '<circle cx="12" cy="12" r="10"/><line x1="12" x2="12" y1="8" y2="12"/><line x1="12" x2="12.01" y1="16" y2="16"/>',
+};
+const icon = name => `<svg class="icon" viewBox="0 0 24 24" aria-hidden="true">${ICON[name]}</svg>`;
 function locationHtml(p) {
   const l = p.workLocation;
   if (!l) return '';
   const url = l.sourceUrl ? safeUrl(l.sourceUrl) : '';
-  const src = url ? ` <a href="${esc(url)}" target="_blank" rel="noopener noreferrer">기관 사이트 ↗</a>` : '';
+  const src = url ? ` <a href="${esc(url)}" target="_blank" rel="noopener noreferrer">기관 사이트</a>` : '';
   const when = l.checkedAt && l.institutionArea ? ` <small>(조사 ${esc(l.checkedAt)})</small>` : '';
   return `${esc(l.text)}${when}${src}`;
 }
@@ -123,9 +131,9 @@ function card(p) {
   const period = support ? '접수기간 확인 전' : deadline ? `접수 ${esc(p.applicationStartAt || '시작일 미확인')} ~ ${esc(deadline)}` : '접수 마감일 미확인';
   const activity = p.programStartAt ? ` · 활동 ${esc(p.programStartAt)} ~ ${esc(p.programEndAt || '종료일 미확인')}` : '';
   const row = (label, value) => value ? `<dt>${label}</dt><dd>${value}</dd>` : '';
-  const links = (p.informationLinks || []).filter(l => safeUrl(l.url)).map(l => `<a href="${esc(safeUrl(l.url))}" target="_blank" rel="noopener noreferrer">${esc(l.label)} ↗</a>`).join(' · ');
-  el.innerHTML = `<div class="posting-body"><div class="posting-title"><span class="kind-badge">${esc(badge)}</span> ${esc(p.title)} ${newIds.has(identity(p)) ? '<span class="posting-new">NEW</span>' : p.changeType === 'updated' ? '<span class="posting-new posting-updated">변경</span>' : ''}</div>
-    <div class="schedule-summary"><span class="posting-org-inline">${esc(p.organization || p.siteName)}</span> · ${period}${activity}${warnings.length ? ' <span class="warning-mark" title="보고서에 확인할 내용이 있습니다">⚠</span>' : ''}</div>
+  const links = (p.informationLinks || []).filter(l => safeUrl(l.url)).map(l => `<a href="${esc(safeUrl(l.url))}" target="_blank" rel="noopener noreferrer">${esc(l.label)}</a>`).join(' · ');
+  el.innerHTML = `<div class="posting-body"><div class="posting-title"><span class="kind-badge">${esc(badge)}</span> ${esc(p.title)} ${newIds.has(identity(p)) ? '<span class="posting-new">신규</span>' : p.changeType === 'updated' ? '<span class="posting-new posting-updated">변경</span>' : ''}</div>
+    <div class="schedule-summary"><span class="posting-org-inline">${esc(p.organization || p.siteName)}</span> · ${period}${activity}${warnings.length ? ` <span class="warning-mark" title="보고서에 확인할 내용이 있습니다" aria-label="보고서에 확인할 내용 있음">${icon('alert')}</span>` : ''}</div>
     <div class="posting-report" hidden><dl>
       ${row('근무·기관 위치', locationHtml(p))}
       ${row('수집처', `${esc(p.siteName)}${p.region ? ` · ${esc(p.region)}` : ''}`)}
@@ -138,9 +146,9 @@ function card(p) {
       ${row('일정 근거', `<ul>${dates.map(e => `<li>${esc(e.date)} ${esc(e.label)}${e.evidence ? ` — ${esc(e.evidence)}` : ''}</li>`).join('') || '<li>등록일 외 확인된 일정 없음</li>'}</ul>`)}
     </dl>${warnings.map(w => `<div class="warning">${esc(w)}</div>`).join('')}<p class="posting-note">적합도 ${p.fitScore ?? '-'}점은 정렬 보조값이며 지원자격을 보장하지 않습니다.</p></div></div>
     <div class="posting-actions"><div class="icon-actions">
-      <button class="source-btn icon-btn" title="원문 열기" aria-label="${esc(p.title)} 원문 열기">↗</button>
-      <button class="fav-btn icon-btn ${fav ? 'active' : ''}" title="${fav ? '즐겨찾기 해제' : '즐겨찾기'}" aria-pressed="${fav}" aria-label="${esc(p.title)} 즐겨찾기 ${fav ? '해제' : '추가'}">${fav ? '★' : '☆'}</button>
-      <button class="posting-hide-btn icon-btn" title="${isHidden(p) ? '복원' : '숨기기'}" aria-label="${esc(p.title)} ${isHidden(p) ? '복원' : '숨기기'}">${isHidden(p) ? '↺' : '✕'}</button>
+      <button class="source-btn icon-btn" title="원문 열기" aria-label="${esc(p.title)} 원문 열기">${icon('open')}</button>
+      <button class="fav-btn icon-btn ${fav ? 'active' : ''}" title="${fav ? '즐겨찾기 해제' : '즐겨찾기'}" aria-pressed="${fav}" aria-label="${esc(p.title)} 즐겨찾기 ${fav ? '해제' : '추가'}">${icon('star')}</button>
+      <button class="posting-hide-btn icon-btn" title="${isHidden(p) ? '복원' : '숨기기'}" aria-label="${esc(p.title)} ${isHidden(p) ? '복원' : '숨기기'}">${icon(isHidden(p) ? 'restore' : 'hide')}</button>
     </div><button class="report-btn" aria-expanded="false">보고서</button></div>`;
   el.querySelector('.source-btn').onclick = () => openSource(p);
   el.querySelector('.fav-btn').onclick = () => toggleFavorite(p);
@@ -171,7 +179,7 @@ function sourceBadge(id) {
   if (!source) return '';
   const issue = health.find(h => h.siteId === id);
   const coverage = source.coverage || (issue?.status === 'PARTIAL' ? 'partial' : source.error ? 'failed' : 'full');
-  return coverage === 'partial' ? ' ⚠ 부분 확인' : coverage === 'unvisited' ? ' ⚠ 미방문' : coverage === 'failed' || source.error ? ' ⚠ 수집 실패' : '';
+  return coverage === 'partial' ? ['partial', '부분 확인'] : coverage === 'unvisited' ? ['unvisited', '미방문'] : coverage === 'failed' || source.error ? ['failed', '수집 실패'] : '';
 }
 function collectionWarnings() {
   const relevant = relevantSources(sources, mode, activeSite, type);
@@ -200,9 +208,11 @@ function renderExclusions() {
 function render() {
   const scheduler = mode === 'scheduler';
   $('page-title').textContent = { job: '문화기관 채용공고', experience: '직무경험·취업지원', favorites: '즐겨찾기', scheduler: '즐겨찾기 스케줄러' }[mode];
-  $('page-subtitle').textContent = mode === 'experience' ? '인턴 · 일경험 · 교육 · 상담 · 비용지원 — 자원봉사는 별도 선택' : '제외 키워드 우선 · 지원요건 별도 확인 · 접수 및 활동 일정 보존';
+  $('page-subtitle').textContent = mode === 'experience' ? '인턴, 일경험, 교육, 상담, 비용지원 공고를 모읍니다. 자원봉사는 경험 유형에서 따로 고릅니다' : '서울·경기 박물관과 문화재단 공고를 매일 모아 마감과 지원요건을 함께 보여줍니다';
   $('flip-btn').textContent = mode === 'experience' ? '채용공고' : '직무경험';
-  $('favorites-btn').textContent = `즐겨찾기 (${Object.keys(favorites.records).length})`;
+  $('favorites-btn').textContent = `즐겨찾기 ${Object.keys(favorites.records).length}`;
+  $('favorites-btn').setAttribute('aria-pressed', String(mode === 'favorites'));
+  $('scheduler-btn').setAttribute('aria-pressed', String(mode === 'scheduler'));
   document.querySelector('.controls').hidden = scheduler;
   document.querySelector('.site-nav-wrap').hidden = scheduler;
   $('main-content').hidden = scheduler;
@@ -232,9 +242,9 @@ function render() {
   const navSources = relevantSources(sources, mode, '', mode === 'experience' ? type : 'all');
   for (const [id, name] of new Map([...baseRows().map(p => [p.siteId, p.siteName]), ...navSources.filter(r => r.error).map(r => [r.site.id, r.site.name])])) {
     const wrap = document.createElement('span'); wrap.className = 'source-nav-item';
-    const b = document.createElement('button'); b.className = `site-tag${activeSite === id ? ' active' : ''}`; b.textContent = `${name} (${baseRows().filter(p => p.siteId === id).length})${sourceBadge(id)}`; b.onclick = () => { activeSite = activeSite === id ? '' : id; render(); }; wrap.append(b);
+    const b = document.createElement('button'); b.className = `site-tag${activeSite === id ? ' active' : ''}`; const state = sourceBadge(id); b.innerHTML = `${esc(name)} <span class="count">${baseRows().filter(p => p.siteId === id).length}</span>${state ? ` <span class="src-state ${state[0]}"${state[0] === 'partial' ? ' title="목록 일부만 확인"' : ''}><span class="${state[0] === 'partial' ? 'sr-only' : ''}">${state[1]}</span></span>` : ''}`; b.setAttribute('aria-pressed', String(activeSite === id)); b.onclick = () => { activeSite = activeSite === id ? '' : id; render(); }; wrap.append(b);
     const url = safeUrl(sources.find(r => r.site.id === id)?.site.url);
-    if (url) { const a = document.createElement('a'); a.href = url; a.target = '_blank'; a.rel = 'noopener noreferrer'; a.textContent = '↗'; a.title = `${name} 원본 사이트`; wrap.append(a); }
+    if (url) { const a = document.createElement('a'); a.href = url; a.target = '_blank'; a.rel = 'noopener noreferrer'; a.innerHTML = icon('open'); a.title = `${name} 원본 사이트`; a.setAttribute('aria-label', `${name} 원본 사이트 열기`); wrap.append(a); }
     $('site-nav').append(wrap);
   }
   $('site-nav-toggle').style.display = $('site-nav').scrollHeight > 40 ? 'inline-flex' : 'none';
@@ -268,7 +278,7 @@ function renderCalendar() {
     if (daily.length > 3) { const more = document.createElement('details'); more.innerHTML = `<summary>+${daily.length - 3}건 모두 보기</summary>`; daily.slice(3).forEach(e => more.append(eventButton(e))); cell.append(more); }
   }
   const upcoming = events.filter(e => e.date >= today), agenda = $('upcoming-agenda');
-  agenda.innerHTML = '<h3>다가오는 일정 (월에 관계없이)</h3>';
+  agenda.innerHTML = '<h3>다가오는 일정</h3>';
   for (const e of upcoming) { const line = document.createElement('div'); line.className = 'agenda-line'; const date = document.createElement('span'); date.textContent = e.date; line.append(date, eventButton(e)); if (e.record.missingFromLatest || e.record.retainedDates) line.append(document.createTextNode(' · 이전 확인값 / 원문 재확인')); agenda.append(line); }
   if (!upcoming.length) agenda.append(document.createTextNode('확인된 향후 일정이 없습니다. 등록일을 대신 표시하지 않습니다.'));
   const undated = Object.values(favorites.records).filter(r => !scheduleOf(r.posting).length);
@@ -306,7 +316,7 @@ $('exclusion-export').onclick = () => {
   const a = document.createElement('a'); a.href = url; a.download = `work-finder-exclusions-${todayKST()}.json`; a.click(); setTimeout(() => URL.revokeObjectURL(url), 1000);
   message(`${payload.rules.length}개 규칙을 내보냈습니다. 서버 수집 반영은 파일 가져오기와 커밋·푸시 후 적용됩니다.`);
 };
-$('site-nav-toggle').onclick = () => { $('site-nav').classList.toggle('expanded'); };
+$('site-nav-toggle').onclick = () => { const open = $('site-nav').classList.toggle('expanded'); $('site-nav-toggle').setAttribute('aria-expanded', String(open)); $('site-nav-toggle').querySelector('.toggle-text').textContent = open ? '기관 접기' : '기관 더보기'; };
 $('cal-prev').onclick = () => { calDate.setMonth(calDate.getMonth() - 1, 1); renderCalendar(); };
 $('cal-next').onclick = () => { calDate.setMonth(calDate.getMonth() + 1, 1); renderCalendar(); };
 $('show-posted').onchange = e => { includePosted = e.target.checked; renderCalendar(); };
