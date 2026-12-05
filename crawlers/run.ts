@@ -55,7 +55,6 @@ import * as efac from './sites/efac';
 import * as nowonarts from './sites/nowonarts';
 import * as idfac from './sites/idfac';
 import * as snart from './sites/snart';
-import * as ansanart from './sites/ansanart';
 import * as gunpocf from './sites/gunpocf';
 import * as nyjcf from './sites/nyjcf';
 import * as gcart from './sites/gcart';
@@ -121,7 +120,6 @@ const sites: [SiteConfig, SiteScraper][] = [
   [idfac.config, idfac.scrape],
   // 경기 시군 문화재단
   [snart.config, snart.scrape],
-  [ansanart.config, ansanart.scrape],
   [gunpocf.config, gunpocf.scrape],
   [nyjcf.config, nyjcf.scrape],
   [gcart.config, gcart.scrape],
