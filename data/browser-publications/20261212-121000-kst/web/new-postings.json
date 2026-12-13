@@ -1,0 +1,3401 @@
+[
+  {
+    "regDate": "2026-12-07",
+    "postedAt": null,
+    "deadlineDate": null,
+    "url": null,
+    "title": "국립한글박물관 기간제 근로자(교육 프로그램) 채용 공고",
+    "organization": "국립한글박물관",
+    "postingType": "job",
+    "scheduleEvents": [
+      {
+        "type": "posted",
+        "date": "2026-12-07",
+        "source": "list",
+        "evidence": "국립한글박물관 기간제 근로자(교육 프로그램) 채용 공고 2026-12-07",
+        "precision": "exact",
+        "confidence": 1
+      }
+    ],
+    "retainedSchedule": false,
+    "canonicalUrl": null,
+    "applicationStartAt": null,
+    "applicationEndAt": null,
+    "stableId": "hangeul:composite:c7e081992ec43d73536e",
+    "lifecycleStatus": "fresh",
+    "fitScore": 33,
+    "fitBreakdown": {
+      "roleField": 13,
+      "gapFill": 0,
+      "eligibility": 10,
+      "location": 7,
+      "quality": 3
+    },
+    "fitReasons": [
+      "직무·분야: 박물관",
+      "목록만으로 지원요건을 확인할 수 없음"
+    ],
+    "urgencyScore": 40,
+    "eligibilityStatus": "unknown",
+    "eligibilityReasons": [
+      "목록만으로 지원요건을 확인할 수 없음"
+    ],
+    "relevanceTier": "target",
+    "relevanceReasons": [
+      "목표 직무·분야: 박물관"
+    ],
+    "userVisible": true,
+    "workLocation": {
+      "status": "known",
+      "text": "기관 소재지 서울 용산구 서빙고로 139",
+      "institutionArea": "서울 용산구",
+      "institutionVerified": true,
+      "sourceUrl": "https://www.hangeul.go.kr/",
+      "checkedAt": "2026-12-05",
+      "institutionAddress": "서울 용산구 서빙고로 139"
+    },
+    "verificationStatus": "current",
+    "lastConfirmedAt": "2026-12-12T03:10:20Z",
+    "siteId": "hangeul",
+    "siteName": "국립한글박물관",
+    "changeType": "new"
+  },
+  {
+    "regDate": "2026-12-10",
+    "postedAt": null,
+    "deadlineDate": null,
+    "url": "https://ngcm.ggcf.kr/boards/news/articles/637",
+    "title": "2027년 경기북부(연천, 동두천) 뮤지엄 초단시간 근로자 채용",
+    "organization": "경기북부어린이박물관",
+    "postingType": "job",
+    "scheduleEvents": [
+      {
+        "type": "posted",
+        "date": "2026-12-10",
+        "source": "list",
+        "evidence": "2027년 경기북부(연천, 동두천) 뮤지엄 초단시간 근로자 채용 2026-12-10",
+        "precision": "exact",
+        "confidence": 1
+      }
+    ],
+    "retainedSchedule": false,
+    "canonicalUrl": "https://ngcm.ggcf.kr/boards/news/articles/637",
+    "applicationStartAt": null,
+    "applicationEndAt": null,
+    "stableId": "ngcm:url:f16fe4411456d8764c45",
+    "lifecycleStatus": "fresh",
+    "fitScore": 35,
+    "fitBreakdown": {
+      "roleField": 10,
+      "gapFill": 0,
+      "eligibility": 10,
+      "location": 12,
+      "quality": 3
+    },
+    "fitReasons": [
+      "직무·분야: 박물관",
+      "목록만으로 지원요건을 확인할 수 없음"
+    ],
+    "urgencyScore": 40,
+    "eligibilityStatus": "unknown",
+    "eligibilityReasons": [
+      "목록만으로 지원요건을 확인할 수 없음"
+    ],
+    "relevanceTier": "adjacent",
+    "relevanceReasons": [
+      "문화기관 공고: 박물관"
+    ],
+    "userVisible": true,
+    "workLocation": {
+      "status": "known",
+      "text": "기관 소재지 경기 동두천시 평화로 2910번길 46",
+      "institutionArea": "경기 동두천시",
+      "institutionVerified": true,
+      "sourceUrl": "https://ngcm.ggcf.kr/",
+      "checkedAt": "2026-12-05",
+      "institutionAddress": "경기 동두천시 평화로 2910번길 46"
+    },
+    "verificationStatus": "current",
+    "lastConfirmedAt": "2026-12-12T03:11:46Z",
+    "siteId": "ngcm",
+    "siteName": "경기북부어린이박물관",
+    "changeType": "new"
+  },
+  {
+    "regDate": "2026-12-10",
+    "postedAt": null,
+    "deadlineDate": null,
+    "url": "https://www.ggcf.kr/boards/bulletinBoards/articles/21765",
+    "title": "2027년 경기북부(연천, 동두천) 뮤지엄 초단시간 근로자 채용",
+    "organization": "경기문화재단",
+    "status": "진행",
+    "postingType": "job",
+    "scheduleEvents": [
+      {
+        "type": "posted",
+        "date": "2026-12-10",
+        "source": "list",
+        "evidence": "2027년 경기북부(연천, 동두천) 뮤지엄 초단시간 근로자 채용 2026-12-10 진행",
+        "precision": "exact",
+        "confidence": 1
+      }
+    ],
+    "retainedSchedule": false,
+    "canonicalUrl": "https://www.ggcf.kr/boards/bulletinBoards/articles/21765",
+    "applicationStartAt": null,
+    "applicationEndAt": null,
+    "stableId": "ggcf:url:cf15fb21053e76620046",
+    "lifecycleStatus": "fresh",
+    "fitScore": 38,
+    "fitBreakdown": {
+      "roleField": 13,
+      "gapFill": 0,
+      "eligibility": 10,
+      "location": 12,
+      "quality": 3
+    },
+    "fitReasons": [
+      "직무·분야: 문화재",
+      "목록만으로 지원요건을 확인할 수 없음"
+    ],
+    "urgencyScore": 40,
+    "eligibilityStatus": "unknown",
+    "eligibilityReasons": [
+      "목록만으로 지원요건을 확인할 수 없음"
+    ],
+    "relevanceTier": "adjacent",
+    "relevanceReasons": [
+      "문화기관 공고: 문화재단"
+    ],
+    "userVisible": true,
+    "workLocation": {
+      "status": "known",
+      "text": "기관 소재지 경기 수원시 팔달구 인계로 178",
+      "institutionArea": "경기 수원시 팔달구",
+      "institutionVerified": true,
+      "sourceUrl": "https://www.ggcf.kr/",
+      "checkedAt": "2026-12-05",
+      "institutionAddress": "경기 수원시 팔달구 인계로 178"
+    },
+    "verificationStatus": "current",
+    "lastConfirmedAt": "2026-12-12T03:12:32Z",
+    "siteId": "ggcf",
+    "siteName": "경기문화재단",
+    "changeType": "new"
+  },
+  {
+    "regDate": "2026-12-10",
+    "postedAt": null,
+    "deadlineDate": null,
+    "url": "http://www.seochocf.or.kr/site/main/archive/post/2026-10%EC%B0%A8-%EC%84%9C%EC%B4%88%EB%AC%B8%ED%99%94%EC%9E%AC%EB%8B%A8-%EC%A7%81%EC%9B%90-%EC%B1%84%EC%9A%A9-%EA%B3%B5%EA%B3%A0",
+    "title": "2026-10차 서초문화재단 직원 채용 공고",
+    "organization": "서초문화재단",
+    "status": "진행중",
+    "postingType": "job",
+    "scheduleEvents": [
+      {
+        "type": "posted",
+        "date": "2026-12-10",
+        "source": "list",
+        "evidence": "2026-10차 서초문화재단 직원 채용 공고 2026-12-10 진행중",
+        "precision": "exact",
+        "confidence": 1
+      }
+    ],
+    "retainedSchedule": false,
+    "canonicalUrl": "http://www.seochocf.or.kr/site/main/archive/post/2026-10%EC%B0%A8-%EC%84%9C%EC%B4%88%EB%AC%B8%ED%99%94%EC%9E%AC%EB%8B%A8-%EC%A7%81%EC%9B%90-%EC%B1%84%EC%9A%A9-%EA%B3%B5%EA%B3%A0",
+    "applicationStartAt": null,
+    "applicationEndAt": null,
+    "stableId": "seocho-cf:url:c68400b627724dd2da8e",
+    "lifecycleStatus": "fresh",
+    "fitScore": 33,
+    "fitBreakdown": {
+      "roleField": 13,
+      "gapFill": 0,
+      "eligibility": 10,
+      "location": 7,
+      "quality": 3
+    },
+    "fitReasons": [
+      "직무·분야: 문화재",
+      "목록만으로 지원요건을 확인할 수 없음"
+    ],
+    "urgencyScore": 40,
+    "eligibilityStatus": "unknown",
+    "eligibilityReasons": [
+      "목록만으로 지원요건을 확인할 수 없음"
+    ],
+    "relevanceTier": "target",
+    "relevanceReasons": [
+      "목표 직무·분야: 문화재"
+    ],
+    "userVisible": true,
+    "workLocation": {
+      "status": "known",
+      "text": "기관 소재지 서울 서초구 사평대로 55",
+      "institutionArea": "서울 서초구",
+      "institutionVerified": true,
+      "sourceUrl": "http://www.seochocf.or.kr/",
+      "checkedAt": "2026-12-05",
+      "institutionAddress": "서울 서초구 사평대로 55"
+    },
+    "verificationStatus": "current",
+    "lastConfirmedAt": "2026-12-12T03:13:24Z",
+    "siteId": "seocho-cf",
+    "siteName": "서초문화재단",
+    "changeType": "reposted"
+  },
+  {
+    "regDate": "2026-12-11",
+    "postedAt": null,
+    "deadlineDate": null,
+    "url": "https://www.naruart.or.kr/community/recruit_view.php?idx=13317",
+    "title": "(재)광진문화재단 2027년도 제1회 직원 공개채용 공고",
+    "organization": "광진문화재단",
+    "postingType": "job",
+    "scheduleEvents": [
+      {
+        "type": "posted",
+        "date": "2026-12-11",
+        "source": "list",
+        "evidence": "(재)광진문화재단 2027년도 제1회 직원 공개채용 공고 2026-12-11",
+        "precision": "exact",
+        "confidence": 1
+      }
+    ],
+    "retainedSchedule": false,
+    "canonicalUrl": "https://www.naruart.or.kr/community/recruit_view.php?idx=13317",
+    "applicationStartAt": null,
+    "applicationEndAt": null,
+    "stableId": "naruart:url:77d4bb83cd9831265833",
+    "lifecycleStatus": "fresh",
+    "fitScore": 33,
+    "fitBreakdown": {
+      "roleField": 13,
+      "gapFill": 0,
+      "eligibility": 10,
+      "location": 7,
+      "quality": 3
+    },
+    "fitReasons": [
+      "직무·분야: 문화재",
+      "목록만으로 지원요건을 확인할 수 없음"
+    ],
+    "urgencyScore": 40,
+    "eligibilityStatus": "unknown",
+    "eligibilityReasons": [
+      "목록만으로 지원요건을 확인할 수 없음"
+    ],
+    "relevanceTier": "target",
+    "relevanceReasons": [
+      "목표 직무·분야: 문화재"
+    ],
+    "userVisible": true,
+    "workLocation": {
+      "status": "known",
+      "text": "기관 소재지 서울 광진구 능동로 76",
+      "institutionArea": "서울 광진구",
+      "institutionVerified": true,
+      "sourceUrl": "https://www.naruart.or.kr/",
+      "checkedAt": "2026-12-05",
+      "institutionAddress": "서울 광진구 능동로 76"
+    },
+    "verificationStatus": "current",
+    "lastConfirmedAt": "2026-12-12T03:13:25Z",
+    "siteId": "naruart",
+    "siteName": "광진문화재단",
+    "changeType": "new"
+  },
+  {
+    "regDate": "2026-12-11",
+    "postedAt": null,
+    "deadlineDate": "2026-12-21",
+    "url": "https://www.khs.go.kr/multiBbz/selectMultiBbzView.do?id=10121&no=34719&bbzId=newexam&pageIndex=1&pageUnit=10&strWhere=&searchWrd=&sdate=&edate=&mn=NS_01_06",
+    "title": "국가유산청 공무원 경력경쟁채용 공고",
+    "organization": "국가유산청",
+    "postingType": "job",
+    "applicationEndAt": "2026-12-21",
+    "scheduleEvents": [
+      {
+        "type": "posted",
+        "date": "2026-12-11",
+        "source": "list",
+        "evidence": "국가유산청 공무원 경력경쟁채용 공고 2026-12-11 ~2026-12-21",
+        "precision": "exact",
+        "confidence": 1
+      },
+      {
+        "type": "application_end",
+        "date": "2026-12-21",
+        "source": "list",
+        "evidence": "국가유산청 공무원 경력경쟁채용 공고 2026-12-11 ~2026-12-21",
+        "precision": "exact",
+        "confidence": 1
+      }
+    ],
+    "retainedSchedule": false,
+    "canonicalUrl": "https://www.khs.go.kr/multiBbz/selectMultiBbzView.do?id=10121&no=34719&bbzId=newexam&pageUnit=10&strWhere=&sdate=&edate=&mn=NS_01_06",
+    "applicationStartAt": null,
+    "stableId": "khs:url:8249c460252e771e3f1a",
+    "lifecycleStatus": "fresh",
+    "fitScore": 30,
+    "fitBreakdown": {
+      "roleField": 10,
+      "gapFill": 0,
+      "eligibility": 10,
+      "location": 7,
+      "quality": 3
+    },
+    "fitReasons": [
+      "직무·분야: 국가유산",
+      "목록만으로 지원요건을 확인할 수 없음"
+    ],
+    "urgencyScore": 50,
+    "eligibilityStatus": "unknown",
+    "eligibilityReasons": [
+      "목록만으로 지원요건을 확인할 수 없음"
+    ],
+    "relevanceTier": "target",
+    "relevanceReasons": [
+      "목표 직무·분야: 국가유산"
+    ],
+    "userVisible": true,
+    "workLocation": {
+      "status": "known",
+      "text": "기관 소재지 대전 서구 청사로 189",
+      "institutionArea": "대전 서구",
+      "institutionVerified": true,
+      "sourceUrl": "https://www.khs.go.kr/",
+      "checkedAt": "2026-12-05",
+      "institutionAddress": "대전 서구 청사로 189"
+    },
+    "verificationStatus": "current",
+    "lastConfirmedAt": "2026-12-12T03:15:24Z",
+    "siteId": "khs",
+    "siteName": "국가유산청",
+    "changeType": "new"
+  },
+  {
+    "regDate": "2026-12-11",
+    "postedAt": null,
+    "deadlineDate": "2026-12-28",
+    "url": "https://www.seoul.go.kr/news/news_employ.do?bbsNo=166&nttNo=472059",
+    "title": "(정정공고) 2027년 서서울미술관 기간제근로자 채용 서류심사 합격자(정정) 발표 및 면접시험 계획 공고",
+    "organization": "서서울미술관",
+    "postingId": "472059",
+    "postingType": "job",
+    "applicationEndAt": "2026-12-28",
+    "scheduleEvents": [
+      {
+        "type": "posted",
+        "date": "2026-12-11",
+        "source": "list",
+        "evidence": "(정정공고) 2027년 서서울미술관 기간제근로자 채용 서류심사 합격자(정정) 발표 및 면접시험 계획 공고 2026-12-11 ~2026-12-28",
+        "precision": "exact",
+        "confidence": 1
+      },
+      {
+        "type": "application_end",
+        "date": "2026-12-28",
+        "source": "list",
+        "evidence": "(정정공고) 2027년 서서울미술관 기간제근로자 채용 서류심사 합격자(정정) 발표 및 면접시험 계획 공고 2026-12-11 ~2026-12-28",
+        "precision": "exact",
+        "confidence": 1
+      }
+    ],
+    "retainedSchedule": false,
+    "canonicalUrl": "https://www.seoul.go.kr/news/news_employ.do?bbsNo=166&nttNo=472059",
+    "applicationStartAt": null,
+    "stableId": "seoul:id:472059",
+    "lifecycleStatus": "fresh",
+    "fitScore": 35,
+    "fitBreakdown": {
+      "roleField": 10,
+      "gapFill": 0,
+      "eligibility": 10,
+      "location": 12,
+      "quality": 3
+    },
+    "fitReasons": [
+      "직무·분야: 미술관",
+      "목록만으로 지원요건을 확인할 수 없음"
+    ],
+    "urgencyScore": 20,
+    "eligibilityStatus": "unknown",
+    "eligibilityReasons": [
+      "목록만으로 지원요건을 확인할 수 없음"
+    ],
+    "relevanceTier": "target",
+    "relevanceReasons": [
+      "목표 직무·분야: 미술관"
+    ],
+    "userVisible": true,
+    "workLocation": {
+      "status": "partial",
+      "text": "근무지역 서울(기관명 표기)",
+      "workArea": "서울",
+      "workAreaBasis": "organization_text"
+    },
+    "verificationStatus": "current",
+    "lastConfirmedAt": "2026-12-12T03:16:05Z",
+    "siteId": "seoul",
+    "siteName": "서울특별시",
+    "changeType": "new"
+  },
+  {
+    "regDate": "2026-12-11",
+    "postedAt": null,
+    "deadlineDate": "2026-12-18",
+    "url": "https://kdp.aks.ac.kr/board/boardKorView?BRD_SN=7809&BRD_GRU_SN=6&itemId=%EC%B1%84%EC%9A%A9%EA%B3%B5%EA%B3%A0&pageUnit=20&pageIndex=1",
+    "title": "[한국정신문화재단] 27년 제1회 전문계약직 등 계약직(총 29명) 공개채용 공고(12.18 금)",
+    "organization": "한국정신문화재단",
+    "postingId": "7809",
+    "postingType": "job",
+    "applicationEndAt": "2026-12-18",
+    "scheduleEvents": [
+      {
+        "type": "posted",
+        "date": "2026-12-11",
+        "source": "list",
+        "evidence": "[한국정신문화재단] 27년 제1회 전문계약직 등 계약직(총 29명) 공개채용 공고(12.18 금) 2026-12-11 ~2026-12-18",
+        "precision": "exact",
+        "confidence": 1
+      },
+      {
+        "type": "application_end",
+        "date": "2026-12-18",
+        "source": "list",
+        "evidence": "[한국정신문화재단] 27년 제1회 전문계약직 등 계약직(총 29명) 공개채용 공고(12.18 금) 2026-12-11 ~2026-12-18",
+        "precision": "exact",
+        "confidence": 1
+      }
+    ],
+    "retainedSchedule": false,
+    "canonicalUrl": "https://kdp.aks.ac.kr/board/boardKorView?BRD_SN=7809&BRD_GRU_SN=6&itemId=%EC%B1%84%EC%9A%A9%EA%B3%B5%EA%B3%A0&pageUnit=20",
+    "applicationStartAt": null,
+    "stableId": "kdp-aks:id:7809",
+    "lifecycleStatus": "fresh",
+    "fitScore": 33,
+    "fitBreakdown": {
+      "roleField": 13,
+      "gapFill": 0,
+      "eligibility": 10,
+      "location": 7,
+      "quality": 3
+    },
+    "fitReasons": [
+      "직무·분야: 문화재",
+      "목록만으로 지원요건을 확인할 수 없음"
+    ],
+    "urgencyScore": 75,
+    "eligibilityStatus": "unknown",
+    "eligibilityReasons": [
+      "목록만으로 지원요건을 확인할 수 없음"
+    ],
+    "relevanceTier": "target",
+    "relevanceReasons": [
+      "목표 직무·분야: 문화재"
+    ],
+    "userVisible": true,
+    "workLocation": {
+      "status": "unknown",
+      "text": "위치 미확인 — 원문에서 근무지를 확인하세요"
+    },
+    "verificationStatus": "current",
+    "lastConfirmedAt": "2026-12-12T03:16:10Z",
+    "siteId": "kdp-aks",
+    "siteName": "한국학중앙연구원",
+    "changeType": "new"
+  },
+  {
+    "regDate": "2026-12-11",
+    "postedAt": null,
+    "deadlineDate": "2026-12-13",
+    "url": "https://kdp.aks.ac.kr/board/boardKorView?BRD_SN=7800&BRD_GRU_SN=6&itemId=%EC%B1%84%EC%9A%A9%EA%B3%B5%EA%B3%A0&pageUnit=20&pageIndex=1",
+    "title": "[대구간송미술관] 신규직원(기간제) 채용 수정 공고(12.13 일)",
+    "organization": "대구간송미술관",
+    "postingId": "7800",
+    "postingType": "job",
+    "applicationEndAt": "2026-12-13",
+    "scheduleEvents": [
+      {
+        "type": "posted",
+        "date": "2026-12-11",
+        "source": "list",
+        "evidence": "[대구간송미술관] 신규직원(기간제) 채용 수정 공고(12.13 일) 2026-12-11 ~2026-12-13",
+        "precision": "exact",
+        "confidence": 1
+      },
+      {
+        "type": "application_end",
+        "date": "2026-12-13",
+        "source": "list",
+        "evidence": "[대구간송미술관] 신규직원(기간제) 채용 수정 공고(12.13 일) 2026-12-11 ~2026-12-13",
+        "precision": "exact",
+        "confidence": 1
+      }
+    ],
+    "retainedSchedule": false,
+    "canonicalUrl": "https://kdp.aks.ac.kr/board/boardKorView?BRD_SN=7800&BRD_GRU_SN=6&itemId=%EC%B1%84%EC%9A%A9%EA%B3%B5%EA%B3%A0&pageUnit=20",
+    "applicationStartAt": null,
+    "stableId": "kdp-aks:id:7800",
+    "lifecycleStatus": "fresh",
+    "fitScore": 30,
+    "fitBreakdown": {
+      "roleField": 10,
+      "gapFill": 0,
+      "eligibility": 10,
+      "location": 7,
+      "quality": 3
+    },
+    "fitReasons": [
+      "직무·분야: 미술관",
+      "목록만으로 지원요건을 확인할 수 없음"
+    ],
+    "urgencyScore": 100,
+    "eligibilityStatus": "unknown",
+    "eligibilityReasons": [
+      "목록만으로 지원요건을 확인할 수 없음"
+    ],
+    "relevanceTier": "target",
+    "relevanceReasons": [
+      "목표 직무·분야: 미술관"
+    ],
+    "userVisible": true,
+    "workLocation": {
+      "status": "known",
+      "text": "기관 소재지 서울 성북구 성북로 102-11",
+      "institutionArea": "서울 성북구",
+      "institutionVerified": true,
+      "sourceUrl": "https://kansong.org/seoul/index.do",
+      "checkedAt": "2026-12-05",
+      "institutionAddress": "서울 성북구 성북로 102-11"
+    },
+    "verificationStatus": "current",
+    "lastConfirmedAt": "2026-12-12T03:16:10Z",
+    "siteId": "kdp-aks",
+    "siteName": "한국학중앙연구원",
+    "changeType": "new"
+  },
+  {
+    "regDate": "2026-12-10",
+    "postedAt": null,
+    "deadlineDate": "2026-12-14",
+    "url": "https://kdp.aks.ac.kr/board/boardKorView?BRD_SN=7792&BRD_GRU_SN=6&itemId=%EC%B1%84%EC%9A%A9%EA%B3%B5%EA%B3%A0&pageUnit=20&pageIndex=1",
+    "title": "[농업박물관] 2027년 전남광주통합특별시 학예연구실 기간제 근로자 채용 공고(12.14 월)",
+    "organization": "농업박물관",
+    "postingId": "7792",
+    "postingType": "job",
+    "applicationEndAt": "2026-12-14",
+    "scheduleEvents": [
+      {
+        "type": "posted",
+        "date": "2026-12-10",
+        "source": "list",
+        "evidence": "[농업박물관] 2027년 전남광주통합특별시 학예연구실 기간제 근로자 채용 공고(12.14 월) 2026-12-10 ~2026-12-14",
+        "precision": "exact",
+        "confidence": 1
+      },
+      {
+        "type": "application_end",
+        "date": "2026-12-14",
+        "source": "list",
+        "evidence": "[농업박물관] 2027년 전남광주통합특별시 학예연구실 기간제 근로자 채용 공고(12.14 월) 2026-12-10 ~2026-12-14",
+        "precision": "exact",
+        "confidence": 1
+      }
+    ],
+    "retainedSchedule": false,
+    "canonicalUrl": "https://kdp.aks.ac.kr/board/boardKorView?BRD_SN=7792&BRD_GRU_SN=6&itemId=%EC%B1%84%EC%9A%A9%EA%B3%B5%EA%B3%A0&pageUnit=20",
+    "applicationStartAt": null,
+    "stableId": "kdp-aks:id:7792",
+    "lifecycleStatus": "fresh",
+    "fitScore": 43,
+    "fitBreakdown": {
+      "roleField": 23,
+      "gapFill": 0,
+      "eligibility": 10,
+      "location": 7,
+      "quality": 3
+    },
+    "fitReasons": [
+      "직무·분야: 학예, 박물관",
+      "목록만으로 지원요건을 확인할 수 없음"
+    ],
+    "urgencyScore": 100,
+    "eligibilityStatus": "unknown",
+    "eligibilityReasons": [
+      "목록만으로 지원요건을 확인할 수 없음"
+    ],
+    "relevanceTier": "target",
+    "relevanceReasons": [
+      "목표 직무·분야: 학예, 박물관"
+    ],
+    "userVisible": true,
+    "workLocation": {
+      "status": "unknown",
+      "text": "위치 미확인 — 원문에서 근무지를 확인하세요"
+    },
+    "verificationStatus": "current",
+    "lastConfirmedAt": "2026-12-12T03:16:10Z",
+    "siteId": "kdp-aks",
+    "siteName": "한국학중앙연구원",
+    "changeType": "new"
+  },
+  {
+    "regDate": "2026-12-10",
+    "postedAt": null,
+    "deadlineDate": "2026-12-18",
+    "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401730",
+    "title": "국립현대미술관 공무직 근로자(학예보조원/작품보존) 채용 공고",
+    "organization": "문화체육관광부 국립현대미술관",
+    "postingId": "401730",
+    "postingType": "job",
+    "applicationEndAt": "2026-12-18",
+    "scheduleEvents": [
+      {
+        "type": "posted",
+        "date": "2026-12-10",
+        "source": "list",
+        "evidence": "국립현대미술관 공무직 근로자(학예보조원/작품보존) 채용 공고 2026-12-10 ~2026-12-18",
+        "precision": "exact",
+        "confidence": 1
+      },
+      {
+        "type": "application_end",
+        "date": "2026-12-18",
+        "source": "list",
+        "evidence": "국립현대미술관 공무직 근로자(학예보조원/작품보존) 채용 공고 2026-12-10 ~2026-12-18",
+        "precision": "exact",
+        "confidence": 1
+      }
+    ],
+    "retainedSchedule": false,
+    "canonicalUrl": "https://www.gojobs.go.kr/apmView.do?empmnsn=401730",
+    "applicationStartAt": null,
+    "stableId": "gojobs:id:401730",
+    "lifecycleStatus": "fresh",
+    "fitScore": 58,
+    "fitBreakdown": {
+      "roleField": 23,
+      "gapFill": 7,
+      "eligibility": 18,
+      "location": 7,
+      "quality": 3
+    },
+    "fitReasons": [
+      "직무·분야: 학예, 미술관",
+      "보완 역량: 보존",
+      "신입·보조·인턴 등 지원 가능 신호"
+    ],
+    "urgencyScore": 75,
+    "eligibilityStatus": "likely_eligible",
+    "eligibilityReasons": [
+      "신입·보조·인턴 등 지원 가능 신호"
+    ],
+    "relevanceTier": "target",
+    "relevanceReasons": [
+      "목표 직무·분야: 학예, 미술관"
+    ],
+    "userVisible": true,
+    "workLocation": {
+      "status": "partial",
+      "text": "기관 소재지 서울 종로구 (시 단위·미검증)",
+      "institutionArea": "서울 종로구",
+      "institutionVerified": false,
+      "sourceUrl": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55566234",
+      "checkedAt": "2026-12-05"
+    },
+    "verificationStatus": "current",
+    "lastConfirmedAt": "2026-12-12T03:17:30Z",
+    "siteId": "gojobs",
+    "siteName": "나라일터",
+    "changeType": "new"
+  },
+  {
+    "regDate": "2026-12-07",
+    "postedAt": null,
+    "deadlineDate": null,
+    "url": "https://kccf.or.kr/bbs/detail.do?bbsId=N000000000000000000017&selMenuId=MK0030&nttId=B202612071012367237504",
+    "title": "화성문화원 직원 채용 공고(계약직/육아휴직 대체)",
+    "organization": "화성문화원",
+    "postingType": "job",
+    "scheduleEvents": [
+      {
+        "type": "posted",
+        "date": "2026-12-07",
+        "source": "list",
+        "evidence": "화성문화원 직원 채용 공고(계약직/육아휴직 대체) 2026-12-07",
+        "precision": "exact",
+        "confidence": 1
+      }
+    ],
+    "retainedSchedule": false,
+    "canonicalUrl": "https://kccf.or.kr/bbs/detail.do?bbsId=N000000000000000000017&selMenuId=MK0030&nttId=B202612071012367237504",
+    "applicationStartAt": null,
+    "applicationEndAt": null,
+    "stableId": "kccf:url:a8f8869a0ba82cd1cd53",
+    "lifecycleStatus": "fresh",
+    "fitScore": 23,
+    "fitBreakdown": {
+      "roleField": 3,
+      "gapFill": 0,
+      "eligibility": 10,
+      "location": 7,
+      "quality": 3
+    },
+    "fitReasons": [
+      "목록만으로 지원요건을 확인할 수 없음"
+    ],
+    "urgencyScore": 40,
+    "eligibilityStatus": "unknown",
+    "eligibilityReasons": [
+      "목록만으로 지원요건을 확인할 수 없음"
+    ],
+    "relevanceTier": "adjacent",
+    "relevanceReasons": [
+      "문화기관 공고: 문화원"
+    ],
+    "userVisible": true,
+    "workLocation": {
+      "status": "unknown",
+      "text": "위치 미확인 — 원문에서 근무지를 확인하세요"
+    },
+    "verificationStatus": "current",
+    "lastConfirmedAt": "2026-12-12T03:18:16Z",
+    "siteId": "kccf",
+    "siteName": "한국문화원연합회",
+    "changeType": "new"
+  },
+  {
+    "regDate": "2026-12-07",
+    "postedAt": null,
+    "deadlineDate": null,
+    "url": "https://museum.or.kr/job2/?mode=view&idx=7226",
+    "title": "New 건국대학교 박물관 교육사 채용공고",
+    "organization": "한국박물관협회",
+    "postingId": "7226",
+    "postingType": "job",
+    "scheduleEvents": [
+      {
+        "type": "posted",
+        "date": "2026-12-07",
+        "source": "list",
+        "evidence": "New 건국대학교 박물관 교육사 채용공고 2026-12-07",
+        "precision": "exact",
+        "confidence": 1
+      }
+    ],
+    "retainedSchedule": false,
+    "canonicalUrl": "https://museum.or.kr/job2/?mode=view&idx=7226",
+    "applicationStartAt": null,
+    "applicationEndAt": null,
+    "stableId": "museum-or-kr:id:7226",
+    "lifecycleStatus": "fresh",
+    "fitScore": 33,
+    "fitBreakdown": {
+      "roleField": 13,
+      "gapFill": 0,
+      "eligibility": 10,
+      "location": 7,
+      "quality": 3
+    },
+    "fitReasons": [
+      "직무·분야: 박물관",
+      "목록만으로 지원요건을 확인할 수 없음"
+    ],
+    "urgencyScore": 40,
+    "eligibilityStatus": "unknown",
+    "eligibilityReasons": [
+      "목록만으로 지원요건을 확인할 수 없음"
+    ],
+    "relevanceTier": "target",
+    "relevanceReasons": [
+      "목표 직무·분야: 박물관"
+    ],
+    "userVisible": true,
+    "workLocation": {
+      "status": "known",
+      "text": "기관 소재지 서울 용산구 서빙고로 137",
+      "institutionArea": "서울 용산구",
+      "institutionVerified": true,
+      "sourceUrl": "https://museum.or.kr/",
+      "checkedAt": "2026-12-05",
+      "institutionAddress": "서울 용산구 서빙고로 137"
+    },
+    "verificationStatus": "current",
+    "lastConfirmedAt": "2026-12-12T03:18:33Z",
+    "siteId": "museum-or-kr",
+    "siteName": "한국박물관협회",
+    "changeType": "new"
+  },
+  {
+    "regDate": "",
+    "postedAt": null,
+    "deadlineDate": "2026-12-21",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55820732",
+    "title": "[재단법인파주문화재단] 6차 직원 채용 공고(휴직대체 포함)",
+    "organization": "재단법인파주문화재단",
+    "postingId": "55820732",
+    "postingType": "job",
+    "applicationEndAt": "2026-12-21",
+    "scheduleEvents": [
+      {
+        "type": "application_end",
+        "date": "2026-12-21",
+        "source": "list",
+        "evidence": "[재단법인파주문화재단] 6차 직원 채용 공고(휴직대체 포함) ~2026-12-21",
+        "precision": "exact",
+        "confidence": 1
+      }
+    ],
+    "retainedSchedule": false,
+    "canonicalUrl": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55820732",
+    "applicationStartAt": null,
+    "stableId": "saramin:id:55820732",
+    "lifecycleStatus": "fresh",
+    "fitScore": 33,
+    "fitBreakdown": {
+      "roleField": 13,
+      "gapFill": 0,
+      "eligibility": 10,
+      "location": 7,
+      "quality": 3
+    },
+    "fitReasons": [
+      "직무·분야: 문화재",
+      "목록만으로 지원요건을 확인할 수 없음"
+    ],
+    "urgencyScore": 50,
+    "eligibilityStatus": "unknown",
+    "eligibilityReasons": [
+      "목록만으로 지원요건을 확인할 수 없음"
+    ],
+    "relevanceTier": "target",
+    "relevanceReasons": [
+      "목표 직무·분야: 문화재"
+    ],
+    "userVisible": true,
+    "workLocation": {
+      "status": "unknown",
+      "text": "위치 미확인 — 원문에서 근무지를 확인하세요"
+    },
+    "verificationStatus": "current",
+    "lastConfirmedAt": "2026-12-13T00:21:16Z",
+    "siteId": "saramin",
+    "siteName": "사람인",
+    "changeType": "new"
+  },
+  {
+    "regDate": "",
+    "postedAt": null,
+    "deadlineDate": null,
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55807160",
+    "title": "[풀짚공예박물관] 2027년 박물관 교육프로그램 강사 모집",
+    "organization": "풀짚공예박물관",
+    "postingId": "55807160",
+    "postingType": "job",
+    "scheduleEvents": [],
+    "retainedSchedule": false,
+    "canonicalUrl": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55807160",
+    "applicationStartAt": null,
+    "applicationEndAt": null,
+    "stableId": "saramin:id:55807160",
+    "lifecycleStatus": "fresh",
+    "fitScore": 33,
+    "fitBreakdown": {
+      "roleField": 13,
+      "gapFill": 0,
+      "eligibility": 10,
+      "location": 7,
+      "quality": 3
+    },
+    "fitReasons": [
+      "직무·분야: 박물관",
+      "목록만으로 지원요건을 확인할 수 없음"
+    ],
+    "urgencyScore": 40,
+    "eligibilityStatus": "unknown",
+    "eligibilityReasons": [
+      "목록만으로 지원요건을 확인할 수 없음"
+    ],
+    "relevanceTier": "target",
+    "relevanceReasons": [
+      "목표 직무·분야: 박물관"
+    ],
+    "userVisible": true,
+    "workLocation": {
+      "status": "partial",
+      "text": "기관 소재지 경기 광주시 (시 단위·미검증)",
+      "institutionArea": "경기 광주시",
+      "institutionVerified": false,
+      "sourceUrl": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55677451",
+      "checkedAt": "2026-12-05"
+    },
+    "verificationStatus": "current",
+    "lastConfirmedAt": "2026-12-13T00:21:16Z",
+    "siteId": "saramin",
+    "siteName": "사람인",
+    "changeType": "new"
+  },
+  {
+    "regDate": "",
+    "postedAt": null,
+    "deadlineDate": "2027-01-07",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55787042",
+    "title": "[화정역 도보 10분] 고양어린이박물관 주차원 채용",
+    "organization": "(주)지앤씨피아",
+    "postingId": "55787042",
+    "postingType": "job",
+    "applicationEndAt": "2027-01-07",
+    "scheduleEvents": [
+      {
+        "type": "application_end",
+        "date": "2027-01-07",
+        "source": "list",
+        "evidence": "[화정역 도보 10분] 고양어린이박물관 주차원 채용 ~2027-01-07",
+        "precision": "exact",
+        "confidence": 1
+      }
+    ],
+    "retainedSchedule": false,
+    "canonicalUrl": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55787042",
+    "applicationStartAt": null,
+    "stableId": "saramin:id:55787042",
+    "lifecycleStatus": "fresh",
+    "fitScore": 30,
+    "fitBreakdown": {
+      "roleField": 10,
+      "gapFill": 0,
+      "eligibility": 10,
+      "location": 7,
+      "quality": 3
+    },
+    "fitReasons": [
+      "직무·분야: 박물관",
+      "목록만으로 지원요건을 확인할 수 없음"
+    ],
+    "urgencyScore": 20,
+    "eligibilityStatus": "unknown",
+    "eligibilityReasons": [
+      "목록만으로 지원요건을 확인할 수 없음"
+    ],
+    "relevanceTier": "target",
+    "relevanceReasons": [
+      "목표 직무·분야: 박물관"
+    ],
+    "userVisible": true,
+    "workLocation": {
+      "status": "unknown",
+      "text": "위치 미확인 — 원문에서 근무지를 확인하세요"
+    },
+    "verificationStatus": "current",
+    "lastConfirmedAt": "2026-12-13T00:21:16Z",
+    "siteId": "saramin",
+    "siteName": "사람인",
+    "changeType": "new"
+  },
+  {
+    "regDate": "",
+    "postedAt": null,
+    "deadlineDate": "2026-12-14",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55775296",
+    "title": "학예팀 채용(신입~2년 미만 경력)",
+    "organization": "(주)오픈갤러리",
+    "postingId": "55775296",
+    "postingType": "job",
+    "applicationEndAt": "2026-12-14",
+    "scheduleEvents": [
+      {
+        "type": "application_end",
+        "date": "2026-12-14",
+        "source": "list",
+        "evidence": "학예팀 채용(신입~2년 미만 경력) ~2026-12-14",
+        "precision": "exact",
+        "confidence": 1
+      }
+    ],
+    "retainedSchedule": false,
+    "canonicalUrl": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55775296",
+    "applicationStartAt": null,
+    "stableId": "saramin:id:55775296",
+    "lifecycleStatus": "fresh",
+    "fitScore": 38,
+    "fitBreakdown": {
+      "roleField": 10,
+      "gapFill": 0,
+      "eligibility": 18,
+      "location": 7,
+      "quality": 3
+    },
+    "fitReasons": [
+      "직무·분야: 학예",
+      "신입·보조·인턴 등 지원 가능 신호"
+    ],
+    "urgencyScore": 100,
+    "eligibilityStatus": "likely_eligible",
+    "eligibilityReasons": [
+      "신입·보조·인턴 등 지원 가능 신호"
+    ],
+    "relevanceTier": "target",
+    "relevanceReasons": [
+      "목표 직무·분야: 학예"
+    ],
+    "userVisible": true,
+    "workLocation": {
+      "status": "partial",
+      "text": "기관 소재지 서울 성동구 (시 단위·미검증)",
+      "institutionArea": "서울 성동구",
+      "institutionVerified": false,
+      "sourceUrl": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55570548",
+      "checkedAt": "2026-12-05"
+    },
+    "verificationStatus": "current",
+    "lastConfirmedAt": "2026-12-13T00:21:16Z",
+    "siteId": "saramin",
+    "siteName": "사람인",
+    "changeType": "new"
+  },
+  {
+    "regDate": "",
+    "postedAt": null,
+    "deadlineDate": null,
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55730747",
+    "title": "[플랫폼엘 아트센터] 학예팀 큐레이터 공고 /학예사 자격증 필수",
+    "organization": "재단법인태진문화재단",
+    "postingId": "55730747",
+    "postingType": "job",
+    "scheduleEvents": [],
+    "retainedSchedule": false,
+    "canonicalUrl": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55730747",
+    "applicationStartAt": null,
+    "applicationEndAt": null,
+    "stableId": "saramin:id:55730747",
+    "lifecycleStatus": "fresh",
+    "fitScore": 46,
+    "fitBreakdown": {
+      "roleField": 30,
+      "gapFill": 0,
+      "eligibility": 6,
+      "location": 7,
+      "quality": 3
+    },
+    "fitReasons": [
+      "직무·분야: 학예, 큐레이터, 문화재",
+      "경력·학위·자격요건 상세 확인 필요"
+    ],
+    "urgencyScore": 40,
+    "eligibilityStatus": "needs_review",
+    "eligibilityReasons": [
+      "경력·학위·자격요건 상세 확인 필요"
+    ],
+    "relevanceTier": "target",
+    "relevanceReasons": [
+      "목표 직무·분야: 학예, 큐레이터"
+    ],
+    "userVisible": true,
+    "workLocation": {
+      "status": "unknown",
+      "text": "위치 미확인 — 원문에서 근무지를 확인하세요"
+    },
+    "verificationStatus": "current",
+    "lastConfirmedAt": "2026-12-13T00:21:16Z",
+    "siteId": "saramin",
+    "siteName": "사람인",
+    "changeType": "new"
+  },
+  {
+    "regDate": "",
+    "postedAt": null,
+    "deadlineDate": "2026-12-14",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55722173",
+    "title": "간송미술문화재단 직원 공개경쟁 채용 공고",
+    "organization": "(재)간송미술문화재단",
+    "postingId": "55722173",
+    "postingType": "job",
+    "applicationEndAt": "2026-12-14",
+    "scheduleEvents": [
+      {
+        "type": "application_end",
+        "date": "2026-12-14",
+        "source": "list",
+        "evidence": "간송미술문화재단 직원 공개경쟁 채용 공고 ~2026-12-14",
+        "precision": "exact",
+        "confidence": 1
+      }
+    ],
+    "retainedSchedule": false,
+    "canonicalUrl": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55722173",
+    "applicationStartAt": null,
+    "stableId": "saramin:id:55722173",
+    "lifecycleStatus": "fresh",
+    "fitScore": 33,
+    "fitBreakdown": {
+      "roleField": 13,
+      "gapFill": 0,
+      "eligibility": 10,
+      "location": 7,
+      "quality": 3
+    },
+    "fitReasons": [
+      "직무·분야: 문화재",
+      "목록만으로 지원요건을 확인할 수 없음"
+    ],
+    "urgencyScore": 100,
+    "eligibilityStatus": "unknown",
+    "eligibilityReasons": [
+      "목록만으로 지원요건을 확인할 수 없음"
+    ],
+    "relevanceTier": "target",
+    "relevanceReasons": [
+      "목표 직무·분야: 문화재"
+    ],
+    "userVisible": true,
+    "workLocation": {
+      "status": "known",
+      "text": "기관 소재지 서울 성북구 성북로 102-11",
+      "institutionArea": "서울 성북구",
+      "institutionVerified": true,
+      "sourceUrl": "https://kansong.org/seoul/index.do",
+      "checkedAt": "2026-12-05",
+      "institutionAddress": "서울 성북구 성북로 102-11"
+    },
+    "verificationStatus": "current",
+    "lastConfirmedAt": "2026-12-13T00:21:16Z",
+    "siteId": "saramin",
+    "siteName": "사람인",
+    "changeType": "new"
+  },
+  {
+    "regDate": "",
+    "postedAt": null,
+    "deadlineDate": "2026-12-31",
+    "url": "https://csv.culture.go.kr/frt/biz/provol/selectProvolView.do?provolNo=VOLT_000000000012497",
+    "postingId": "VOLT_000000000012497",
+    "title": "★2026년 12월 자원봉사자 모집★ - 가포금호어울림작은도서관 ♣",
+    "organization": "문화자원봉사센터",
+    "experienceType": "volunteer",
+    "applicationStartAt": "2026-12-01",
+    "applicationEndAt": "2026-12-31",
+    "programStartAt": "2026-12-01",
+    "programEndAt": "2026-12-31",
+    "status": "모집중",
+    "postingType": "experience",
+    "scheduleEvents": [
+      {
+        "type": "application_start",
+        "date": "2026-12-01",
+        "source": "list",
+        "evidence": "★2026년 12월 자원봉사자 모집★ - 가포금호어울림작은도서관 ♣ / 활동기간 2026.12.01~2026.12.31 / 모집기간 2026.12.01~2026.12.31 / 모집중",
+        "precision": "exact",
+        "confidence": 1
+      },
+      {
+        "type": "program_start",
+        "date": "2026-12-01",
+        "source": "list",
+        "evidence": "★2026년 12월 자원봉사자 모집★ - 가포금호어울림작은도서관 ♣ / 활동기간 2026.12.01~2026.12.31 / 모집기간 2026.12.01~2026.12.31 / 모집중",
+        "precision": "exact",
+        "confidence": 1
+      },
+      {
+        "type": "application_end",
+        "date": "2026-12-31",
+        "source": "list",
+        "evidence": "★2026년 12월 자원봉사자 모집★ - 가포금호어울림작은도서관 ♣ / 활동기간 2026.12.01~2026.12.31 / 모집기간 2026.12.01~2026.12.31 / 모집중",
+        "precision": "exact",
+        "confidence": 1
+      },
+      {
+        "type": "program_end",
+        "date": "2026-12-31",
+        "source": "list",
+        "evidence": "★2026년 12월 자원봉사자 모집★ - 가포금호어울림작은도서관 ♣ / 활동기간 2026.12.01~2026.12.31 / 모집기간 2026.12.01~2026.12.31 / 모집중",
+        "precision": "exact",
+        "confidence": 1
+      }
+    ],
+    "retainedSchedule": false,
+    "canonicalUrl": "https://csv.culture.go.kr/frt/biz/provol/selectProvolView.do?provolNo=VOLT_000000000012497",
+    "stableId": "csv-culture:id:VOLT_000000000012497",
+    "lifecycleStatus": "fresh",
+    "fitScore": 23,
+    "fitBreakdown": {
+      "roleField": 3,
+      "gapFill": 0,
+      "eligibility": 10,
+      "location": 7,
+      "quality": 3
+    },
+    "fitReasons": [
+      "목록만으로 지원요건을 확인할 수 없음"
+    ],
+    "urgencyScore": 20,
+    "eligibilityStatus": "unknown",
+    "eligibilityReasons": [
+      "목록만으로 지원요건을 확인할 수 없음"
+    ],
+    "relevanceTier": "target",
+    "relevanceReasons": [
+      "목표 분야 직무경험"
+    ],
+    "userVisible": true,
+    "workLocation": {
+      "status": "unknown",
+      "text": "위치 미확인 — 원문에서 근무지를 확인하세요"
+    },
+    "verificationStatus": "current",
+    "lastConfirmedAt": "2026-12-12T03:23:55.000Z",
+    "siteId": "csv-culture",
+    "siteName": "문화자원봉사센터",
+    "changeType": "resurfaced"
+  },
+  {
+    "regDate": "",
+    "postedAt": null,
+    "deadlineDate": "2026-12-14",
+    "url": "https://csv.culture.go.kr/frt/biz/provol/selectProvolView.do?provolNo=VOLT_000000000012500",
+    "postingId": "VOLT_000000000012500",
+    "title": "[금호미술관] 기획전 《드로잉의 행방》 전시장 지킴이 자원봉사자 모집",
+    "organization": "문화자원봉사센터",
+    "experienceType": "volunteer",
+    "applicationStartAt": "2026-12-01",
+    "applicationEndAt": "2026-12-14",
+    "programStartAt": "2026-12-18",
+    "programEndAt": "2027-01-31",
+    "status": "모집중",
+    "postingType": "experience",
+    "scheduleEvents": [
+      {
+        "type": "application_start",
+        "date": "2026-12-01",
+        "source": "list",
+        "evidence": "[금호미술관] 기획전 《드로잉의 행방》 전시장 지킴이 자원봉사자 모집 / 활동기간 2026.12.18~2027.01.31 / 모집기간 2026.12.01~2026.12.14 / 모집중",
+        "precision": "exact",
+        "confidence": 1
+      },
+      {
+        "type": "application_end",
+        "date": "2026-12-14",
+        "source": "list",
+        "evidence": "[금호미술관] 기획전 《드로잉의 행방》 전시장 지킴이 자원봉사자 모집 / 활동기간 2026.12.18~2027.01.31 / 모집기간 2026.12.01~2026.12.14 / 모집중",
+        "precision": "exact",
+        "confidence": 1
+      },
+      {
+        "type": "program_start",
+        "date": "2026-12-18",
+        "source": "list",
+        "evidence": "[금호미술관] 기획전 《드로잉의 행방》 전시장 지킴이 자원봉사자 모집 / 활동기간 2026.12.18~2027.01.31 / 모집기간 2026.12.01~2026.12.14 / 모집중",
+        "precision": "exact",
+        "confidence": 1
+      },
+      {
+        "type": "program_end",
+        "date": "2027-01-31",
+        "source": "list",
+        "evidence": "[금호미술관] 기획전 《드로잉의 행방》 전시장 지킴이 자원봉사자 모집 / 활동기간 2026.12.18~2027.01.31 / 모집기간 2026.12.01~2026.12.14 / 모집중",
+        "precision": "exact",
+        "confidence": 1
+      }
+    ],
+    "retainedSchedule": false,
+    "canonicalUrl": "https://csv.culture.go.kr/frt/biz/provol/selectProvolView.do?provolNo=VOLT_000000000012500",
+    "stableId": "csv-culture:id:VOLT_000000000012500",
+    "lifecycleStatus": "fresh",
+    "fitScore": 43,
+    "fitBreakdown": {
+      "roleField": 23,
+      "gapFill": 0,
+      "eligibility": 10,
+      "location": 7,
+      "quality": 3
+    },
+    "fitReasons": [
+      "직무·분야: 미술관, 전시",
+      "목록만으로 지원요건을 확인할 수 없음"
+    ],
+    "urgencyScore": 100,
+    "eligibilityStatus": "unknown",
+    "eligibilityReasons": [
+      "목록만으로 지원요건을 확인할 수 없음"
+    ],
+    "relevanceTier": "target",
+    "relevanceReasons": [
+      "목표 직무·분야: 미술관, 전시"
+    ],
+    "userVisible": true,
+    "workLocation": {
+      "status": "unknown",
+      "text": "위치 미확인 — 원문에서 근무지를 확인하세요"
+    },
+    "verificationStatus": "current",
+    "lastConfirmedAt": "2026-12-12T03:23:55.000Z",
+    "siteId": "csv-culture",
+    "siteName": "문화자원봉사센터",
+    "changeType": "resurfaced"
+  },
+  {
+    "regDate": "",
+    "postedAt": null,
+    "deadlineDate": "2027-01-15",
+    "url": "https://csv.culture.go.kr/frt/biz/provol/selectProvolView.do?provolNo=VOLT_000000000012498",
+    "postingId": "VOLT_000000000012498",
+    "title": "[일민미술관] 《마나》 자원봉사자 모집 (재)",
+    "organization": "문화자원봉사센터",
+    "experienceType": "volunteer",
+    "applicationStartAt": "2026-11-30",
+    "applicationEndAt": "2027-01-15",
+    "programStartAt": "2026-11-30",
+    "programEndAt": "2027-01-24",
+    "status": "모집중",
+    "postingType": "experience",
+    "scheduleEvents": [
+      {
+        "type": "application_start",
+        "date": "2026-11-30",
+        "source": "list",
+        "evidence": "[일민미술관] 《마나》 자원봉사자 모집 (재) / 활동기간 2026.11.30~2027.01.24 / 모집기간 2026.11.30~2027.01.15 / 모집중",
+        "precision": "exact",
+        "confidence": 1
+      },
+      {
+        "type": "program_start",
+        "date": "2026-11-30",
+        "source": "list",
+        "evidence": "[일민미술관] 《마나》 자원봉사자 모집 (재) / 활동기간 2026.11.30~2027.01.24 / 모집기간 2026.11.30~2027.01.15 / 모집중",
+        "precision": "exact",
+        "confidence": 1
+      },
+      {
+        "type": "application_end",
+        "date": "2027-01-15",
+        "source": "list",
+        "evidence": "[일민미술관] 《마나》 자원봉사자 모집 (재) / 활동기간 2026.11.30~2027.01.24 / 모집기간 2026.11.30~2027.01.15 / 모집중",
+        "precision": "exact",
+        "confidence": 1
+      },
+      {
+        "type": "program_end",
+        "date": "2027-01-24",
+        "source": "list",
+        "evidence": "[일민미술관] 《마나》 자원봉사자 모집 (재) / 활동기간 2026.11.30~2027.01.24 / 모집기간 2026.11.30~2027.01.15 / 모집중",
+        "precision": "exact",
+        "confidence": 1
+      }
+    ],
+    "retainedSchedule": false,
+    "canonicalUrl": "https://csv.culture.go.kr/frt/biz/provol/selectProvolView.do?provolNo=VOLT_000000000012498",
+    "stableId": "csv-culture:id:VOLT_000000000012498",
+    "lifecycleStatus": "fresh",
+    "fitScore": 33,
+    "fitBreakdown": {
+      "roleField": 13,
+      "gapFill": 0,
+      "eligibility": 10,
+      "location": 7,
+      "quality": 3
+    },
+    "fitReasons": [
+      "직무·분야: 미술관",
+      "목록만으로 지원요건을 확인할 수 없음"
+    ],
+    "urgencyScore": 20,
+    "eligibilityStatus": "unknown",
+    "eligibilityReasons": [
+      "목록만으로 지원요건을 확인할 수 없음"
+    ],
+    "relevanceTier": "target",
+    "relevanceReasons": [
+      "목표 직무·분야: 미술관"
+    ],
+    "userVisible": true,
+    "workLocation": {
+      "status": "unknown",
+      "text": "위치 미확인 — 원문에서 근무지를 확인하세요"
+    },
+    "verificationStatus": "current",
+    "lastConfirmedAt": "2026-12-12T03:23:55.000Z",
+    "siteId": "csv-culture",
+    "siteName": "문화자원봉사센터",
+    "changeType": "resurfaced"
+  },
+  {
+    "regDate": "",
+    "postedAt": null,
+    "deadlineDate": "2026-12-17",
+    "url": "https://www.1365.go.kr/vols/1572247904127/partcptn/timeCptn.do?type=show&progrmRegistNo=3555744",
+    "postingId": "3555744",
+    "title": "상명대학교박물관 기획전시실 전시지킴이 및 관리보조 오전팀(12월)_10:00~12:00",
+    "organization": "상명대학교박물관",
+    "experienceType": "volunteer",
+    "applicationStartAt": "2026-12-01",
+    "applicationEndAt": "2026-12-17",
+    "programStartAt": "2026-12-01",
+    "programEndAt": "2026-12-18",
+    "status": "모집중",
+    "region": "서울특별시 종로구",
+    "eligibilityText": "신청대상 성인",
+    "postingType": "experience",
+    "scheduleEvents": [
+      {
+        "type": "application_start",
+        "date": "2026-12-01",
+        "source": "list",
+        "evidence": "상명대학교박물관 기획전시실 전시지킴이 및 관리보조 오전팀(12월)_10:00~12:00 / 서울특별시 종로구 / 상명대학교박물관 / 모집중 / 봉사기간 2026.12.01~2026.12.18 / 모집기간 2026.12.01~2026.12.17 / 신청대상 성인",
+        "precision": "exact",
+        "confidence": 1
+      },
+      {
+        "type": "program_start",
+        "date": "2026-12-01",
+        "source": "list",
+        "evidence": "상명대학교박물관 기획전시실 전시지킴이 및 관리보조 오전팀(12월)_10:00~12:00 / 서울특별시 종로구 / 상명대학교박물관 / 모집중 / 봉사기간 2026.12.01~2026.12.18 / 모집기간 2026.12.01~2026.12.17 / 신청대상 성인",
+        "precision": "exact",
+        "confidence": 1
+      },
+      {
+        "type": "application_end",
+        "date": "2026-12-17",
+        "source": "list",
+        "evidence": "상명대학교박물관 기획전시실 전시지킴이 및 관리보조 오전팀(12월)_10:00~12:00 / 서울특별시 종로구 / 상명대학교박물관 / 모집중 / 봉사기간 2026.12.01~2026.12.18 / 모집기간 2026.12.01~2026.12.17 / 신청대상 성인",
+        "precision": "exact",
+        "confidence": 1
+      },
+      {
+        "type": "program_end",
+        "date": "2026-12-18",
+        "source": "list",
+        "evidence": "상명대학교박물관 기획전시실 전시지킴이 및 관리보조 오전팀(12월)_10:00~12:00 / 서울특별시 종로구 / 상명대학교박물관 / 모집중 / 봉사기간 2026.12.01~2026.12.18 / 모집기간 2026.12.01~2026.12.17 / 신청대상 성인",
+        "precision": "exact",
+        "confidence": 1
+      }
+    ],
+    "retainedSchedule": false,
+    "canonicalUrl": "https://www.1365.go.kr/vols/1572247904127/partcptn/timeCptn.do?type=show&progrmRegistNo=3555744",
+    "stableId": "1365-volunteer:id:3555744",
+    "lifecycleStatus": "fresh",
+    "fitScore": 40,
+    "fitBreakdown": {
+      "roleField": 20,
+      "gapFill": 0,
+      "eligibility": 10,
+      "location": 7,
+      "quality": 3
+    },
+    "fitReasons": [
+      "직무·분야: 박물관, 전시",
+      "목록만으로 지원요건을 확인할 수 없음"
+    ],
+    "urgencyScore": 75,
+    "eligibilityStatus": "unknown",
+    "eligibilityReasons": [
+      "목록만으로 지원요건을 확인할 수 없음"
+    ],
+    "relevanceTier": "target",
+    "relevanceReasons": [
+      "목표 직무·분야: 박물관, 전시"
+    ],
+    "userVisible": true,
+    "workLocation": {
+      "status": "partial",
+      "text": "근무지역 서울특별시 종로구(원문 표기)",
+      "workArea": "서울특별시 종로구",
+      "workAreaBasis": "posting_region"
+    },
+    "verificationStatus": "current",
+    "lastConfirmedAt": "2026-12-12T03:26:08.000Z",
+    "siteId": "1365-volunteer",
+    "siteName": "1365 자원봉사포털",
+    "changeType": "resurfaced"
+  },
+  {
+    "regDate": "",
+    "postedAt": null,
+    "deadlineDate": "2026-12-17",
+    "url": "https://www.1365.go.kr/vols/1572247904127/partcptn/timeCptn.do?type=show&progrmRegistNo=3555746",
+    "postingId": "3555746",
+    "title": "상명대학교박물관 기획전시실 전시지킴이 및 관리보조 오후팀_13:00~17:00",
+    "organization": "상명대학교박물관",
+    "experienceType": "volunteer",
+    "applicationStartAt": "2026-12-01",
+    "applicationEndAt": "2026-12-17",
+    "programStartAt": "2026-12-01",
+    "programEndAt": "2026-12-18",
+    "status": "모집중",
+    "region": "서울특별시 종로구",
+    "eligibilityText": "신청대상 성인",
+    "postingType": "experience",
+    "scheduleEvents": [
+      {
+        "type": "application_start",
+        "date": "2026-12-01",
+        "source": "list",
+        "evidence": "상명대학교박물관 기획전시실 전시지킴이 및 관리보조 오후팀_13:00~17:00 / 서울특별시 종로구 / 상명대학교박물관 / 모집중 / 봉사기간 2026.12.01~2026.12.18 / 모집기간 2026.12.01~2026.12.17 / 신청대상 성인",
+        "precision": "exact",
+        "confidence": 1
+      },
+      {
+        "type": "program_start",
+        "date": "2026-12-01",
+        "source": "list",
+        "evidence": "상명대학교박물관 기획전시실 전시지킴이 및 관리보조 오후팀_13:00~17:00 / 서울특별시 종로구 / 상명대학교박물관 / 모집중 / 봉사기간 2026.12.01~2026.12.18 / 모집기간 2026.12.01~2026.12.17 / 신청대상 성인",
+        "precision": "exact",
+        "confidence": 1
+      },
+      {
+        "type": "application_end",
+        "date": "2026-12-17",
+        "source": "list",
+        "evidence": "상명대학교박물관 기획전시실 전시지킴이 및 관리보조 오후팀_13:00~17:00 / 서울특별시 종로구 / 상명대학교박물관 / 모집중 / 봉사기간 2026.12.01~2026.12.18 / 모집기간 2026.12.01~2026.12.17 / 신청대상 성인",
+        "precision": "exact",
+        "confidence": 1
+      },
+      {
+        "type": "program_end",
+        "date": "2026-12-18",
+        "source": "list",
+        "evidence": "상명대학교박물관 기획전시실 전시지킴이 및 관리보조 오후팀_13:00~17:00 / 서울특별시 종로구 / 상명대학교박물관 / 모집중 / 봉사기간 2026.12.01~2026.12.18 / 모집기간 2026.12.01~2026.12.17 / 신청대상 성인",
+        "precision": "exact",
+        "confidence": 1
+      }
+    ],
+    "retainedSchedule": false,
+    "canonicalUrl": "https://www.1365.go.kr/vols/1572247904127/partcptn/timeCptn.do?type=show&progrmRegistNo=3555746",
+    "stableId": "1365-volunteer:id:3555746",
+    "lifecycleStatus": "fresh",
+    "fitScore": 40,
+    "fitBreakdown": {
+      "roleField": 20,
+      "gapFill": 0,
+      "eligibility": 10,
+      "location": 7,
+      "quality": 3
+    },
+    "fitReasons": [
+      "직무·분야: 박물관, 전시",
+      "목록만으로 지원요건을 확인할 수 없음"
+    ],
+    "urgencyScore": 75,
+    "eligibilityStatus": "unknown",
+    "eligibilityReasons": [
+      "목록만으로 지원요건을 확인할 수 없음"
+    ],
+    "relevanceTier": "target",
+    "relevanceReasons": [
+      "목표 직무·분야: 박물관, 전시"
+    ],
+    "userVisible": true,
+    "workLocation": {
+      "status": "partial",
+      "text": "근무지역 서울특별시 종로구(원문 표기)",
+      "workArea": "서울특별시 종로구",
+      "workAreaBasis": "posting_region"
+    },
+    "verificationStatus": "current",
+    "lastConfirmedAt": "2026-12-12T03:26:08.000Z",
+    "siteId": "1365-volunteer",
+    "siteName": "1365 자원봉사포털",
+    "changeType": "resurfaced"
+  },
+  {
+    "regDate": "",
+    "postedAt": null,
+    "deadlineDate": "2026-12-24",
+    "url": "https://www.1365.go.kr/vols/1572247904127/partcptn/timeCptn.do?type=show&progrmRegistNo=3558769",
+    "postingId": "3558769",
+    "title": "[은평구]희망장난감도서관(은평역사한옥박물관 內)운영 지원[오후]",
+    "organization": "은평구 육아종합지원센터",
+    "experienceType": "volunteer",
+    "applicationStartAt": "2026-11-30",
+    "applicationEndAt": "2026-12-24",
+    "programStartAt": "2026-12-05",
+    "programEndAt": "2026-12-27",
+    "status": "모집중",
+    "region": "서울특별시 은평구",
+    "eligibilityText": "신청대상 성인",
+    "postingType": "experience",
+    "scheduleEvents": [
+      {
+        "type": "application_start",
+        "date": "2026-11-30",
+        "source": "list",
+        "evidence": "[은평구]희망장난감도서관(은평역사한옥박물관 內)운영 지원[오후] / 서울특별시 은평구 / 은평구 육아종합지원센터 / 모집중 / 봉사기간 2026.12.05~2026.12.27 / 모집기간 2026.11.30~2026.12.24 / 신청대상 성인",
+        "precision": "exact",
+        "confidence": 1
+      },
+      {
+        "type": "program_start",
+        "date": "2026-12-05",
+        "source": "list",
+        "evidence": "[은평구]희망장난감도서관(은평역사한옥박물관 內)운영 지원[오후] / 서울특별시 은평구 / 은평구 육아종합지원센터 / 모집중 / 봉사기간 2026.12.05~2026.12.27 / 모집기간 2026.11.30~2026.12.24 / 신청대상 성인",
+        "precision": "exact",
+        "confidence": 1
+      },
+      {
+        "type": "application_end",
+        "date": "2026-12-24",
+        "source": "list",
+        "evidence": "[은평구]희망장난감도서관(은평역사한옥박물관 內)운영 지원[오후] / 서울특별시 은평구 / 은평구 육아종합지원센터 / 모집중 / 봉사기간 2026.12.05~2026.12.27 / 모집기간 2026.11.30~2026.12.24 / 신청대상 성인",
+        "precision": "exact",
+        "confidence": 1
+      },
+      {
+        "type": "program_end",
+        "date": "2026-12-27",
+        "source": "list",
+        "evidence": "[은평구]희망장난감도서관(은평역사한옥박물관 內)운영 지원[오후] / 서울특별시 은평구 / 은평구 육아종합지원센터 / 모집중 / 봉사기간 2026.12.05~2026.12.27 / 모집기간 2026.11.30~2026.12.24 / 신청대상 성인",
+        "precision": "exact",
+        "confidence": 1
+      }
+    ],
+    "retainedSchedule": false,
+    "canonicalUrl": "https://www.1365.go.kr/vols/1572247904127/partcptn/timeCptn.do?type=show&progrmRegistNo=3558769",
+    "stableId": "1365-volunteer:id:3558769",
+    "lifecycleStatus": "fresh",
+    "fitScore": 33,
+    "fitBreakdown": {
+      "roleField": 13,
+      "gapFill": 0,
+      "eligibility": 10,
+      "location": 7,
+      "quality": 3
+    },
+    "fitReasons": [
+      "직무·분야: 박물관",
+      "목록만으로 지원요건을 확인할 수 없음"
+    ],
+    "urgencyScore": 50,
+    "eligibilityStatus": "unknown",
+    "eligibilityReasons": [
+      "목록만으로 지원요건을 확인할 수 없음"
+    ],
+    "relevanceTier": "target",
+    "relevanceReasons": [
+      "목표 직무·분야: 박물관"
+    ],
+    "userVisible": true,
+    "workLocation": {
+      "status": "partial",
+      "text": "근무지역 서울특별시 은평구(원문 표기)",
+      "workArea": "서울특별시 은평구",
+      "workAreaBasis": "posting_region"
+    },
+    "verificationStatus": "current",
+    "lastConfirmedAt": "2026-12-12T03:26:08.000Z",
+    "siteId": "1365-volunteer",
+    "siteName": "1365 자원봉사포털",
+    "changeType": "resurfaced"
+  },
+  {
+    "regDate": "",
+    "postedAt": null,
+    "deadlineDate": "2026-12-24",
+    "url": "https://www.1365.go.kr/vols/1572247904127/partcptn/timeCptn.do?type=show&progrmRegistNo=3558775",
+    "postingId": "3558775",
+    "title": "[은평구]희망장난감도서관(은평역사한옥박물관 內)운영 지원[오전]",
+    "organization": "은평구 육아종합지원센터",
+    "experienceType": "volunteer",
+    "applicationStartAt": "2026-11-30",
+    "applicationEndAt": "2026-12-24",
+    "programStartAt": "2026-12-06",
+    "programEndAt": "2026-12-27",
+    "status": "모집중",
+    "region": "서울특별시 은평구",
+    "eligibilityText": "신청대상 성인",
+    "postingType": "experience",
+    "scheduleEvents": [
+      {
+        "type": "application_start",
+        "date": "2026-11-30",
+        "source": "list",
+        "evidence": "[은평구]희망장난감도서관(은평역사한옥박물관 內)운영 지원[오전] / 서울특별시 은평구 / 은평구 육아종합지원센터 / 모집중 / 봉사기간 2026.12.06~2026.12.27 / 모집기간 2026.11.30~2026.12.24 / 신청대상 성인",
+        "precision": "exact",
+        "confidence": 1
+      },
+      {
+        "type": "program_start",
+        "date": "2026-12-06",
+        "source": "list",
+        "evidence": "[은평구]희망장난감도서관(은평역사한옥박물관 內)운영 지원[오전] / 서울특별시 은평구 / 은평구 육아종합지원센터 / 모집중 / 봉사기간 2026.12.06~2026.12.27 / 모집기간 2026.11.30~2026.12.24 / 신청대상 성인",
+        "precision": "exact",
+        "confidence": 1
+      },
+      {
+        "type": "application_end",
+        "date": "2026-12-24",
+        "source": "list",
+        "evidence": "[은평구]희망장난감도서관(은평역사한옥박물관 內)운영 지원[오전] / 서울특별시 은평구 / 은평구 육아종합지원센터 / 모집중 / 봉사기간 2026.12.06~2026.12.27 / 모집기간 2026.11.30~2026.12.24 / 신청대상 성인",
+        "precision": "exact",
+        "confidence": 1
+      },
+      {
+        "type": "program_end",
+        "date": "2026-12-27",
+        "source": "list",
+        "evidence": "[은평구]희망장난감도서관(은평역사한옥박물관 內)운영 지원[오전] / 서울특별시 은평구 / 은평구 육아종합지원센터 / 모집중 / 봉사기간 2026.12.06~2026.12.27 / 모집기간 2026.11.30~2026.12.24 / 신청대상 성인",
+        "precision": "exact",
+        "confidence": 1
+      }
+    ],
+    "retainedSchedule": false,
+    "canonicalUrl": "https://www.1365.go.kr/vols/1572247904127/partcptn/timeCptn.do?type=show&progrmRegistNo=3558775",
+    "stableId": "1365-volunteer:id:3558775",
+    "lifecycleStatus": "fresh",
+    "fitScore": 33,
+    "fitBreakdown": {
+      "roleField": 13,
+      "gapFill": 0,
+      "eligibility": 10,
+      "location": 7,
+      "quality": 3
+    },
+    "fitReasons": [
+      "직무·분야: 박물관",
+      "목록만으로 지원요건을 확인할 수 없음"
+    ],
+    "urgencyScore": 50,
+    "eligibilityStatus": "unknown",
+    "eligibilityReasons": [
+      "목록만으로 지원요건을 확인할 수 없음"
+    ],
+    "relevanceTier": "target",
+    "relevanceReasons": [
+      "목표 직무·분야: 박물관"
+    ],
+    "userVisible": true,
+    "workLocation": {
+      "status": "partial",
+      "text": "근무지역 서울특별시 은평구(원문 표기)",
+      "workArea": "서울특별시 은평구",
+      "workAreaBasis": "posting_region"
+    },
+    "verificationStatus": "current",
+    "lastConfirmedAt": "2026-12-12T03:26:08.000Z",
+    "siteId": "1365-volunteer",
+    "siteName": "1365 자원봉사포털",
+    "changeType": "resurfaced"
+  },
+  {
+    "regDate": "",
+    "postedAt": null,
+    "deadlineDate": "2026-12-27",
+    "url": "https://www.1365.go.kr/vols/1572247904127/partcptn/timeCptn.do?type=show&progrmRegistNo=3558075",
+    "postingId": "3558075",
+    "title": "[국립민속어린이박물관](오전)주말 전시실 질서유지 및 체험활동 지도 봉사자 모집( 10:00~13:00)",
+    "organization": "국립 민속박물관",
+    "experienceType": "volunteer",
+    "applicationStartAt": "2026-12-01",
+    "applicationEndAt": "2026-12-27",
+    "programStartAt": "2027-01-02",
+    "programEndAt": "2027-01-31",
+    "status": "모집중",
+    "region": "서울특별시 종로구",
+    "eligibilityText": "신청대상 청소년",
+    "postingType": "experience",
+    "scheduleEvents": [
+      {
+        "type": "application_start",
+        "date": "2026-12-01",
+        "source": "list",
+        "evidence": "[국립민속어린이박물관](오전)주말 전시실 질서유지 및 체험활동 지도 봉사자 모집( 10:00~13:00) / 서울특별시 종로구 / 국립 민속박물관 / 모집중 / 봉사기간 2027.01.02~2027.01.31 / 모집기간 2026.12.01~2026.12.27 / 신청대상 청소년",
+        "precision": "exact",
+        "confidence": 1
+      },
+      {
+        "type": "application_end",
+        "date": "2026-12-27",
+        "source": "list",
+        "evidence": "[국립민속어린이박물관](오전)주말 전시실 질서유지 및 체험활동 지도 봉사자 모집( 10:00~13:00) / 서울특별시 종로구 / 국립 민속박물관 / 모집중 / 봉사기간 2027.01.02~2027.01.31 / 모집기간 2026.12.01~2026.12.27 / 신청대상 청소년",
+        "precision": "exact",
+        "confidence": 1
+      },
+      {
+        "type": "program_start",
+        "date": "2027-01-02",
+        "source": "list",
+        "evidence": "[국립민속어린이박물관](오전)주말 전시실 질서유지 및 체험활동 지도 봉사자 모집( 10:00~13:00) / 서울특별시 종로구 / 국립 민속박물관 / 모집중 / 봉사기간 2027.01.02~2027.01.31 / 모집기간 2026.12.01~2026.12.27 / 신청대상 청소년",
+        "precision": "exact",
+        "confidence": 1
+      },
+      {
+        "type": "program_end",
+        "date": "2027-01-31",
+        "source": "list",
+        "evidence": "[국립민속어린이박물관](오전)주말 전시실 질서유지 및 체험활동 지도 봉사자 모집( 10:00~13:00) / 서울특별시 종로구 / 국립 민속박물관 / 모집중 / 봉사기간 2027.01.02~2027.01.31 / 모집기간 2026.12.01~2026.12.27 / 신청대상 청소년",
+        "precision": "exact",
+        "confidence": 1
+      }
+    ],
+    "retainedSchedule": false,
+    "canonicalUrl": "https://www.1365.go.kr/vols/1572247904127/partcptn/timeCptn.do?type=show&progrmRegistNo=3558075",
+    "stableId": "1365-volunteer:id:3558075",
+    "lifecycleStatus": "fresh",
+    "fitScore": 50,
+    "fitBreakdown": {
+      "roleField": 30,
+      "gapFill": 0,
+      "eligibility": 10,
+      "location": 7,
+      "quality": 3
+    },
+    "fitReasons": [
+      "직무·분야: 박물관, 전시, 민속",
+      "목록만으로 지원요건을 확인할 수 없음"
+    ],
+    "urgencyScore": 50,
+    "eligibilityStatus": "unknown",
+    "eligibilityReasons": [
+      "목록만으로 지원요건을 확인할 수 없음"
+    ],
+    "relevanceTier": "target",
+    "relevanceReasons": [
+      "목표 직무·분야: 박물관, 전시, 민속"
+    ],
+    "userVisible": true,
+    "workLocation": {
+      "status": "known",
+      "text": "근무지역 서울특별시 종로구(원문 표기) · 기관 소재지 서울 종로구 삼청로 37",
+      "workArea": "서울특별시 종로구",
+      "workAreaBasis": "posting_region",
+      "institutionArea": "서울 종로구",
+      "institutionVerified": true,
+      "sourceUrl": "https://www.nfm.go.kr/",
+      "checkedAt": "2026-12-05",
+      "institutionAddress": "서울 종로구 삼청로 37"
+    },
+    "verificationStatus": "current",
+    "lastConfirmedAt": "2026-12-12T03:26:08.000Z",
+    "siteId": "1365-volunteer",
+    "siteName": "1365 자원봉사포털",
+    "changeType": "resurfaced"
+  },
+  {
+    "regDate": "",
+    "postedAt": null,
+    "deadlineDate": "2026-12-27",
+    "url": "https://www.1365.go.kr/vols/1572247904127/partcptn/timeCptn.do?type=show&progrmRegistNo=3558076",
+    "postingId": "3558076",
+    "title": "[국립민속어린이박물관](오후)주말 전시실 질서유지 및 체험활동 지도 봉사자 모집(13:00 ~ 16:00)",
+    "organization": "국립 민속박물관",
+    "experienceType": "volunteer",
+    "applicationStartAt": "2026-12-01",
+    "applicationEndAt": "2026-12-27",
+    "programStartAt": "2027-01-02",
+    "programEndAt": "2027-01-31",
+    "status": "모집중",
+    "region": "서울특별시 종로구",
+    "eligibilityText": "신청대상 청소년",
+    "postingType": "experience",
+    "scheduleEvents": [
+      {
+        "type": "application_start",
+        "date": "2026-12-01",
+        "source": "list",
+        "evidence": "[국립민속어린이박물관](오후)주말 전시실 질서유지 및 체험활동 지도 봉사자 모집(13:00 ~ 16:00) / 서울특별시 종로구 / 국립 민속박물관 / 모집중 / 봉사기간 2027.01.02~2027.01.31 / 모집기간 2026.12.01~2026.12.27 / 신청대상 청소년",
+        "precision": "exact",
+        "confidence": 1
+      },
+      {
+        "type": "application_end",
+        "date": "2026-12-27",
+        "source": "list",
+        "evidence": "[국립민속어린이박물관](오후)주말 전시실 질서유지 및 체험활동 지도 봉사자 모집(13:00 ~ 16:00) / 서울특별시 종로구 / 국립 민속박물관 / 모집중 / 봉사기간 2027.01.02~2027.01.31 / 모집기간 2026.12.01~2026.12.27 / 신청대상 청소년",
+        "precision": "exact",
+        "confidence": 1
+      },
+      {
+        "type": "program_start",
+        "date": "2027-01-02",
+        "source": "list",
+        "evidence": "[국립민속어린이박물관](오후)주말 전시실 질서유지 및 체험활동 지도 봉사자 모집(13:00 ~ 16:00) / 서울특별시 종로구 / 국립 민속박물관 / 모집중 / 봉사기간 2027.01.02~2027.01.31 / 모집기간 2026.12.01~2026.12.27 / 신청대상 청소년",
+        "precision": "exact",
+        "confidence": 1
+      },
+      {
+        "type": "program_end",
+        "date": "2027-01-31",
+        "source": "list",
+        "evidence": "[국립민속어린이박물관](오후)주말 전시실 질서유지 및 체험활동 지도 봉사자 모집(13:00 ~ 16:00) / 서울특별시 종로구 / 국립 민속박물관 / 모집중 / 봉사기간 2027.01.02~2027.01.31 / 모집기간 2026.12.01~2026.12.27 / 신청대상 청소년",
+        "precision": "exact",
+        "confidence": 1
+      }
+    ],
+    "retainedSchedule": false,
+    "canonicalUrl": "https://www.1365.go.kr/vols/1572247904127/partcptn/timeCptn.do?type=show&progrmRegistNo=3558076",
+    "stableId": "1365-volunteer:id:3558076",
+    "lifecycleStatus": "fresh",
+    "fitScore": 50,
+    "fitBreakdown": {
+      "roleField": 30,
+      "gapFill": 0,
+      "eligibility": 10,
+      "location": 7,
+      "quality": 3
+    },
+    "fitReasons": [
+      "직무·분야: 박물관, 전시, 민속",
+      "목록만으로 지원요건을 확인할 수 없음"
+    ],
+    "urgencyScore": 50,
+    "eligibilityStatus": "unknown",
+    "eligibilityReasons": [
+      "목록만으로 지원요건을 확인할 수 없음"
+    ],
+    "relevanceTier": "target",
+    "relevanceReasons": [
+      "목표 직무·분야: 박물관, 전시, 민속"
+    ],
+    "userVisible": true,
+    "workLocation": {
+      "status": "known",
+      "text": "근무지역 서울특별시 종로구(원문 표기) · 기관 소재지 서울 종로구 삼청로 37",
+      "workArea": "서울특별시 종로구",
+      "workAreaBasis": "posting_region",
+      "institutionArea": "서울 종로구",
+      "institutionVerified": true,
+      "sourceUrl": "https://www.nfm.go.kr/",
+      "checkedAt": "2026-12-05",
+      "institutionAddress": "서울 종로구 삼청로 37"
+    },
+    "verificationStatus": "current",
+    "lastConfirmedAt": "2026-12-12T03:26:08.000Z",
+    "siteId": "1365-volunteer",
+    "siteName": "1365 자원봉사포털",
+    "changeType": "resurfaced"
+  },
+  {
+    "regDate": "",
+    "postedAt": null,
+    "deadlineDate": "2027-02-24",
+    "url": "https://www.1365.go.kr/vols/1572247904127/partcptn/timeCptn.do?type=show&progrmRegistNo=3560223",
+    "postingId": "3560223",
+    "title": "상명대학교박물관 동계방학 기획전시실 전시지킴이 및 관리보조",
+    "organization": "상명대학교박물관",
+    "experienceType": "volunteer",
+    "applicationStartAt": "2026-12-04",
+    "applicationEndAt": "2027-02-24",
+    "programStartAt": "2026-12-22",
+    "programEndAt": "2027-02-26",
+    "status": "모집중",
+    "region": "서울특별시 종로구",
+    "eligibilityText": "신청대상 성인",
+    "postingType": "experience",
+    "scheduleEvents": [
+      {
+        "type": "application_start",
+        "date": "2026-12-04",
+        "source": "list",
+        "evidence": "상명대학교박물관 동계방학 기획전시실 전시지킴이 및 관리보조 / 서울특별시 종로구 / 상명대학교박물관 / 모집중 / 봉사기간 2026.12.22~2027.02.26 / 모집기간 2026.12.04~2027.02.24 / 신청대상 성인",
+        "precision": "exact",
+        "confidence": 1
+      },
+      {
+        "type": "program_start",
+        "date": "2026-12-22",
+        "source": "list",
+        "evidence": "상명대학교박물관 동계방학 기획전시실 전시지킴이 및 관리보조 / 서울특별시 종로구 / 상명대학교박물관 / 모집중 / 봉사기간 2026.12.22~2027.02.26 / 모집기간 2026.12.04~2027.02.24 / 신청대상 성인",
+        "precision": "exact",
+        "confidence": 1
+      },
+      {
+        "type": "application_end",
+        "date": "2027-02-24",
+        "source": "list",
+        "evidence": "상명대학교박물관 동계방학 기획전시실 전시지킴이 및 관리보조 / 서울특별시 종로구 / 상명대학교박물관 / 모집중 / 봉사기간 2026.12.22~2027.02.26 / 모집기간 2026.12.04~2027.02.24 / 신청대상 성인",
+        "precision": "exact",
+        "confidence": 1
+      },
+      {
+        "type": "program_end",
+        "date": "2027-02-26",
+        "source": "list",
+        "evidence": "상명대학교박물관 동계방학 기획전시실 전시지킴이 및 관리보조 / 서울특별시 종로구 / 상명대학교박물관 / 모집중 / 봉사기간 2026.12.22~2027.02.26 / 모집기간 2026.12.04~2027.02.24 / 신청대상 성인",
+        "precision": "exact",
+        "confidence": 1
+      }
+    ],
+    "retainedSchedule": false,
+    "canonicalUrl": "https://www.1365.go.kr/vols/1572247904127/partcptn/timeCptn.do?type=show&progrmRegistNo=3560223",
+    "stableId": "1365-volunteer:id:3560223",
+    "lifecycleStatus": "fresh",
+    "fitScore": 40,
+    "fitBreakdown": {
+      "roleField": 20,
+      "gapFill": 0,
+      "eligibility": 10,
+      "location": 7,
+      "quality": 3
+    },
+    "fitReasons": [
+      "직무·분야: 박물관, 전시",
+      "목록만으로 지원요건을 확인할 수 없음"
+    ],
+    "urgencyScore": 20,
+    "eligibilityStatus": "unknown",
+    "eligibilityReasons": [
+      "목록만으로 지원요건을 확인할 수 없음"
+    ],
+    "relevanceTier": "target",
+    "relevanceReasons": [
+      "목표 직무·분야: 박물관, 전시"
+    ],
+    "userVisible": true,
+    "workLocation": {
+      "status": "partial",
+      "text": "근무지역 서울특별시 종로구(원문 표기)",
+      "workArea": "서울특별시 종로구",
+      "workAreaBasis": "posting_region"
+    },
+    "verificationStatus": "current",
+    "lastConfirmedAt": "2026-12-12T03:26:08.000Z",
+    "siteId": "1365-volunteer",
+    "siteName": "1365 자원봉사포털",
+    "changeType": "resurfaced"
+  },
+  {
+    "regDate": "",
+    "postedAt": null,
+    "deadlineDate": "2027-02-28",
+    "url": "https://www.1365.go.kr/vols/1572247904127/partcptn/timeCptn.do?type=show&progrmRegistNo=3561337",
+    "postingId": "3561337",
+    "title": "서울공예박물관 어린이박물관 자원봉사 활동가 모집(오전)",
+    "organization": "서울공예박물관 교육홍보과",
+    "experienceType": "volunteer",
+    "applicationStartAt": "2026-12-04",
+    "applicationEndAt": "2027-02-28",
+    "programStartAt": "2026-12-15",
+    "programEndAt": "2027-02-28",
+    "status": "모집중",
+    "region": "서울특별시 종로구",
+    "eligibilityText": "신청대상 성인",
+    "postingType": "experience",
+    "scheduleEvents": [
+      {
+        "type": "application_start",
+        "date": "2026-12-04",
+        "source": "list",
+        "evidence": "서울공예박물관 어린이박물관 자원봉사 활동가 모집(오전) / 서울특별시 종로구 / 서울공예박물관 교육홍보과 / 모집중 / 봉사기간 2026.12.15~2027.02.28 / 모집기간 2026.12.04~2027.02.28 / 신청대상 성인",
+        "precision": "exact",
+        "confidence": 1
+      },
+      {
+        "type": "program_start",
+        "date": "2026-12-15",
+        "source": "list",
+        "evidence": "서울공예박물관 어린이박물관 자원봉사 활동가 모집(오전) / 서울특별시 종로구 / 서울공예박물관 교육홍보과 / 모집중 / 봉사기간 2026.12.15~2027.02.28 / 모집기간 2026.12.04~2027.02.28 / 신청대상 성인",
+        "precision": "exact",
+        "confidence": 1
+      },
+      {
+        "type": "application_end",
+        "date": "2027-02-28",
+        "source": "list",
+        "evidence": "서울공예박물관 어린이박물관 자원봉사 활동가 모집(오전) / 서울특별시 종로구 / 서울공예박물관 교육홍보과 / 모집중 / 봉사기간 2026.12.15~2027.02.28 / 모집기간 2026.12.04~2027.02.28 / 신청대상 성인",
+        "precision": "exact",
+        "confidence": 1
+      },
+      {
+        "type": "program_end",
+        "date": "2027-02-28",
+        "source": "list",
+        "evidence": "서울공예박물관 어린이박물관 자원봉사 활동가 모집(오전) / 서울특별시 종로구 / 서울공예박물관 교육홍보과 / 모집중 / 봉사기간 2026.12.15~2027.02.28 / 모집기간 2026.12.04~2027.02.28 / 신청대상 성인",
+        "precision": "exact",
+        "confidence": 1
+      }
+    ],
+    "retainedSchedule": false,
+    "canonicalUrl": "https://www.1365.go.kr/vols/1572247904127/partcptn/timeCptn.do?type=show&progrmRegistNo=3561337",
+    "stableId": "1365-volunteer:id:3561337",
+    "lifecycleStatus": "fresh",
+    "fitScore": 38,
+    "fitBreakdown": {
+      "roleField": 13,
+      "gapFill": 0,
+      "eligibility": 10,
+      "location": 12,
+      "quality": 3
+    },
+    "fitReasons": [
+      "직무·분야: 박물관",
+      "목록만으로 지원요건을 확인할 수 없음"
+    ],
+    "urgencyScore": 20,
+    "eligibilityStatus": "unknown",
+    "eligibilityReasons": [
+      "목록만으로 지원요건을 확인할 수 없음"
+    ],
+    "relevanceTier": "target",
+    "relevanceReasons": [
+      "목표 직무·분야: 박물관"
+    ],
+    "userVisible": true,
+    "workLocation": {
+      "status": "known",
+      "text": "근무지역 서울특별시 종로구(원문 표기) · 기관 소재지 서울 종로구 율곡로3길 4",
+      "workArea": "서울특별시 종로구",
+      "workAreaBasis": "posting_region",
+      "institutionArea": "서울 종로구",
+      "institutionVerified": true,
+      "sourceUrl": "https://craftmuseum.seoul.go.kr/",
+      "checkedAt": "2026-12-05",
+      "institutionAddress": "서울 종로구 율곡로3길 4"
+    },
+    "verificationStatus": "current",
+    "lastConfirmedAt": "2026-12-12T03:26:08.000Z",
+    "siteId": "1365-volunteer",
+    "siteName": "1365 자원봉사포털",
+    "changeType": "resurfaced"
+  },
+  {
+    "regDate": "",
+    "postedAt": null,
+    "deadlineDate": "2027-02-28",
+    "url": "https://www.1365.go.kr/vols/1572247904127/partcptn/timeCptn.do?type=show&progrmRegistNo=3561372",
+    "postingId": "3561372",
+    "title": "서울공예박물관 어린이박물관 자원봉사 활동가 모집(오후)",
+    "organization": "서울공예박물관 교육홍보과",
+    "experienceType": "volunteer",
+    "applicationStartAt": "2026-12-04",
+    "applicationEndAt": "2027-02-28",
+    "programStartAt": "2026-12-15",
+    "programEndAt": "2027-02-28",
+    "status": "모집중",
+    "region": "서울특별시 종로구",
+    "eligibilityText": "신청대상 성인",
+    "postingType": "experience",
+    "scheduleEvents": [
+      {
+        "type": "application_start",
+        "date": "2026-12-04",
+        "source": "list",
+        "evidence": "서울공예박물관 어린이박물관 자원봉사 활동가 모집(오후) / 서울특별시 종로구 / 서울공예박물관 교육홍보과 / 모집중 / 봉사기간 2026.12.15~2027.02.28 / 모집기간 2026.12.04~2027.02.28 / 신청대상 성인",
+        "precision": "exact",
+        "confidence": 1
+      },
+      {
+        "type": "program_start",
+        "date": "2026-12-15",
+        "source": "list",
+        "evidence": "서울공예박물관 어린이박물관 자원봉사 활동가 모집(오후) / 서울특별시 종로구 / 서울공예박물관 교육홍보과 / 모집중 / 봉사기간 2026.12.15~2027.02.28 / 모집기간 2026.12.04~2027.02.28 / 신청대상 성인",
+        "precision": "exact",
+        "confidence": 1
+      },
+      {
+        "type": "application_end",
+        "date": "2027-02-28",
+        "source": "list",
+        "evidence": "서울공예박물관 어린이박물관 자원봉사 활동가 모집(오후) / 서울특별시 종로구 / 서울공예박물관 교육홍보과 / 모집중 / 봉사기간 2026.12.15~2027.02.28 / 모집기간 2026.12.04~2027.02.28 / 신청대상 성인",
+        "precision": "exact",
+        "confidence": 1
+      },
+      {
+        "type": "program_end",
+        "date": "2027-02-28",
+        "source": "list",
+        "evidence": "서울공예박물관 어린이박물관 자원봉사 활동가 모집(오후) / 서울특별시 종로구 / 서울공예박물관 교육홍보과 / 모집중 / 봉사기간 2026.12.15~2027.02.28 / 모집기간 2026.12.04~2027.02.28 / 신청대상 성인",
+        "precision": "exact",
+        "confidence": 1
+      }
+    ],
+    "retainedSchedule": false,
+    "canonicalUrl": "https://www.1365.go.kr/vols/1572247904127/partcptn/timeCptn.do?type=show&progrmRegistNo=3561372",
+    "stableId": "1365-volunteer:id:3561372",
+    "lifecycleStatus": "fresh",
+    "fitScore": 38,
+    "fitBreakdown": {
+      "roleField": 13,
+      "gapFill": 0,
+      "eligibility": 10,
+      "location": 12,
+      "quality": 3
+    },
+    "fitReasons": [
+      "직무·분야: 박물관",
+      "목록만으로 지원요건을 확인할 수 없음"
+    ],
+    "urgencyScore": 20,
+    "eligibilityStatus": "unknown",
+    "eligibilityReasons": [
+      "목록만으로 지원요건을 확인할 수 없음"
+    ],
+    "relevanceTier": "target",
+    "relevanceReasons": [
+      "목표 직무·분야: 박물관"
+    ],
+    "userVisible": true,
+    "workLocation": {
+      "status": "known",
+      "text": "근무지역 서울특별시 종로구(원문 표기) · 기관 소재지 서울 종로구 율곡로3길 4",
+      "workArea": "서울특별시 종로구",
+      "workAreaBasis": "posting_region",
+      "institutionArea": "서울 종로구",
+      "institutionVerified": true,
+      "sourceUrl": "https://craftmuseum.seoul.go.kr/",
+      "checkedAt": "2026-12-05",
+      "institutionAddress": "서울 종로구 율곡로3길 4"
+    },
+    "verificationStatus": "current",
+    "lastConfirmedAt": "2026-12-12T03:26:08.000Z",
+    "siteId": "1365-volunteer",
+    "siteName": "1365 자원봉사포털",
+    "changeType": "new"
+  },
+  {
+    "regDate": "",
+    "postedAt": null,
+    "deadlineDate": "2026-12-23",
+    "url": "https://www.1365.go.kr/vols/1572247904127/partcptn/timeCptn.do?type=show&progrmRegistNo=3515952",
+    "postingId": "3515952",
+    "title": "(2026년 10,11,12월) 자연생태박물관 주말체험 프로그램 진행 보조 자원봉사자 모집",
+    "organization": "부천시 공원조성과",
+    "experienceType": "volunteer",
+    "applicationStartAt": "2026-09-08",
+    "applicationEndAt": "2026-12-23",
+    "programStartAt": "2026-10-01",
+    "programEndAt": "2026-12-31",
+    "status": "모집중",
+    "region": "경기도 부천시",
+    "eligibilityText": "신청대상 성인",
+    "postingType": "experience",
+    "scheduleEvents": [
+      {
+        "type": "application_start",
+        "date": "2026-09-08",
+        "source": "list",
+        "evidence": "(2026년 10,11,12월) 자연생태박물관 주말체험 프로그램 진행 보조 자원봉사자 모집 / 경기도 부천시 / 부천시 공원조성과 / 모집중 / 봉사기간 2026.10.01~2026.12.31 / 모집기간 2026.09.08~2026.12.23 / 신청대상 성인",
+        "precision": "exact",
+        "confidence": 1
+      },
+      {
+        "type": "program_start",
+        "date": "2026-10-01",
+        "source": "list",
+        "evidence": "(2026년 10,11,12월) 자연생태박물관 주말체험 프로그램 진행 보조 자원봉사자 모집 / 경기도 부천시 / 부천시 공원조성과 / 모집중 / 봉사기간 2026.10.01~2026.12.31 / 모집기간 2026.09.08~2026.12.23 / 신청대상 성인",
+        "precision": "exact",
+        "confidence": 1
+      },
+      {
+        "type": "application_end",
+        "date": "2026-12-23",
+        "source": "list",
+        "evidence": "(2026년 10,11,12월) 자연생태박물관 주말체험 프로그램 진행 보조 자원봉사자 모집 / 경기도 부천시 / 부천시 공원조성과 / 모집중 / 봉사기간 2026.10.01~2026.12.31 / 모집기간 2026.09.08~2026.12.23 / 신청대상 성인",
+        "precision": "exact",
+        "confidence": 1
+      },
+      {
+        "type": "program_end",
+        "date": "2026-12-31",
+        "source": "list",
+        "evidence": "(2026년 10,11,12월) 자연생태박물관 주말체험 프로그램 진행 보조 자원봉사자 모집 / 경기도 부천시 / 부천시 공원조성과 / 모집중 / 봉사기간 2026.10.01~2026.12.31 / 모집기간 2026.09.08~2026.12.23 / 신청대상 성인",
+        "precision": "exact",
+        "confidence": 1
+      }
+    ],
+    "retainedSchedule": false,
+    "canonicalUrl": "https://www.1365.go.kr/vols/1572247904127/partcptn/timeCptn.do?type=show&progrmRegistNo=3515952",
+    "stableId": "1365-volunteer:id:3515952",
+    "lifecycleStatus": "fresh",
+    "fitScore": 30,
+    "fitBreakdown": {
+      "roleField": 10,
+      "gapFill": 0,
+      "eligibility": 10,
+      "location": 7,
+      "quality": 3
+    },
+    "fitReasons": [
+      "직무·분야: 박물관",
+      "목록만으로 지원요건을 확인할 수 없음"
+    ],
+    "urgencyScore": 50,
+    "eligibilityStatus": "unknown",
+    "eligibilityReasons": [
+      "목록만으로 지원요건을 확인할 수 없음"
+    ],
+    "relevanceTier": "target",
+    "relevanceReasons": [
+      "목표 직무·분야: 박물관"
+    ],
+    "userVisible": true,
+    "workLocation": {
+      "status": "partial",
+      "text": "근무지역 경기도 부천시(원문 표기)",
+      "workArea": "경기도 부천시",
+      "workAreaBasis": "posting_region"
+    },
+    "verificationStatus": "current",
+    "lastConfirmedAt": "2026-12-12T03:26:08.000Z",
+    "siteId": "1365-volunteer",
+    "siteName": "1365 자원봉사포털",
+    "changeType": "resurfaced"
+  },
+  {
+    "regDate": "",
+    "postedAt": null,
+    "deadlineDate": "2026-12-25",
+    "url": "https://www.1365.go.kr/vols/1572247904127/partcptn/timeCptn.do?type=show&progrmRegistNo=3562261",
+    "postingId": "3562261",
+    "title": "[고양어린이박물관] 7시간/ 크리스마스 체험 운영 보조 자원봉사자 모집(실적 10일뒤 입력)",
+    "organization": "고양어린이박물관",
+    "experienceType": "volunteer",
+    "applicationStartAt": "2026-12-08",
+    "applicationEndAt": "2026-12-25",
+    "programStartAt": "2026-12-01",
+    "programEndAt": "2026-12-31",
+    "status": "모집중",
+    "region": "경기도 고양시",
+    "eligibilityText": "신청대상 성인",
+    "postingType": "experience",
+    "scheduleEvents": [
+      {
+        "type": "program_start",
+        "date": "2026-12-01",
+        "source": "list",
+        "evidence": "[고양어린이박물관] 7시간/ 크리스마스 체험 운영 보조 자원봉사자 모집(실적 10일뒤 입력) / 경기도 고양시 / 고양어린이박물관 / 모집중 / 봉사기간 2026.12.01~2026.12.31 / 모집기간 2026.12.08~2026.12.25 / 신청대상 성인",
+        "precision": "exact",
+        "confidence": 1
+      },
+      {
+        "type": "application_start",
+        "date": "2026-12-08",
+        "source": "list",
+        "evidence": "[고양어린이박물관] 7시간/ 크리스마스 체험 운영 보조 자원봉사자 모집(실적 10일뒤 입력) / 경기도 고양시 / 고양어린이박물관 / 모집중 / 봉사기간 2026.12.01~2026.12.31 / 모집기간 2026.12.08~2026.12.25 / 신청대상 성인",
+        "precision": "exact",
+        "confidence": 1
+      },
+      {
+        "type": "application_end",
+        "date": "2026-12-25",
+        "source": "list",
+        "evidence": "[고양어린이박물관] 7시간/ 크리스마스 체험 운영 보조 자원봉사자 모집(실적 10일뒤 입력) / 경기도 고양시 / 고양어린이박물관 / 모집중 / 봉사기간 2026.12.01~2026.12.31 / 모집기간 2026.12.08~2026.12.25 / 신청대상 성인",
+        "precision": "exact",
+        "confidence": 1
+      },
+      {
+        "type": "program_end",
+        "date": "2026-12-31",
+        "source": "list",
+        "evidence": "[고양어린이박물관] 7시간/ 크리스마스 체험 운영 보조 자원봉사자 모집(실적 10일뒤 입력) / 경기도 고양시 / 고양어린이박물관 / 모집중 / 봉사기간 2026.12.01~2026.12.31 / 모집기간 2026.12.08~2026.12.25 / 신청대상 성인",
+        "precision": "exact",
+        "confidence": 1
+      }
+    ],
+    "retainedSchedule": false,
+    "canonicalUrl": "https://www.1365.go.kr/vols/1572247904127/partcptn/timeCptn.do?type=show&progrmRegistNo=3562261",
+    "stableId": "1365-volunteer:id:3562261",
+    "lifecycleStatus": "fresh",
+    "fitScore": 30,
+    "fitBreakdown": {
+      "roleField": 10,
+      "gapFill": 0,
+      "eligibility": 10,
+      "location": 7,
+      "quality": 3
+    },
+    "fitReasons": [
+      "직무·분야: 박물관",
+      "목록만으로 지원요건을 확인할 수 없음"
+    ],
+    "urgencyScore": 50,
+    "eligibilityStatus": "unknown",
+    "eligibilityReasons": [
+      "목록만으로 지원요건을 확인할 수 없음"
+    ],
+    "relevanceTier": "target",
+    "relevanceReasons": [
+      "목표 직무·분야: 박물관"
+    ],
+    "userVisible": true,
+    "workLocation": {
+      "status": "partial",
+      "text": "근무지역 경기도 고양시(원문 표기)",
+      "workArea": "경기도 고양시",
+      "workAreaBasis": "posting_region"
+    },
+    "verificationStatus": "current",
+    "lastConfirmedAt": "2026-12-12T03:26:08.000Z",
+    "siteId": "1365-volunteer",
+    "siteName": "1365 자원봉사포털",
+    "changeType": "new"
+  },
+  {
+    "regDate": "",
+    "postedAt": null,
+    "deadlineDate": "2026-12-13",
+    "url": "https://yw.work24.go.kr/d/a/selectWkexPrgmList.do?pgnm=%5B%E3%88%9C%EC%97%98%EC%BC%80%EC%9D%B4%EB%A7%A4%EB%8B%88%EC%A7%80%EB%A8%BC%ED%8A%B8%5D%20%EC%84%B8%EC%9D%B8%ED%8A%B8%EC%A1%B4%EC%8A%A4%20%ED%98%B8%ED%85%94%20%EB%AC%B8%ED%99%94%ED%96%89%EC%A0%95%20%EC%9D%B8%ED%84%B4%ED%98%95%20%EC%9D%BC%EA%B2%BD%ED%97%98%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8",
+    "postingId": "PG0031233202611300001",
+    "title": "[㈜엘케이매니지먼트] 세인트존스 호텔 문화행정 인턴형 일경험 프로그램",
+    "organization": "주식회사 엘케이매니지먼트",
+    "recordKind": "recruitment",
+    "experienceType": "internship",
+    "roleText": "광고·마케팅",
+    "region": "강원",
+    "applicationStartAt": "2026-12-03",
+    "applicationEndAt": "2026-12-13",
+    "programStartAt": "2026-12-21",
+    "programEndAt": "2027-02-12",
+    "postingType": "experience",
+    "scheduleEvents": [
+      {
+        "type": "application_start",
+        "date": "2026-12-03",
+        "source": "list",
+        "evidence": "[㈜엘케이매니지먼트] 세인트존스 호텔 문화행정 인턴형 일경험 프로그램 / 직무 광고·마케팅 / 지역 강원 / 모집기간 26-12-03~26-12-13 / 일경험기간 26-12-21~27-02-12 / 주식회사 엘케이매니지먼트",
+        "precision": "exact",
+        "confidence": 1
+      },
+      {
+        "type": "application_end",
+        "date": "2026-12-13",
+        "source": "list",
+        "evidence": "[㈜엘케이매니지먼트] 세인트존스 호텔 문화행정 인턴형 일경험 프로그램 / 직무 광고·마케팅 / 지역 강원 / 모집기간 26-12-03~26-12-13 / 일경험기간 26-12-21~27-02-12 / 주식회사 엘케이매니지먼트",
+        "precision": "exact",
+        "confidence": 1
+      },
+      {
+        "type": "program_start",
+        "date": "2026-12-21",
+        "source": "list",
+        "evidence": "[㈜엘케이매니지먼트] 세인트존스 호텔 문화행정 인턴형 일경험 프로그램 / 직무 광고·마케팅 / 지역 강원 / 모집기간 26-12-03~26-12-13 / 일경험기간 26-12-21~27-02-12 / 주식회사 엘케이매니지먼트",
+        "precision": "exact",
+        "confidence": 1
+      },
+      {
+        "type": "program_end",
+        "date": "2027-02-12",
+        "source": "list",
+        "evidence": "[㈜엘케이매니지먼트] 세인트존스 호텔 문화행정 인턴형 일경험 프로그램 / 직무 광고·마케팅 / 지역 강원 / 모집기간 26-12-03~26-12-13 / 일경험기간 26-12-21~27-02-12 / 주식회사 엘케이매니지먼트",
+        "precision": "exact",
+        "confidence": 1
+      }
+    ],
+    "retainedSchedule": false,
+    "canonicalUrl": "https://yw.work24.go.kr/d/a/selectWkexPrgmList.do?pgnm=%5B%E3%88%9C%EC%97%98%EC%BC%80%EC%9D%B4%EB%A7%A4%EB%8B%88%EC%A7%80%EB%A8%BC%ED%8A%B8%5D+%EC%84%B8%EC%9D%B8%ED%8A%B8%EC%A1%B4%EC%8A%A4+%ED%98%B8%ED%85%94+%EB%AC%B8%ED%99%94%ED%96%89%EC%A0%95+%EC%9D%B8%ED%84%B4%ED%98%95+%EC%9D%BC%EA%B2%BD%ED%97%98+%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8",
+    "stableId": "work24-youth:id:PG0031233202611300001",
+    "lifecycleStatus": "fresh",
+    "fitScore": 39,
+    "fitBreakdown": {
+      "roleField": 6,
+      "gapFill": 0,
+      "eligibility": 18,
+      "location": 7,
+      "quality": 8
+    },
+    "fitReasons": [
+      "기회 품질: 인턴, 일경험",
+      "신입·보조·인턴 등 지원 가능 신호"
+    ],
+    "urgencyScore": 100,
+    "eligibilityStatus": "likely_eligible",
+    "eligibilityReasons": [
+      "신입·보조·인턴 등 지원 가능 신호"
+    ],
+    "relevanceTier": "target",
+    "relevanceReasons": [
+      "목표 분야 직무경험"
+    ],
+    "userVisible": true,
+    "workLocation": {
+      "status": "partial",
+      "text": "근무지역 강원(원문 표기)",
+      "workArea": "강원",
+      "workAreaBasis": "posting_region"
+    },
+    "verificationStatus": "current",
+    "lastConfirmedAt": "2026-12-12T03:22:23.000Z",
+    "siteId": "work24-youth",
+    "siteName": "고용24 청년일경험",
+    "changeType": "new"
+  },
+  {
+    "regDate": "",
+    "postedAt": null,
+    "deadlineDate": "2026-12-13",
+    "url": "https://yw.work24.go.kr/d/a/selectWkexPrgmList.do?pgnm=%5B%ED%95%98%EC%9D%B4%ED%8D%BC%EB%A6%AC%EC%A6%98%5D%20%EB%AF%B8%EB%9E%98%EB%82%B4%EC%9D%BC%20%EC%9D%BC%EA%B2%BD%ED%97%98(%EC%8A%A4%ED%83%80%ED%8A%B8%EC%97%85%209%EC%B0%A8)%20-%20%EA%B2%BD%EC%98%81%EC%82%AC%EB%AC%B4",
+    "postingId": "PG0031119202612020002",
+    "title": "[하이퍼리즘] 미래내일 일경험(스타트업 9차) - 경영사무",
+    "organization": "하이퍼리즘 유한책임회사(HYPERITHM LLC)",
+    "recordKind": "recruitment",
+    "experienceType": "internship",
+    "roleText": "경영·사무",
+    "region": "서울",
+    "applicationStartAt": "2026-12-07",
+    "applicationEndAt": "2026-12-13",
+    "programStartAt": "2026-12-28",
+    "programEndAt": "2027-02-19",
+    "postingType": "experience",
+    "scheduleEvents": [
+      {
+        "type": "application_start",
+        "date": "2026-12-07",
+        "source": "list",
+        "evidence": "[하이퍼리즘] 미래내일 일경험(스타트업 9차) - 경영사무 / 직무 경영·사무 / 지역 서울 / 모집기간 26-12-07~26-12-13 / 일경험기간 26-12-28~27-02-19 / 하이퍼리즘 유한책임회사(HYPERITHM LLC)",
+        "precision": "exact",
+        "confidence": 1
+      },
+      {
+        "type": "application_end",
+        "date": "2026-12-13",
+        "source": "list",
+        "evidence": "[하이퍼리즘] 미래내일 일경험(스타트업 9차) - 경영사무 / 직무 경영·사무 / 지역 서울 / 모집기간 26-12-07~26-12-13 / 일경험기간 26-12-28~27-02-19 / 하이퍼리즘 유한책임회사(HYPERITHM LLC)",
+        "precision": "exact",
+        "confidence": 1
+      },
+      {
+        "type": "program_start",
+        "date": "2026-12-28",
+        "source": "list",
+        "evidence": "[하이퍼리즘] 미래내일 일경험(스타트업 9차) - 경영사무 / 직무 경영·사무 / 지역 서울 / 모집기간 26-12-07~26-12-13 / 일경험기간 26-12-28~27-02-19 / 하이퍼리즘 유한책임회사(HYPERITHM LLC)",
+        "precision": "exact",
+        "confidence": 1
+      },
+      {
+        "type": "program_end",
+        "date": "2027-02-19",
+        "source": "list",
+        "evidence": "[하이퍼리즘] 미래내일 일경험(스타트업 9차) - 경영사무 / 직무 경영·사무 / 지역 서울 / 모집기간 26-12-07~26-12-13 / 일경험기간 26-12-28~27-02-19 / 하이퍼리즘 유한책임회사(HYPERITHM LLC)",
+        "precision": "exact",
+        "confidence": 1
+      }
+    ],
+    "retainedSchedule": false,
+    "canonicalUrl": "https://yw.work24.go.kr/d/a/selectWkexPrgmList.do?pgnm=%5B%ED%95%98%EC%9D%B4%ED%8D%BC%EB%A6%AC%EC%A6%98%5D+%EB%AF%B8%EB%9E%98%EB%82%B4%EC%9D%BC+%EC%9D%BC%EA%B2%BD%ED%97%98%28%EC%8A%A4%ED%83%80%ED%8A%B8%EC%97%85+9%EC%B0%A8%29+-+%EA%B2%BD%EC%98%81%EC%82%AC%EB%AC%B4",
+    "stableId": "work24-youth:id:PG0031119202612020002",
+    "lifecycleStatus": "fresh",
+    "fitScore": 29,
+    "fitBreakdown": {
+      "roleField": 0,
+      "gapFill": 0,
+      "eligibility": 18,
+      "location": 7,
+      "quality": 4
+    },
+    "fitReasons": [
+      "기회 품질: 일경험",
+      "신입·보조·인턴 등 지원 가능 신호"
+    ],
+    "urgencyScore": 100,
+    "eligibilityStatus": "likely_eligible",
+    "eligibilityReasons": [
+      "신입·보조·인턴 등 지원 가능 신호"
+    ],
+    "relevanceTier": "adjacent",
+    "relevanceReasons": [
+      "수도권 사무·행정 경험 — 학예 경력인정은 미확인"
+    ],
+    "userVisible": true,
+    "workLocation": {
+      "status": "partial",
+      "text": "근무지역 서울(원문 표기)",
+      "workArea": "서울",
+      "workAreaBasis": "posting_region"
+    },
+    "verificationStatus": "current",
+    "lastConfirmedAt": "2026-12-12T03:22:23.000Z",
+    "siteId": "work24-youth",
+    "siteName": "고용24 청년일경험",
+    "changeType": "new"
+  },
+  {
+    "regDate": "",
+    "postedAt": null,
+    "deadlineDate": "2026-12-15",
+    "url": "https://yw.work24.go.kr/d/a/selectWkexPrgmList.do?pgnm=(%EA%B5%AD%EC%B7%A8%EC%97%B0%EA%B3%84%ED%98%95)%20%5B%EA%B5%BF%EC%BB%B4%ED%8D%BC%EB%8B%88%5D%20%EA%B2%BD%EC%98%81%EC%82%AC%EB%AC%B4%20%EB%8A%A5%EB%A0%A5%ED%96%A5%EC%83%81%20%EC%9D%BC%EA%B2%BD%ED%97%98%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8",
+    "postingId": "PG0020406202612040001",
+    "title": "(국취연계형) [굿컴퍼니] 경영사무 능력향상 일경험 프로그램",
+    "organization": "주식회사굿컴퍼니",
+    "recordKind": "recruitment",
+    "experienceType": "internship",
+    "roleText": "경영·사무",
+    "region": "경기",
+    "applicationStartAt": "2026-12-07",
+    "applicationEndAt": "2026-12-15",
+    "programStartAt": "2026-12-28",
+    "programEndAt": "2027-01-22",
+    "postingType": "experience",
+    "scheduleEvents": [
+      {
+        "type": "application_start",
+        "date": "2026-12-07",
+        "source": "list",
+        "evidence": "(국취연계형) [굿컴퍼니] 경영사무 능력향상 일경험 프로그램 / 직무 경영·사무 / 지역 경기 / 모집기간 26-12-07~26-12-15 / 일경험기간 26-12-28~27-01-22 / 주식회사굿컴퍼니",
+        "precision": "exact",
+        "confidence": 1
+      },
+      {
+        "type": "application_end",
+        "date": "2026-12-15",
+        "source": "list",
+        "evidence": "(국취연계형) [굿컴퍼니] 경영사무 능력향상 일경험 프로그램 / 직무 경영·사무 / 지역 경기 / 모집기간 26-12-07~26-12-15 / 일경험기간 26-12-28~27-01-22 / 주식회사굿컴퍼니",
+        "precision": "exact",
+        "confidence": 1
+      },
+      {
+        "type": "program_start",
+        "date": "2026-12-28",
+        "source": "list",
+        "evidence": "(국취연계형) [굿컴퍼니] 경영사무 능력향상 일경험 프로그램 / 직무 경영·사무 / 지역 경기 / 모집기간 26-12-07~26-12-15 / 일경험기간 26-12-28~27-01-22 / 주식회사굿컴퍼니",
+        "precision": "exact",
+        "confidence": 1
+      },
+      {
+        "type": "program_end",
+        "date": "2027-01-22",
+        "source": "list",
+        "evidence": "(국취연계형) [굿컴퍼니] 경영사무 능력향상 일경험 프로그램 / 직무 경영·사무 / 지역 경기 / 모집기간 26-12-07~26-12-15 / 일경험기간 26-12-28~27-01-22 / 주식회사굿컴퍼니",
+        "precision": "exact",
+        "confidence": 1
+      }
+    ],
+    "retainedSchedule": false,
+    "canonicalUrl": "https://yw.work24.go.kr/d/a/selectWkexPrgmList.do?pgnm=%28%EA%B5%AD%EC%B7%A8%EC%97%B0%EA%B3%84%ED%98%95%29+%5B%EA%B5%BF%EC%BB%B4%ED%8D%BC%EB%8B%88%5D+%EA%B2%BD%EC%98%81%EC%82%AC%EB%AC%B4+%EB%8A%A5%EB%A0%A5%ED%96%A5%EC%83%81+%EC%9D%BC%EA%B2%BD%ED%97%98+%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8",
+    "stableId": "work24-youth:id:PG0020406202612040001",
+    "lifecycleStatus": "fresh",
+    "fitScore": 29,
+    "fitBreakdown": {
+      "roleField": 0,
+      "gapFill": 0,
+      "eligibility": 18,
+      "location": 7,
+      "quality": 4
+    },
+    "fitReasons": [
+      "기회 품질: 일경험",
+      "신입·보조·인턴 등 지원 가능 신호"
+    ],
+    "urgencyScore": 90,
+    "eligibilityStatus": "likely_eligible",
+    "eligibilityReasons": [
+      "신입·보조·인턴 등 지원 가능 신호"
+    ],
+    "relevanceTier": "adjacent",
+    "relevanceReasons": [
+      "수도권 사무·행정 경험 — 학예 경력인정은 미확인"
+    ],
+    "userVisible": true,
+    "workLocation": {
+      "status": "partial",
+      "text": "근무지역 경기(원문 표기)",
+      "workArea": "경기",
+      "workAreaBasis": "posting_region"
+    },
+    "verificationStatus": "current",
+    "lastConfirmedAt": "2026-12-12T03:22:23.000Z",
+    "siteId": "work24-youth",
+    "siteName": "고용24 청년일경험",
+    "changeType": "new"
+  },
+  {
+    "regDate": "",
+    "postedAt": null,
+    "deadlineDate": "2026-12-15",
+    "url": "https://yw.work24.go.kr/d/a/selectWkexPrgmList.do?pgnm=(%EA%B5%AD%EC%B7%A8%EC%97%B0%EA%B3%84%ED%98%95)%20%5B%EB%8B%A4%EB%B9%88%EC%B9%98%EC%BB%A4%EB%AE%A4%EB%8B%88%EC%BC%80%EC%9D%B4%EC%85%98%5D%20%EA%B2%BD%EC%98%81%EC%82%AC%EB%AC%B4%20%EB%8A%A5%EB%A0%A5%ED%96%A5%EC%83%81%20%EC%9D%BC%EA%B2%BD%ED%97%98%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8",
+    "postingId": "PG0020406202612040005",
+    "title": "(국취연계형) [다빈치커뮤니케이션] 경영사무 능력향상 일경험 프로그램",
+    "organization": "주식회사다빈치커뮤니케이션",
+    "recordKind": "recruitment",
+    "experienceType": "internship",
+    "roleText": "경영·사무",
+    "region": "서울",
+    "applicationStartAt": "2026-12-07",
+    "applicationEndAt": "2026-12-15",
+    "programStartAt": "2026-12-28",
+    "programEndAt": "2027-01-22",
+    "postingType": "experience",
+    "scheduleEvents": [
+      {
+        "type": "application_start",
+        "date": "2026-12-07",
+        "source": "list",
+        "evidence": "(국취연계형) [다빈치커뮤니케이션] 경영사무 능력향상 일경험 프로그램 / 직무 경영·사무 / 지역 서울 / 모집기간 26-12-07~26-12-15 / 일경험기간 26-12-28~27-01-22 / 주식회사다빈치커뮤니케이션",
+        "precision": "exact",
+        "confidence": 1
+      },
+      {
+        "type": "application_end",
+        "date": "2026-12-15",
+        "source": "list",
+        "evidence": "(국취연계형) [다빈치커뮤니케이션] 경영사무 능력향상 일경험 프로그램 / 직무 경영·사무 / 지역 서울 / 모집기간 26-12-07~26-12-15 / 일경험기간 26-12-28~27-01-22 / 주식회사다빈치커뮤니케이션",
+        "precision": "exact",
+        "confidence": 1
+      },
+      {
+        "type": "program_start",
+        "date": "2026-12-28",
+        "source": "list",
+        "evidence": "(국취연계형) [다빈치커뮤니케이션] 경영사무 능력향상 일경험 프로그램 / 직무 경영·사무 / 지역 서울 / 모집기간 26-12-07~26-12-15 / 일경험기간 26-12-28~27-01-22 / 주식회사다빈치커뮤니케이션",
+        "precision": "exact",
+        "confidence": 1
+      },
+      {
+        "type": "program_end",
+        "date": "2027-01-22",
+        "source": "list",
+        "evidence": "(국취연계형) [다빈치커뮤니케이션] 경영사무 능력향상 일경험 프로그램 / 직무 경영·사무 / 지역 서울 / 모집기간 26-12-07~26-12-15 / 일경험기간 26-12-28~27-01-22 / 주식회사다빈치커뮤니케이션",
+        "precision": "exact",
+        "confidence": 1
+      }
+    ],
+    "retainedSchedule": false,
+    "canonicalUrl": "https://yw.work24.go.kr/d/a/selectWkexPrgmList.do?pgnm=%28%EA%B5%AD%EC%B7%A8%EC%97%B0%EA%B3%84%ED%98%95%29+%5B%EB%8B%A4%EB%B9%88%EC%B9%98%EC%BB%A4%EB%AE%A4%EB%8B%88%EC%BC%80%EC%9D%B4%EC%85%98%5D+%EA%B2%BD%EC%98%81%EC%82%AC%EB%AC%B4+%EB%8A%A5%EB%A0%A5%ED%96%A5%EC%83%81+%EC%9D%BC%EA%B2%BD%ED%97%98+%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8",
+    "stableId": "work24-youth:id:PG0020406202612040005",
+    "lifecycleStatus": "fresh",
+    "fitScore": 29,
+    "fitBreakdown": {
+      "roleField": 0,
+      "gapFill": 0,
+      "eligibility": 18,
+      "location": 7,
+      "quality": 4
+    },
+    "fitReasons": [
+      "기회 품질: 일경험",
+      "신입·보조·인턴 등 지원 가능 신호"
+    ],
+    "urgencyScore": 90,
+    "eligibilityStatus": "likely_eligible",
+    "eligibilityReasons": [
+      "신입·보조·인턴 등 지원 가능 신호"
+    ],
+    "relevanceTier": "adjacent",
+    "relevanceReasons": [
+      "수도권 사무·행정 경험 — 학예 경력인정은 미확인"
+    ],
+    "userVisible": true,
+    "workLocation": {
+      "status": "partial",
+      "text": "근무지역 서울(원문 표기)",
+      "workArea": "서울",
+      "workAreaBasis": "posting_region"
+    },
+    "verificationStatus": "current",
+    "lastConfirmedAt": "2026-12-12T03:22:23.000Z",
+    "siteId": "work24-youth",
+    "siteName": "고용24 청년일경험",
+    "changeType": "new"
+  },
+  {
+    "regDate": "",
+    "postedAt": null,
+    "deadlineDate": "2026-12-15",
+    "url": "https://yw.work24.go.kr/d/a/selectWkexPrgmList.do?pgnm=(%EA%B5%AD%EC%B7%A8%EC%97%B0%EA%B3%84%ED%98%95)%20%5B%EB%AA%A8%EB%AA%A8%EB%9E%A9%EC%8A%A4%5D%20%EA%B2%BD%EC%98%81%EC%82%AC%EB%AC%B4%20%EB%8A%A5%EB%A0%A5%ED%96%A5%EC%83%81%20%EC%9D%BC%EA%B2%BD%ED%97%98%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8",
+    "postingId": "PG0020406202612040007",
+    "title": "(국취연계형) [모모랩스] 경영사무 능력향상 일경험 프로그램",
+    "organization": "주식회사 모모랩스",
+    "recordKind": "recruitment",
+    "experienceType": "internship",
+    "roleText": "경영·사무",
+    "region": "서울",
+    "applicationStartAt": "2026-12-07",
+    "applicationEndAt": "2026-12-15",
+    "programStartAt": "2026-12-28",
+    "programEndAt": "2027-01-22",
+    "postingType": "experience",
+    "scheduleEvents": [
+      {
+        "type": "application_start",
+        "date": "2026-12-07",
+        "source": "list",
+        "evidence": "(국취연계형) [모모랩스] 경영사무 능력향상 일경험 프로그램 / 직무 경영·사무 / 지역 서울 / 모집기간 26-12-07~26-12-15 / 일경험기간 26-12-28~27-01-22 / 주식회사 모모랩스",
+        "precision": "exact",
+        "confidence": 1
+      },
+      {
+        "type": "application_end",
+        "date": "2026-12-15",
+        "source": "list",
+        "evidence": "(국취연계형) [모모랩스] 경영사무 능력향상 일경험 프로그램 / 직무 경영·사무 / 지역 서울 / 모집기간 26-12-07~26-12-15 / 일경험기간 26-12-28~27-01-22 / 주식회사 모모랩스",
+        "precision": "exact",
+        "confidence": 1
+      },
+      {
+        "type": "program_start",
+        "date": "2026-12-28",
+        "source": "list",
+        "evidence": "(국취연계형) [모모랩스] 경영사무 능력향상 일경험 프로그램 / 직무 경영·사무 / 지역 서울 / 모집기간 26-12-07~26-12-15 / 일경험기간 26-12-28~27-01-22 / 주식회사 모모랩스",
+        "precision": "exact",
+        "confidence": 1
+      },
+      {
+        "type": "program_end",
+        "date": "2027-01-22",
+        "source": "list",
+        "evidence": "(국취연계형) [모모랩스] 경영사무 능력향상 일경험 프로그램 / 직무 경영·사무 / 지역 서울 / 모집기간 26-12-07~26-12-15 / 일경험기간 26-12-28~27-01-22 / 주식회사 모모랩스",
+        "precision": "exact",
+        "confidence": 1
+      }
+    ],
+    "retainedSchedule": false,
+    "canonicalUrl": "https://yw.work24.go.kr/d/a/selectWkexPrgmList.do?pgnm=%28%EA%B5%AD%EC%B7%A8%EC%97%B0%EA%B3%84%ED%98%95%29+%5B%EB%AA%A8%EB%AA%A8%EB%9E%A9%EC%8A%A4%5D+%EA%B2%BD%EC%98%81%EC%82%AC%EB%AC%B4+%EB%8A%A5%EB%A0%A5%ED%96%A5%EC%83%81+%EC%9D%BC%EA%B2%BD%ED%97%98+%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8",
+    "stableId": "work24-youth:id:PG0020406202612040007",
+    "lifecycleStatus": "fresh",
+    "fitScore": 29,
+    "fitBreakdown": {
+      "roleField": 0,
+      "gapFill": 0,
+      "eligibility": 18,
+      "location": 7,
+      "quality": 4
+    },
+    "fitReasons": [
+      "기회 품질: 일경험",
+      "신입·보조·인턴 등 지원 가능 신호"
+    ],
+    "urgencyScore": 90,
+    "eligibilityStatus": "likely_eligible",
+    "eligibilityReasons": [
+      "신입·보조·인턴 등 지원 가능 신호"
+    ],
+    "relevanceTier": "adjacent",
+    "relevanceReasons": [
+      "수도권 사무·행정 경험 — 학예 경력인정은 미확인"
+    ],
+    "userVisible": true,
+    "workLocation": {
+      "status": "partial",
+      "text": "근무지역 서울(원문 표기)",
+      "workArea": "서울",
+      "workAreaBasis": "posting_region"
+    },
+    "verificationStatus": "current",
+    "lastConfirmedAt": "2026-12-12T03:22:23.000Z",
+    "siteId": "work24-youth",
+    "siteName": "고용24 청년일경험",
+    "changeType": "new"
+  },
+  {
+    "regDate": "",
+    "postedAt": null,
+    "deadlineDate": "2026-12-15",
+    "url": "https://yw.work24.go.kr/d/a/selectWkexPrgmList.do?pgnm=(%EA%B5%AD%EC%B7%A8%EC%97%B0%EA%B3%84%ED%98%95)%20%5B%EC%98%AC%EB%B0%94%EB%A5%B8%EB%84%A4%ED%8A%B8%EC%9B%8D%EC%8A%A4%5D%20%EA%B2%BD%EC%98%81%EC%82%AC%EB%AC%B4%20%EB%8A%A5%EB%A0%A5%ED%96%A5%EC%83%81%20%EC%9D%BC%EA%B2%BD%ED%97%98%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8",
+    "postingId": "PG0020406202612070001",
+    "title": "(국취연계형) [올바른네트웍스] 경영사무 능력향상 일경험 프로그램",
+    "organization": "(주) 올바른네트웍스",
+    "recordKind": "recruitment",
+    "experienceType": "internship",
+    "roleText": "경영·사무",
+    "region": "서울",
+    "applicationStartAt": "2026-12-08",
+    "applicationEndAt": "2026-12-15",
+    "programStartAt": "2026-12-28",
+    "programEndAt": "2027-01-22",
+    "postingType": "experience",
+    "scheduleEvents": [
+      {
+        "type": "application_start",
+        "date": "2026-12-08",
+        "source": "list",
+        "evidence": "(국취연계형) [올바른네트웍스] 경영사무 능력향상 일경험 프로그램 / 직무 경영·사무 / 지역 서울 / 모집기간 26-12-08~26-12-15 / 일경험기간 26-12-28~27-01-22 / (주) 올바른네트웍스",
+        "precision": "exact",
+        "confidence": 1
+      },
+      {
+        "type": "application_end",
+        "date": "2026-12-15",
+        "source": "list",
+        "evidence": "(국취연계형) [올바른네트웍스] 경영사무 능력향상 일경험 프로그램 / 직무 경영·사무 / 지역 서울 / 모집기간 26-12-08~26-12-15 / 일경험기간 26-12-28~27-01-22 / (주) 올바른네트웍스",
+        "precision": "exact",
+        "confidence": 1
+      },
+      {
+        "type": "program_start",
+        "date": "2026-12-28",
+        "source": "list",
+        "evidence": "(국취연계형) [올바른네트웍스] 경영사무 능력향상 일경험 프로그램 / 직무 경영·사무 / 지역 서울 / 모집기간 26-12-08~26-12-15 / 일경험기간 26-12-28~27-01-22 / (주) 올바른네트웍스",
+        "precision": "exact",
+        "confidence": 1
+      },
+      {
+        "type": "program_end",
+        "date": "2027-01-22",
+        "source": "list",
+        "evidence": "(국취연계형) [올바른네트웍스] 경영사무 능력향상 일경험 프로그램 / 직무 경영·사무 / 지역 서울 / 모집기간 26-12-08~26-12-15 / 일경험기간 26-12-28~27-01-22 / (주) 올바른네트웍스",
+        "precision": "exact",
+        "confidence": 1
+      }
+    ],
+    "retainedSchedule": false,
+    "canonicalUrl": "https://yw.work24.go.kr/d/a/selectWkexPrgmList.do?pgnm=%28%EA%B5%AD%EC%B7%A8%EC%97%B0%EA%B3%84%ED%98%95%29+%5B%EC%98%AC%EB%B0%94%EB%A5%B8%EB%84%A4%ED%8A%B8%EC%9B%8D%EC%8A%A4%5D+%EA%B2%BD%EC%98%81%EC%82%AC%EB%AC%B4+%EB%8A%A5%EB%A0%A5%ED%96%A5%EC%83%81+%EC%9D%BC%EA%B2%BD%ED%97%98+%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8",
+    "stableId": "work24-youth:id:PG0020406202612070001",
+    "lifecycleStatus": "fresh",
+    "fitScore": 29,
+    "fitBreakdown": {
+      "roleField": 0,
+      "gapFill": 0,
+      "eligibility": 18,
+      "location": 7,
+      "quality": 4
+    },
+    "fitReasons": [
+      "기회 품질: 일경험",
+      "신입·보조·인턴 등 지원 가능 신호"
+    ],
+    "urgencyScore": 90,
+    "eligibilityStatus": "likely_eligible",
+    "eligibilityReasons": [
+      "신입·보조·인턴 등 지원 가능 신호"
+    ],
+    "relevanceTier": "adjacent",
+    "relevanceReasons": [
+      "수도권 사무·행정 경험 — 학예 경력인정은 미확인"
+    ],
+    "userVisible": true,
+    "workLocation": {
+      "status": "partial",
+      "text": "근무지역 서울(원문 표기)",
+      "workArea": "서울",
+      "workAreaBasis": "posting_region"
+    },
+    "verificationStatus": "current",
+    "lastConfirmedAt": "2026-12-12T03:22:23.000Z",
+    "siteId": "work24-youth",
+    "siteName": "고용24 청년일경험",
+    "changeType": "new"
+  },
+  {
+    "regDate": "",
+    "postedAt": null,
+    "deadlineDate": "2026-12-15",
+    "url": "https://yw.work24.go.kr/d/a/selectWkexPrgmList.do?pgnm=(%EA%B5%AD%EC%B7%A8%EC%97%B0%EA%B3%84%ED%98%95)%20%5B%EC%BC%80%EC%9D%B4%EC%9B%90%5D%20%EA%B2%BD%EC%98%81%EC%82%AC%EB%AC%B4%20%EB%8A%A5%EB%A0%A5%ED%96%A5%EC%83%81%20%EC%9D%BC%EA%B2%BD%ED%97%98%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8",
+    "postingId": "PG0020406202612040014",
+    "title": "(국취연계형) [케이원] 경영사무 능력향상 일경험 프로그램",
+    "organization": "주식회사 케이원",
+    "recordKind": "recruitment",
+    "experienceType": "internship",
+    "roleText": "경영·사무",
+    "region": "서울",
+    "applicationStartAt": "2026-12-07",
+    "applicationEndAt": "2026-12-15",
+    "programStartAt": "2026-12-28",
+    "programEndAt": "2027-01-22",
+    "postingType": "experience",
+    "scheduleEvents": [
+      {
+        "type": "application_start",
+        "date": "2026-12-07",
+        "source": "list",
+        "evidence": "(국취연계형) [케이원] 경영사무 능력향상 일경험 프로그램 / 직무 경영·사무 / 지역 서울 / 모집기간 26-12-07~26-12-15 / 일경험기간 26-12-28~27-01-22 / 주식회사 케이원",
+        "precision": "exact",
+        "confidence": 1
+      },
+      {
+        "type": "application_end",
+        "date": "2026-12-15",
+        "source": "list",
+        "evidence": "(국취연계형) [케이원] 경영사무 능력향상 일경험 프로그램 / 직무 경영·사무 / 지역 서울 / 모집기간 26-12-07~26-12-15 / 일경험기간 26-12-28~27-01-22 / 주식회사 케이원",
+        "precision": "exact",
+        "confidence": 1
+      },
+      {
+        "type": "program_start",
+        "date": "2026-12-28",
+        "source": "list",
+        "evidence": "(국취연계형) [케이원] 경영사무 능력향상 일경험 프로그램 / 직무 경영·사무 / 지역 서울 / 모집기간 26-12-07~26-12-15 / 일경험기간 26-12-28~27-01-22 / 주식회사 케이원",
+        "precision": "exact",
+        "confidence": 1
+      },
+      {
+        "type": "program_end",
+        "date": "2027-01-22",
+        "source": "list",
+        "evidence": "(국취연계형) [케이원] 경영사무 능력향상 일경험 프로그램 / 직무 경영·사무 / 지역 서울 / 모집기간 26-12-07~26-12-15 / 일경험기간 26-12-28~27-01-22 / 주식회사 케이원",
+        "precision": "exact",
+        "confidence": 1
+      }
+    ],
+    "retainedSchedule": false,
+    "canonicalUrl": "https://yw.work24.go.kr/d/a/selectWkexPrgmList.do?pgnm=%28%EA%B5%AD%EC%B7%A8%EC%97%B0%EA%B3%84%ED%98%95%29+%5B%EC%BC%80%EC%9D%B4%EC%9B%90%5D+%EA%B2%BD%EC%98%81%EC%82%AC%EB%AC%B4+%EB%8A%A5%EB%A0%A5%ED%96%A5%EC%83%81+%EC%9D%BC%EA%B2%BD%ED%97%98+%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8",
+    "stableId": "work24-youth:id:PG0020406202612040014",
+    "lifecycleStatus": "fresh",
+    "fitScore": 29,
+    "fitBreakdown": {
+      "roleField": 0,
+      "gapFill": 0,
+      "eligibility": 18,
+      "location": 7,
+      "quality": 4
+    },
+    "fitReasons": [
+      "기회 품질: 일경험",
+      "신입·보조·인턴 등 지원 가능 신호"
+    ],
+    "urgencyScore": 90,
+    "eligibilityStatus": "likely_eligible",
+    "eligibilityReasons": [
+      "신입·보조·인턴 등 지원 가능 신호"
+    ],
+    "relevanceTier": "adjacent",
+    "relevanceReasons": [
+      "수도권 사무·행정 경험 — 학예 경력인정은 미확인"
+    ],
+    "userVisible": true,
+    "workLocation": {
+      "status": "partial",
+      "text": "근무지역 서울(원문 표기)",
+      "workArea": "서울",
+      "workAreaBasis": "posting_region"
+    },
+    "verificationStatus": "current",
+    "lastConfirmedAt": "2026-12-12T03:22:23.000Z",
+    "siteId": "work24-youth",
+    "siteName": "고용24 청년일경험",
+    "changeType": "new"
+  },
+  {
+    "regDate": "",
+    "postedAt": null,
+    "deadlineDate": "2026-12-15",
+    "url": "https://yw.work24.go.kr/d/a/selectWkexPrgmList.do?pgnm=(%EA%B5%AD%EC%B7%A8%EC%97%B0%EA%B3%84%ED%98%95)%20%5B%ED%85%8C%EB%A5%B4%ED%85%90%5D%20%EA%B2%BD%EC%98%81%EC%82%AC%EB%AC%B4%20%EB%8A%A5%EB%A0%A5%ED%96%A5%EC%83%81%20%EC%9D%BC%EA%B2%BD%ED%97%98%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8%20(2%EC%B0%A8)",
+    "postingId": "PG0020406202612040016",
+    "title": "(국취연계형) [테르텐] 경영사무 능력향상 일경험 프로그램 (2차)",
+    "organization": "（주）테르텐",
+    "recordKind": "recruitment",
+    "experienceType": "internship",
+    "roleText": "경영·사무",
+    "region": "서울",
+    "applicationStartAt": "2026-12-07",
+    "applicationEndAt": "2026-12-15",
+    "programStartAt": "2026-12-28",
+    "programEndAt": "2027-01-22",
+    "postingType": "experience",
+    "scheduleEvents": [
+      {
+        "type": "application_start",
+        "date": "2026-12-07",
+        "source": "list",
+        "evidence": "(국취연계형) [테르텐] 경영사무 능력향상 일경험 프로그램 (2차) / 직무 경영·사무 / 지역 서울 / 모집기간 26-12-07~26-12-15 / 일경험기간 26-12-28~27-01-22 / （주）테르텐",
+        "precision": "exact",
+        "confidence": 1
+      },
+      {
+        "type": "application_end",
+        "date": "2026-12-15",
+        "source": "list",
+        "evidence": "(국취연계형) [테르텐] 경영사무 능력향상 일경험 프로그램 (2차) / 직무 경영·사무 / 지역 서울 / 모집기간 26-12-07~26-12-15 / 일경험기간 26-12-28~27-01-22 / （주）테르텐",
+        "precision": "exact",
+        "confidence": 1
+      },
+      {
+        "type": "program_start",
+        "date": "2026-12-28",
+        "source": "list",
+        "evidence": "(국취연계형) [테르텐] 경영사무 능력향상 일경험 프로그램 (2차) / 직무 경영·사무 / 지역 서울 / 모집기간 26-12-07~26-12-15 / 일경험기간 26-12-28~27-01-22 / （주）테르텐",
+        "precision": "exact",
+        "confidence": 1
+      },
+      {
+        "type": "program_end",
+        "date": "2027-01-22",
+        "source": "list",
+        "evidence": "(국취연계형) [테르텐] 경영사무 능력향상 일경험 프로그램 (2차) / 직무 경영·사무 / 지역 서울 / 모집기간 26-12-07~26-12-15 / 일경험기간 26-12-28~27-01-22 / （주）테르텐",
+        "precision": "exact",
+        "confidence": 1
+      }
+    ],
+    "retainedSchedule": false,
+    "canonicalUrl": "https://yw.work24.go.kr/d/a/selectWkexPrgmList.do?pgnm=%28%EA%B5%AD%EC%B7%A8%EC%97%B0%EA%B3%84%ED%98%95%29+%5B%ED%85%8C%EB%A5%B4%ED%85%90%5D+%EA%B2%BD%EC%98%81%EC%82%AC%EB%AC%B4+%EB%8A%A5%EB%A0%A5%ED%96%A5%EC%83%81+%EC%9D%BC%EA%B2%BD%ED%97%98+%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8+%282%EC%B0%A8%29",
+    "stableId": "work24-youth:id:PG0020406202612040016",
+    "lifecycleStatus": "fresh",
+    "fitScore": 29,
+    "fitBreakdown": {
+      "roleField": 0,
+      "gapFill": 0,
+      "eligibility": 18,
+      "location": 7,
+      "quality": 4
+    },
+    "fitReasons": [
+      "기회 품질: 일경험",
+      "신입·보조·인턴 등 지원 가능 신호"
+    ],
+    "urgencyScore": 90,
+    "eligibilityStatus": "likely_eligible",
+    "eligibilityReasons": [
+      "신입·보조·인턴 등 지원 가능 신호"
+    ],
+    "relevanceTier": "adjacent",
+    "relevanceReasons": [
+      "수도권 사무·행정 경험 — 학예 경력인정은 미확인"
+    ],
+    "userVisible": true,
+    "workLocation": {
+      "status": "partial",
+      "text": "근무지역 서울(원문 표기)",
+      "workArea": "서울",
+      "workAreaBasis": "posting_region"
+    },
+    "verificationStatus": "current",
+    "lastConfirmedAt": "2026-12-12T03:22:23.000Z",
+    "siteId": "work24-youth",
+    "siteName": "고용24 청년일경험",
+    "changeType": "new"
+  },
+  {
+    "regDate": "",
+    "postedAt": null,
+    "deadlineDate": "2026-12-15",
+    "url": "https://yw.work24.go.kr/d/a/selectWkexPrgmList.do?pgnm=(%EA%B5%AD%EC%B7%A8%EC%97%B0%EA%B3%84%ED%98%95)%20%5B%ED%9A%A8%EC%84%B1STTGDC%5D%20%EA%B2%BD%EC%98%81%EC%82%AC%EB%AC%B4%20%EB%8A%A5%EB%A0%A5%ED%96%A5%EC%83%81%20%EC%9D%BC%EA%B2%BD%ED%97%98%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8%20(%EB%B3%B8%EC%82%AC-4%EC%B0%A8)",
+    "postingId": "PG0020406202612040021",
+    "title": "(국취연계형) [효성STTGDC] 경영사무 능력향상 일경험 프로그램 (본사-4차)",
+    "organization": "효성에스티티지디씨 주식회사",
+    "recordKind": "recruitment",
+    "experienceType": "internship",
+    "roleText": "경영·사무",
+    "region": "서울",
+    "applicationStartAt": "2026-12-07",
+    "applicationEndAt": "2026-12-15",
+    "programStartAt": "2026-12-28",
+    "programEndAt": "2027-01-22",
+    "postingType": "experience",
+    "scheduleEvents": [
+      {
+        "type": "application_start",
+        "date": "2026-12-07",
+        "source": "list",
+        "evidence": "(국취연계형) [효성STTGDC] 경영사무 능력향상 일경험 프로그램 (본사-4차) / 직무 경영·사무 / 지역 서울 / 모집기간 26-12-07~26-12-15 / 일경험기간 26-12-28~27-01-22 / 효성에스티티지디씨 주식회사",
+        "precision": "exact",
+        "confidence": 1
+      },
+      {
+        "type": "application_end",
+        "date": "2026-12-15",
+        "source": "list",
+        "evidence": "(국취연계형) [효성STTGDC] 경영사무 능력향상 일경험 프로그램 (본사-4차) / 직무 경영·사무 / 지역 서울 / 모집기간 26-12-07~26-12-15 / 일경험기간 26-12-28~27-01-22 / 효성에스티티지디씨 주식회사",
+        "precision": "exact",
+        "confidence": 1
+      },
+      {
+        "type": "program_start",
+        "date": "2026-12-28",
+        "source": "list",
+        "evidence": "(국취연계형) [효성STTGDC] 경영사무 능력향상 일경험 프로그램 (본사-4차) / 직무 경영·사무 / 지역 서울 / 모집기간 26-12-07~26-12-15 / 일경험기간 26-12-28~27-01-22 / 효성에스티티지디씨 주식회사",
+        "precision": "exact",
+        "confidence": 1
+      },
+      {
+        "type": "program_end",
+        "date": "2027-01-22",
+        "source": "list",
+        "evidence": "(국취연계형) [효성STTGDC] 경영사무 능력향상 일경험 프로그램 (본사-4차) / 직무 경영·사무 / 지역 서울 / 모집기간 26-12-07~26-12-15 / 일경험기간 26-12-28~27-01-22 / 효성에스티티지디씨 주식회사",
+        "precision": "exact",
+        "confidence": 1
+      }
+    ],
+    "retainedSchedule": false,
+    "canonicalUrl": "https://yw.work24.go.kr/d/a/selectWkexPrgmList.do?pgnm=%28%EA%B5%AD%EC%B7%A8%EC%97%B0%EA%B3%84%ED%98%95%29+%5B%ED%9A%A8%EC%84%B1STTGDC%5D+%EA%B2%BD%EC%98%81%EC%82%AC%EB%AC%B4+%EB%8A%A5%EB%A0%A5%ED%96%A5%EC%83%81+%EC%9D%BC%EA%B2%BD%ED%97%98+%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8+%28%EB%B3%B8%EC%82%AC-4%EC%B0%A8%29",
+    "stableId": "work24-youth:id:PG0020406202612040021",
+    "lifecycleStatus": "fresh",
+    "fitScore": 29,
+    "fitBreakdown": {
+      "roleField": 0,
+      "gapFill": 0,
+      "eligibility": 18,
+      "location": 7,
+      "quality": 4
+    },
+    "fitReasons": [
+      "기회 품질: 일경험",
+      "신입·보조·인턴 등 지원 가능 신호"
+    ],
+    "urgencyScore": 90,
+    "eligibilityStatus": "likely_eligible",
+    "eligibilityReasons": [
+      "신입·보조·인턴 등 지원 가능 신호"
+    ],
+    "relevanceTier": "adjacent",
+    "relevanceReasons": [
+      "수도권 사무·행정 경험 — 학예 경력인정은 미확인"
+    ],
+    "userVisible": true,
+    "workLocation": {
+      "status": "partial",
+      "text": "근무지역 서울(원문 표기)",
+      "workArea": "서울",
+      "workAreaBasis": "posting_region"
+    },
+    "verificationStatus": "current",
+    "lastConfirmedAt": "2026-12-12T03:22:23.000Z",
+    "siteId": "work24-youth",
+    "siteName": "고용24 청년일경험",
+    "changeType": "new"
+  },
+  {
+    "regDate": "",
+    "postedAt": null,
+    "deadlineDate": "2026-12-15",
+    "url": "https://yw.work24.go.kr/d/a/selectWkexPrgmList.do?pgnm=%5B%EB%A3%A8%EB%93%9C%EB%8B%A4%EC%9D%B4%EB%82%98%EB%AF%B9%EC%8A%A4%5D%20%5B%EA%B2%BD%EC%98%81%EC%82%AC%EB%AC%B4%5D%20%EA%B2%BD%EC%98%81%EB%B3%B8%EB%B6%80%20%EC%9D%B8%EC%82%AC%EC%B4%9D%EB%AC%B4%20%EC%9D%BC%EA%B2%BD%ED%97%98(12-4)",
+    "postingId": "PG0031116202612070001",
+    "title": "[루드다이나믹스] [경영사무] 경영본부 인사총무 일경험(12-4)",
+    "organization": "주식회사 루드다이나믹스",
+    "recordKind": "recruitment",
+    "experienceType": "internship",
+    "roleText": "경영·사무",
+    "region": "서울",
+    "applicationStartAt": "2026-12-07",
+    "applicationEndAt": "2026-12-15",
+    "programStartAt": "2026-12-21",
+    "programEndAt": "2027-02-05",
+    "postingType": "experience",
+    "scheduleEvents": [
+      {
+        "type": "application_start",
+        "date": "2026-12-07",
+        "source": "list",
+        "evidence": "[루드다이나믹스] [경영사무] 경영본부 인사총무 일경험(12-4) / 직무 경영·사무 / 지역 서울 / 모집기간 26-12-07~26-12-15 / 일경험기간 26-12-21~27-02-05 / 주식회사 루드다이나믹스",
+        "precision": "exact",
+        "confidence": 1
+      },
+      {
+        "type": "application_end",
+        "date": "2026-12-15",
+        "source": "list",
+        "evidence": "[루드다이나믹스] [경영사무] 경영본부 인사총무 일경험(12-4) / 직무 경영·사무 / 지역 서울 / 모집기간 26-12-07~26-12-15 / 일경험기간 26-12-21~27-02-05 / 주식회사 루드다이나믹스",
+        "precision": "exact",
+        "confidence": 1
+      },
+      {
+        "type": "program_start",
+        "date": "2026-12-21",
+        "source": "list",
+        "evidence": "[루드다이나믹스] [경영사무] 경영본부 인사총무 일경험(12-4) / 직무 경영·사무 / 지역 서울 / 모집기간 26-12-07~26-12-15 / 일경험기간 26-12-21~27-02-05 / 주식회사 루드다이나믹스",
+        "precision": "exact",
+        "confidence": 1
+      },
+      {
+        "type": "program_end",
+        "date": "2027-02-05",
+        "source": "list",
+        "evidence": "[루드다이나믹스] [경영사무] 경영본부 인사총무 일경험(12-4) / 직무 경영·사무 / 지역 서울 / 모집기간 26-12-07~26-12-15 / 일경험기간 26-12-21~27-02-05 / 주식회사 루드다이나믹스",
+        "precision": "exact",
+        "confidence": 1
+      }
+    ],
+    "retainedSchedule": false,
+    "canonicalUrl": "https://yw.work24.go.kr/d/a/selectWkexPrgmList.do?pgnm=%5B%EB%A3%A8%EB%93%9C%EB%8B%A4%EC%9D%B4%EB%82%98%EB%AF%B9%EC%8A%A4%5D+%5B%EA%B2%BD%EC%98%81%EC%82%AC%EB%AC%B4%5D+%EA%B2%BD%EC%98%81%EB%B3%B8%EB%B6%80+%EC%9D%B8%EC%82%AC%EC%B4%9D%EB%AC%B4+%EC%9D%BC%EA%B2%BD%ED%97%98%2812-4%29",
+    "stableId": "work24-youth:id:PG0031116202612070001",
+    "lifecycleStatus": "fresh",
+    "fitScore": 29,
+    "fitBreakdown": {
+      "roleField": 0,
+      "gapFill": 0,
+      "eligibility": 18,
+      "location": 7,
+      "quality": 4
+    },
+    "fitReasons": [
+      "기회 품질: 일경험",
+      "신입·보조·인턴 등 지원 가능 신호"
+    ],
+    "urgencyScore": 90,
+    "eligibilityStatus": "likely_eligible",
+    "eligibilityReasons": [
+      "신입·보조·인턴 등 지원 가능 신호"
+    ],
+    "relevanceTier": "adjacent",
+    "relevanceReasons": [
+      "수도권 사무·행정 경험 — 학예 경력인정은 미확인"
+    ],
+    "userVisible": true,
+    "workLocation": {
+      "status": "partial",
+      "text": "근무지역 서울(원문 표기)",
+      "workArea": "서울",
+      "workAreaBasis": "posting_region"
+    },
+    "verificationStatus": "current",
+    "lastConfirmedAt": "2026-12-12T03:22:23.000Z",
+    "siteId": "work24-youth",
+    "siteName": "고용24 청년일경험",
+    "changeType": "new"
+  },
+  {
+    "regDate": "",
+    "postedAt": null,
+    "deadlineDate": "2026-12-20",
+    "url": "https://yw.work24.go.kr/d/a/selectWkexPrgmList.do?pgnm=(%ED%9B%88%EB%A0%A8%EC%97%B0%EA%B3%84)%5B%EB%8C%80%ED%95%9C%EC%83%81%EA%B3%B5%ED%9A%8C%EC%9D%98%EC%86%8C%20%EB%B3%B8%EB%B6%80%5D%20%EA%B2%BD%EC%98%81%EC%82%AC%EB%AC%B4%EC%A7%81%EB%AC%B4%204%EA%B8%B0%20%EC%9D%BC%EA%B2%BD%ED%97%98",
+    "postingId": "PG0020401202612090001",
+    "title": "(훈련연계)[대한상공회의소 본부] 경영사무직무 4기 일경험",
+    "organization": "대한상공회의소",
+    "recordKind": "recruitment",
+    "experienceType": "internship",
+    "roleText": "경영·사무",
+    "region": "서울",
+    "applicationStartAt": "2026-12-09",
+    "applicationEndAt": "2026-12-20",
+    "programStartAt": "2026-12-28",
+    "programEndAt": "2027-02-05",
+    "postingType": "experience",
+    "scheduleEvents": [
+      {
+        "type": "application_start",
+        "date": "2026-12-09",
+        "source": "list",
+        "evidence": "(훈련연계)[대한상공회의소 본부] 경영사무직무 4기 일경험 / 직무 경영·사무 / 지역 서울 / 모집기간 26-12-09~26-12-20 / 일경험기간 26-12-28~27-02-05 / 대한상공회의소",
+        "precision": "exact",
+        "confidence": 1
+      },
+      {
+        "type": "application_end",
+        "date": "2026-12-20",
+        "source": "list",
+        "evidence": "(훈련연계)[대한상공회의소 본부] 경영사무직무 4기 일경험 / 직무 경영·사무 / 지역 서울 / 모집기간 26-12-09~26-12-20 / 일경험기간 26-12-28~27-02-05 / 대한상공회의소",
+        "precision": "exact",
+        "confidence": 1
+      },
+      {
+        "type": "program_start",
+        "date": "2026-12-28",
+        "source": "list",
+        "evidence": "(훈련연계)[대한상공회의소 본부] 경영사무직무 4기 일경험 / 직무 경영·사무 / 지역 서울 / 모집기간 26-12-09~26-12-20 / 일경험기간 26-12-28~27-02-05 / 대한상공회의소",
+        "precision": "exact",
+        "confidence": 1
+      },
+      {
+        "type": "program_end",
+        "date": "2027-02-05",
+        "source": "list",
+        "evidence": "(훈련연계)[대한상공회의소 본부] 경영사무직무 4기 일경험 / 직무 경영·사무 / 지역 서울 / 모집기간 26-12-09~26-12-20 / 일경험기간 26-12-28~27-02-05 / 대한상공회의소",
+        "precision": "exact",
+        "confidence": 1
+      }
+    ],
+    "retainedSchedule": false,
+    "canonicalUrl": "https://yw.work24.go.kr/d/a/selectWkexPrgmList.do?pgnm=%28%ED%9B%88%EB%A0%A8%EC%97%B0%EA%B3%84%29%5B%EB%8C%80%ED%95%9C%EC%83%81%EA%B3%B5%ED%9A%8C%EC%9D%98%EC%86%8C+%EB%B3%B8%EB%B6%80%5D+%EA%B2%BD%EC%98%81%EC%82%AC%EB%AC%B4%EC%A7%81%EB%AC%B4+4%EA%B8%B0+%EC%9D%BC%EA%B2%BD%ED%97%98",
+    "stableId": "work24-youth:id:PG0020401202612090001",
+    "lifecycleStatus": "fresh",
+    "fitScore": 29,
+    "fitBreakdown": {
+      "roleField": 0,
+      "gapFill": 0,
+      "eligibility": 18,
+      "location": 7,
+      "quality": 4
+    },
+    "fitReasons": [
+      "기회 품질: 일경험",
+      "신입·보조·인턴 등 지원 가능 신호"
+    ],
+    "urgencyScore": 75,
+    "eligibilityStatus": "likely_eligible",
+    "eligibilityReasons": [
+      "신입·보조·인턴 등 지원 가능 신호"
+    ],
+    "relevanceTier": "adjacent",
+    "relevanceReasons": [
+      "수도권 사무·행정 경험 — 학예 경력인정은 미확인"
+    ],
+    "userVisible": true,
+    "workLocation": {
+      "status": "partial",
+      "text": "근무지역 서울(원문 표기)",
+      "workArea": "서울",
+      "workAreaBasis": "posting_region"
+    },
+    "verificationStatus": "current",
+    "lastConfirmedAt": "2026-12-12T03:22:23.000Z",
+    "siteId": "work24-youth",
+    "siteName": "고용24 청년일경험",
+    "changeType": "new"
+  }
+]

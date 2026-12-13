@@ -97,6 +97,11 @@
     { "id": "seokyung-heritage", "names": ["(재)서경문화유산연구원", "서경문화유산연구원"], "siteIds": [], "area": "경기 용인시", "verified": false, "sourceUrl": "https://www.kaah.kr/reqopen_view/603", "note": "한국문화유산협회 게시 공고 본문의 주소(경기도 용인시 처인구 중부대로1758번길 83-7) 기준, 공식 사이트 미확인" },
     { "id": "tongil-heritage", "names": ["통일문화유산연구원", "(재)통일문화유산연구원"], "siteIds": [], "area": "경북 경산시", "verified": false, "sourceUrl": "https://www.kaah.kr/reqopen_view/601", "note": "한국문화유산협회 게시 공고 본문의 주소(경북 경산시 진량읍 공단로 475) 기준, 공식 사이트 미확인" },
     { "id": "dongbuka-heritage", "names": ["(재)동북아문화재연구원", "동북아문화재연구원"], "siteIds": [], "area": "부산 연제구", "verified": false, "sourceUrl": "https://www.kaah.kr/reqopen_view/598", "note": "한국문화유산협회 게시 공고 본문의 주소(부산광역시 연제구 중앙대로 1193) 기준, 공식 사이트 미확인" },
-    { "id": "dongbang-heritage", "names": ["재단법인 동방문화유산연구원", "동방문화유산연구원"], "siteIds": [], "area": "충남 공주시", "verified": false, "sourceUrl": "https://www.kaah.kr/reqopen_view/594", "note": "한국문화유산협회 게시 공고 본문의 분원 주소(충청남도 공주시 한적2길 52-111) 기준, 본원 미확인" }
+    { "id": "dongbang-heritage", "names": ["재단법인 동방문화유산연구원", "동방문화유산연구원"], "siteIds": [], "area": "충남 공주시", "verified": false, "sourceUrl": "https://www.kaah.kr/reqopen_view/594", "note": "한국문화유산협회 게시 공고 본문의 분원 주소(충청남도 공주시 한적2길 52-111) 기준, 본원 미확인" },
+    { "id": "bareun-heritage", "names": ["재단법인 바른문화유산연구원", "바른문화유산연구원"], "siteIds": [], "area": "경남 양산시", "verified": false, "sourceUrl": "https://www.kaah.kr/reqopen_view/597", "note": "한국문화유산협회 게시 공고 본문의 근무지(경상남도 양산시 본원) 기준, 공식 사이트 미확인" },
+    { "id": "hwaseong-cc", "names": ["화성문화원"], "siteIds": [], "area": "경기 화성시", "verified": false, "sourceUrl": "https://kccf.or.kr/bbs/detail.do?bbsId=N000000000000000000017&selMenuId=MK0030&nttId=B202612071012367237504", "note": "한국문화원연합회 경기 지역 게시 공고와 기관명 기준 시 단위, 공식 사이트 미확인" },
+    { "id": "onyang-folk-museum", "names": ["(재)구정문화재단 온양민속박물관", "온양민속박물관", "구정문화재단"], "siteIds": [], "area": "충남 아산시", "verified": false, "sourceUrl": "https://museum.or.kr/job2/?mode=view&idx=7223", "note": "기관명(온양) 기준 시 단위, 공고 본문·공식 사이트 주소 미확인" },
+    { "id": "paju-cf", "names": ["재단법인파주문화재단", "(재)파주문화재단", "파주문화재단"], "siteIds": [], "area": "경기 파주시", "verified": false, "sourceUrl": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55820732", "note": "사람인 공고 근무지(경기 파주시) 기준, 공식 사이트 미확인" },
+    { "id": "taejin-cf", "names": ["재단법인태진문화재단", "태진문화재단", "플랫폼엘 아트센터"], "siteIds": [], "area": "서울 강남구", "verified": false, "sourceUrl": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55798042", "note": "사람인 공고 근무지(서울 강남구, 플랫폼엘 아트센터) 기준, 공식 사이트 미확인" }
   ]
 }
