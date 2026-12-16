@@ -158,7 +158,7 @@ export function isNoiseOrganization(org: string): boolean {
   return NOISE_KEYWORDS.some(kw => containsNoiseKeyword(org, kw));
 }
 
-/** 박물관·미술관·뮤지엄 예외를 먼저 적용한 뒤 수동 제외어와 학습 제목 규칙을 평가한다. */
+/** 박물관·미술관·뮤지엄과 제목의 학예연구 예외를 먼저 적용한 뒤 수동 제외어와 학습 제목 규칙을 평가한다. */
 export function passesExclusions(posting: JobPosting, postingType = posting.postingType || 'job', learnedRules = LEARNED_RULES): boolean {
   // 박물관 채용·경험은 사용자가 명시적으로 수집 대상으로 지정했으므로
   // 제목 또는 기관명에 박물관/미술관/뮤지엄이 있으면 수동/학습 제외어보다 우선한다.
@@ -170,6 +170,9 @@ export function passesExclusions(posting: JobPosting, postingType = posting.post
   ].filter(Boolean).join(' ')
     .normalize('NFKC'));
   if (isMuseumOpportunity) return true;
+  // 학예연구사·학예연구관·학예연구직은 어느 기관이든 목표 직무다(2026-12-16 사용자 지시, 예: 소방청 학예연구사).
+  // 본문에 스친 언급으로 넓어지지 않도록 제목만 본다. 합격자 발표 같은 후속 공지는 이후 관련성 판정에서 숨는다.
+  if (/학예\s*연구/.test((posting.title || '').normalize('NFKC'))) return true;
 
   return isJobPosting(posting.title) && !isNoiseOrganization(posting.organization)
     && !matchesRule({ ...posting, postingType }, learnedRules);

@@ -45,3 +45,12 @@ test('박물관 키워드가 없는 공고에는 기존 수동·학습 제외어
   assert.equal(passesExclusions({ ...p, title: '특수장비검사관 채용', organization: '일반 기관' }, 'job', rules), false);
   assert.equal(passesExclusions({ ...p, title: '장애인 제한 채용', organization: '일반 기관' }, 'job', []), true);
 });
+
+test('제목에 학예연구가 있으면 기관 제외어와 무관하게 수집한다', () => {
+  const posting = (title: string, organization: string): JobPosting => ({ title, organization, regDate: '2026-12-10', deadlineDate: null, url: null });
+  assert.equal(passesExclusions(posting('소방청 연구직공무원(학예연구사) 경력경쟁채용시험 공고', '소방청'), 'job', []), true);
+  assert.equal(passesExclusions(posting('2026년 제2회 해양수산부 연구직공무원(기록·학예연구사) 경력경쟁채용시험 공고', '해양수산부'), 'job', []), true);
+  // 학예연구가 아닌 같은 기관 공고와 사서직은 그대로 제외한다
+  assert.equal(passesExclusions(posting('소방청 임기제공무원(홍보) 경력경쟁채용시험 공고', '소방청'), 'job', []), false);
+  assert.equal(passesExclusions(posting('2026년 국립중앙도서관 사서직 공무원 경력경쟁채용시험 공고', '국립중앙도서관'), 'job', []), false);
+});

@@ -48,6 +48,7 @@ export async function scrape(page: Page, config?: SiteConfig): Promise<JobPostin
 - 예외: 다른 기관 공고를 다시 싣는 게시판은 공고 단위로 원 출처(기관 자체 게시판)를 우선한다. 대상은 소속·회원 기관 공고를 함께 싣는 상위 기관 게시판(국가유산청 `khs`, 경기문화재단 `ggcf`, 한국문화원연합회 `kccf`, 한국문화유산협회 `kaah`)과 포털(나라일터 `gojobs`, 국가공무원 채용시스템 `gongmuwon`, 경기일자리재단 `job-gg`, 한국박물관협회 `museum-or-kr`, 한국학자료통합플랫폼 `kdp-aks`, 사람인 `saramin`). 원 출처 게시판(현재·보존 공고)과 기관명·제목·등록일로 겹치거나, 충분히 긴 제목이 완전히 같은 공고는 `secondary-sources.ts`가 제외하고 결과의 `secondaryDuplicates`에 남김. 원 출처가 없고 여러 게시판에 겹치면 `SECONDARY_SOURCE_PRIORITY` 순서(위 나열 순)에서 앞선 하나만 남김
 - `gongmuwon.ts`(국가공무원 채용시스템 경력경쟁채용)는 교차검증용 소스. 국가유산청·국립중앙박물관 등 기존 게시판에 있는 공고는 `secondaryDuplicates`로만 남고 빠진 공고만 추가된다. 같은 기관이 며칠 간격으로 비슷한 제목의 공고를 내므로 접수 마감일이 다르면 별개 공고로 본다(`DEADLINE_MUST_MATCH`)
 - 국가공무원 공채 연간 일정은 수집 소스가 아니라 `web/model.js`의 `EXAM_PLAN`에 한 해 치를 고정하고 스케줄러에 표시한다. 다음 해 일정 공고(11월쯤)나 변경 공고가 나오면 이 값만 바꾼다
+- 제목에 "학예연구"가 있는 공고는 박물관·미술관 예외처럼 제외어보다 우선해 수집한다(`base.ts`의 `passesExclusions`, 2026-12-16 사용자 지시)
 - 채용 화면의 기관 유형(박물관·미술관·조사기관·국가 기관·기타 기관)은 `web/model.js`의 `institutionType`이 공고별 기관명·제목으로 정한다
 - `saramin.ts`는 playMCP 사람인 도구 전용 소스(workfinder 실행에서 수집). `npm run crawl`에서는 사람인 페이지를 긁지 않고 실패로 남겨 이전 수집분을 보존
 - 수집 기간 규칙: 등록일이 한 달 넘게 지났거나 확인된 접수 마감이 지난 공고는 결과에 넣지 않는다(`resilience.ts`의 `isWithinCollectionWindow`, 결과 병합 `reconcileResults`에서 적용). 게시판에 남은 과거 공고도 이 규칙으로 빠진다
