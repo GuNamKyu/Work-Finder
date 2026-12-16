@@ -1,4 +1,4 @@
-import { TYPE_LABELS, EVENT_LABELS, identity, legacyKey, todayKST, scheduleOf, emptyFavorites, syncFavorites, isActive, flattenResults, safeUrl, relevantSources } from './model.js';
+import { TYPE_LABELS, EVENT_LABELS, identity, legacyKey, todayKST, scheduleOf, emptyFavorites, syncFavorites, isActive, flattenResults, safeUrl, relevantSources, INSTITUTION_LABELS, institutionType, EXAM_PLAN, examEvents } from './model.js?v=20261216-orgtype';
 import { emptyHidden, validHidden, migrateHidden, toggleHiddenRecord, hasHiddenPosting, learnRules, exportRules, matchesRule, ruleId, validateRules } from './exclusions.js';
 
 const $ = id => document.getElementById(id);
@@ -7,7 +7,7 @@ const STORE = 'wf_favorites_v2';
 const HIDDEN_STORE = 'wf_hidden_learning_v1';
 let hiddenState = emptyHidden(), learnedRules = [], serverRules = [];
 let sources = [], health = [], postings = [], newIds = new Set(), favorites = emptyFavorites();
-let mode = 'job', previousMode = 'job', activeSite = '', type = 'nonvolunteer', recordKind = 'recruitment', filter = 'all', showHidden = false, includeUnverified = false;
+let mode = 'job', previousMode = 'job', activeSite = '', type = 'nonvolunteer', orgType = 'all', recordKind = 'recruitment', filter = 'all', showHidden = false, includeUnverified = false;
 let calDate = new Date(), includePosted = false;
 let storageBroken = false;
 function read(key, fallback) { try { return JSON.parse(localStorage.getItem(key)) ?? fallback; } catch { storageBroken = true; return fallback; } }
@@ -73,6 +73,7 @@ function selectRows(skipType = false) {
     rows = rows.filter(p => (p.recordKind || 'recruitment') === recordKind);
     if (!skipType) rows = rows.filter(p => type === 'all' || (type === 'nonvolunteer' ? p.experienceType !== 'volunteer' : p.experienceType === type));
   }
+  if (mode === 'job' && !skipType && orgType !== 'all') rows = rows.filter(p => institutionType(p) === orgType);
   const query = $('search').value.trim().toLowerCase();
   const period = Number($('period-select').value);
   const oldest = new Date(Date.parse(`${todayKST()}T00:00:00Z`) - period * 86400000).toISOString().slice(0, 10);
@@ -114,7 +115,7 @@ function card(p) {
   const fav = !!favoriteId(p), dates = scheduleOf(p), deadline = p.applicationEndAt || p.deadlineDate;
   const saved = p.savedRecord;
   const support = p.recordKind === 'program_info';
-  const badge = p.postingType === 'experience' ? TYPE_LABELS[p.experienceType] || '직무경험' : '채용';
+  const badge = p.postingType === 'experience' ? TYPE_LABELS[p.experienceType] || '직무경험' : INSTITUTION_LABELS[institutionType(p)];
   const review = p.eligibilityStatus === 'ineligible' ? '지원 불가 신호' : p.eligibilityStatus === 'likely_eligible' ? '초급 직무 신호 · 자격 확정 아님' : '지원요건 미확인';
   // 카드에는 제목과 기관·접수(활동) 기간만 보이고, 자격요건·요약·경고·판단 근거는 "보고서" 패널에 모은다
   const warnings = [
@@ -218,6 +219,7 @@ function render() {
   $('main-content').hidden = scheduler;
   $('scheduler-view').style.display = scheduler ? 'block' : 'none';
   $('experience-controls').hidden = mode !== 'experience';
+  $('job-controls').hidden = mode !== 'job';
   $('backup-controls').hidden = !['favorites', 'scheduler'].includes(mode);
   $('loading').style.display = 'none';
   const activeSources = ['favorites', 'scheduler'].includes(mode) ? sources : sources.filter(r => (r.site.type || 'job') === mode);
@@ -238,11 +240,18 @@ function render() {
     const pool = selectRows(true);
     $('experience-type').innerHTML = [['nonvolunteer', '자원봉사 제외'], ['all', '전체 유형'], ...Object.entries(TYPE_LABELS)].map(([key, label]) => `<option value="${key}" ${type === key ? 'selected' : ''}>${label} (${pool.filter(p => key === 'all' || (key === 'nonvolunteer' ? p.experienceType !== 'volunteer' : p.experienceType === key)).length})</option>`).join('');
   }
+  if (mode === 'job') {
+    const pool = selectRows(true);
+    $('institution-type').innerHTML = [['all', '전체 유형'], ...Object.entries(INSTITUTION_LABELS)].map(([key, label]) => `<option value="${key}" ${orgType === key ? 'selected' : ''}>${label} (${pool.filter(p => key === 'all' || institutionType(p) === key).length})</option>`).join('');
+  }
   $('site-nav').replaceChildren();
+  // 기관 유형을 고르면 그 유형 공고가 있는 수집처만 보인다
+  const typed = mode === 'job' && orgType !== 'all';
+  const navRows = baseRows().filter(p => !typed || institutionType(p) === orgType);
   const navSources = relevantSources(sources, mode, '', mode === 'experience' ? type : 'all');
-  for (const [id, name] of new Map([...baseRows().map(p => [p.siteId, p.siteName]), ...navSources.filter(r => r.error).map(r => [r.site.id, r.site.name])])) {
+  for (const [id, name] of new Map([...navRows.map(p => [p.siteId, p.siteName]), ...navSources.filter(r => r.error && !typed).map(r => [r.site.id, r.site.name])])) {
     const wrap = document.createElement('span'); wrap.className = 'source-nav-item';
-    const b = document.createElement('button'); b.className = `site-tag${activeSite === id ? ' active' : ''}`; const state = sourceBadge(id); b.innerHTML = `${esc(name)} <span class="count">${baseRows().filter(p => p.siteId === id).length}</span>${state ? ` <span class="src-state ${state[0]}"${state[0] === 'partial' ? ' title="목록 일부만 확인"' : ''}><span class="${state[0] === 'partial' ? 'sr-only' : ''}">${state[1]}</span></span>` : ''}`; b.setAttribute('aria-pressed', String(activeSite === id)); b.onclick = () => { activeSite = activeSite === id ? '' : id; render(); }; wrap.append(b);
+    const b = document.createElement('button'); b.className = `site-tag${activeSite === id ? ' active' : ''}`; const state = sourceBadge(id); b.innerHTML = `${esc(name)} <span class="count">${navRows.filter(p => p.siteId === id).length}</span>${state ? ` <span class="src-state ${state[0]}"${state[0] === 'partial' ? ' title="목록 일부만 확인"' : ''}><span class="${state[0] === 'partial' ? 'sr-only' : ''}">${state[1]}</span></span>` : ''}`; b.setAttribute('aria-pressed', String(activeSite === id)); b.onclick = () => { activeSite = activeSite === id ? '' : id; render(); }; wrap.append(b);
     const url = safeUrl(sources.find(r => r.site.id === id)?.site.url);
     if (url) { const a = document.createElement('a'); a.href = url; a.target = '_blank'; a.rel = 'noopener noreferrer'; a.innerHTML = icon('open'); a.title = `${name} 원본 사이트`; a.setAttribute('aria-label', `${name} 원본 사이트 열기`); wrap.append(a); }
     $('site-nav').append(wrap);
@@ -261,6 +270,14 @@ function eventButton(e) {
   const b = document.createElement('button'); b.className = `cal-event ${e.type === 'application_end' ? 'deadline' : e.type === 'posted' ? 'regdate' : 'program'}`;
   b.textContent = `${e.label} · ${e.posting.title}`; b.title = `${e.date} ${b.textContent}`; b.onclick = () => openSource(e.posting); return b;
 }
+// 공채 연간 일정은 공고가 아니라 고정된 날짜표라 즐겨찾기와 따로 보여 준다
+function renderExamPlan() {
+  const short = date => `${Number(date.slice(5, 7))}.${Number(date.slice(8))}`;
+  const today = todayKST();
+  $('exam-plan').innerHTML = `<summary>${EXAM_PLAN.year}년 국가공무원 공채 일정표</summary>
+    <ul>${EXAM_PLAN.exams.map(e => `<li><strong>${esc(e.name)}</strong>${e.use ? ` <small>${esc(e.use)}</small>` : ''}<span>${e.steps.map(([step, start, end]) => `<span class="exam-step${(end || start) < today ? ' past' : ''}">${esc(step)} <b>${short(start)}${end ? `~${short(end)}` : ''}</b></span>`).join('')}</span></li>`).join('')}</ul>
+    <p>${esc(EXAM_PLAN.note)}. <a href="${esc(EXAM_PLAN.noticeUrl)}" target="_blank" rel="noopener noreferrer">${esc(EXAM_PLAN.notice)}</a> · <a href="${esc(EXAM_PLAN.sourceUrl)}" target="_blank" rel="noopener noreferrer">일정 출처(정책브리핑)</a> · 확인 ${esc(EXAM_PLAN.checkedAt)}. 시험 사정으로 바뀔 수 있어 접수 전 원문을 확인하세요.</p>`;
+}
 function renderCalendar() {
   const year = calDate.getFullYear(), month = calDate.getMonth(), today = todayKST();
   const events = favoriteEvents(), grid = $('calendar-grid'); grid.replaceChildren();
@@ -274,6 +291,7 @@ function renderCalendar() {
     if (key === today) cell.classList.add('today');
     const number = document.createElement('strong'); number.textContent = day; cell.append(number);
     const daily = events.filter(e => e.date === key);
+    if ($('show-exams').checked) examEvents().filter(e => e.date === key).forEach(e => { const mark = document.createElement('div'); mark.className = 'cal-event exam'; mark.textContent = e.label; mark.title = `${e.date} ${e.label}`; cell.append(mark); });
     daily.slice(0, 3).forEach(e => cell.append(eventButton(e)));
     if (daily.length > 3) { const more = document.createElement('details'); more.innerHTML = `<summary>+${daily.length - 3}건 모두 보기</summary>`; daily.slice(3).forEach(e => more.append(eventButton(e))); cell.append(more); }
   }
@@ -303,6 +321,7 @@ $('search').oninput = render; $('period-select').onchange = render;
 $('include-unverified').onchange = e => { includeUnverified = e.target.checked; render(); };
 document.querySelectorAll('[data-filter]').forEach(b => b.onclick = () => { filter = b.dataset.filter; render(); });
 $('experience-type').onchange = e => { type = e.target.value; render(); };
+$('institution-type').onchange = e => { orgType = e.target.value; activeSite = ''; render(); };
 $('record-kind').onchange = e => { recordKind = e.target.value; activeSite = ''; render(); };
 $('show-hidden-btn').onclick = () => { showHidden = !showHidden; render(); };
 $('clear-hidden-btn').onclick = () => saveHidden({ ...hiddenState, records: {} });
@@ -319,6 +338,8 @@ $('exclusion-export').onclick = () => {
 $('site-nav-toggle').onclick = () => { const open = $('site-nav').classList.toggle('expanded'); $('site-nav-toggle').setAttribute('aria-expanded', String(open)); $('site-nav-toggle').querySelector('.toggle-text').textContent = open ? '기관 접기' : '기관 더보기'; };
 $('cal-prev').onclick = () => { calDate.setMonth(calDate.getMonth() - 1, 1); renderCalendar(); };
 $('cal-next').onclick = () => { calDate.setMonth(calDate.getMonth() + 1, 1); renderCalendar(); };
+$('show-exams').onchange = renderCalendar;
+renderExamPlan();
 $('show-posted').onchange = e => { includePosted = e.target.checked; renderCalendar(); };
 $('backup-export').onclick = () => {
   const url = URL.createObjectURL(new Blob([JSON.stringify(favorites, null, 2)], { type: 'application/json' }));

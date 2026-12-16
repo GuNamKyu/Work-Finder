@@ -8,8 +8,11 @@ import type { CrawlResult, JobPosting } from './types.js';
  * 그 기관 자체 게시판에 같은 공고가 있으면 자체 게시판을 남긴다.
  * 원 출처가 없고 여러 게시판에 같은 공고가 있으면 이 순서에서 앞선 게시판 하나만 남긴다.
  */
-export const SECONDARY_SOURCE_PRIORITY = ['khs', 'ggcf', 'kccf', 'kaah', 'gojobs', 'job-gg', 'museum-or-kr', 'kdp-aks', 'saramin'];
+export const SECONDARY_SOURCE_PRIORITY = ['khs', 'ggcf', 'kccf', 'kaah', 'gojobs', 'gongmuwon', 'job-gg', 'museum-or-kr', 'kdp-aks', 'saramin'];
 export const SECONDARY_SOURCE_IDS = new Set(SECONDARY_SOURCE_PRIORITY);
+// 한 기관이 거의 같은 제목으로 며칠 간격의 다른 공고를 내는 게시판. 접수 마감일이 양쪽 다 확인되고 서로 다르면 별개 공고로 본다
+// (예: 국가유산청 2026-12-11 공고 마감 12-21, 12-14 공고 마감 12-24).
+const DEADLINE_MUST_MATCH = new Set(['gongmuwon']);
 
 const DATE_WINDOW_DAYS = 45;
 const TITLE_SIMILARITY = 0.5;
@@ -145,6 +148,8 @@ function dropAgainst(result: CrawlResult, originals: { siteId: string; posting: 
   const postings = result.postings.filter(p => {
     let match: (typeof originals)[number] | undefined, best = 0;
     for (const o of originals) {
+      const end = p.applicationEndAt || p.deadlineDate, originalEnd = o.posting.applicationEndAt || o.posting.deadlineDate;
+      if (DEADLINE_MUST_MATCH.has(result.site.id) && end && originalEnd && end !== originalEnd) continue;
       const score = matchScore(p, o.posting);
       if (score > best) { best = score; match = o; }
     }

@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import { scheduleOf, syncFavorites, emptyFavorites, identity, legacyKey, safeUrl, isActive } from './model.js';
+import { scheduleOf, syncFavorites, emptyFavorites, identity, legacyKey, safeUrl, isActive, institutionType, EXAM_PLAN, examEvents, validDate } from './model.js';
 const p = { siteId: 'test', title: '박물관 인턴', stableId: 'test:id:123', regDate: '2026-09-27', deadlineDate: '2026-10-03', programStartAt: '2026-10-10', scheduleEvents: [{ type: 'posted', date: '2026-09-27' }] };
 test('등록 이벤트만 있어도 접수 마감·활동기간 병합, 등록일 기본 숨김', () => {
   assert.deepEqual(scheduleOf(p).map(e => e.type), ['application_end', 'program_start']);
@@ -43,4 +43,37 @@ test('보존 공고로 즐겨찾기의 마지막 실제 확인 시각을 새로 
   const saved = syncFavorites(emptyFavorites(), [p], [legacyKey(p)], '2026-09-27T00:00:00Z');
   const next = syncFavorites(saved, [{ ...p, verificationStatus: 'retained', lastConfirmedAt: '2026-09-27T00:00:00Z' }], [], '2026-09-28T00:00:00Z');
   assert.equal(next.records[identity(p)].lastSeenAt, '2026-09-27T00:00:00Z');
+});
+
+test('기관 유형은 소스가 아니라 공고의 기관으로 나눈다', () => {
+  const type = (organization, title = '직원 채용 공고', siteId = 'x') => institutionType({ organization, title, siteId });
+  assert.equal(type('문화체육관광부 국립중앙박물관 행정운영단'), 'museum'); // 국립이어도 박물관이 먼저
+  assert.equal(type('문화체육관광부 국립현대미술관'), 'gallery');
+  assert.equal(type('백범김구기념관'), 'museum');
+  assert.equal(type('(재)서라벌문화유산연구원'), 'survey');
+  assert.equal(type('(재)울산연구원', '채용 공고', 'kaah'), 'survey');
+  assert.equal(type('국립부여문화유산연구소'), 'national');
+  assert.equal(type('국가유산청'), 'national');
+  assert.equal(type('한국전통문화대학교'), 'national');
+  assert.equal(type('건국대 입학처'), 'other');
+  assert.equal(type('김포시청'), 'other');
+  assert.equal(type('노원문화재단'), 'other');
+  // 재단·협회·지자체 부서가 올린 공고는 제목의 기관으로 판단
+  assert.equal(type('경기문화재단', '2027년 실학박물관 편의시설 근로자 채용'), 'museum');
+  assert.equal(type('한국박물관협회', '건국대학교 박물관 교육사 채용공고'), 'museum');
+  // 업체가 올린 체험 강사 공고는 제목에 박물관이 있어도 박물관 채용이 아니다
+  assert.equal(type('(주)라라클래스', '[국립중앙박물관 및 궁궐 체험 수업] 강사 모집'), 'other');
+});
+
+test('공채 연간 일정은 날짜가 유효하고 순서가 맞으며 해당 연도 안에 있다', () => {
+  for (const exam of EXAM_PLAN.exams) {
+    const dates = exam.steps.flatMap(([, start, end]) => end ? [start, end] : [start]);
+    assert.ok(dates.every(d => validDate(d) && d.startsWith(String(EXAM_PLAN.year))), exam.name);
+    assert.deepEqual(dates, [...dates].sort(), exam.name);
+  }
+  const events = examEvents();
+  const [, start, end] = EXAM_PLAN.exams.find(e => e.name === '9급 공채').steps[0];
+  assert.ok(events.some(e => e.date === start && e.label === '9급 공채 원서접수 시작'));
+  assert.ok(events.some(e => e.date === end && e.label === '9급 공채 원서접수 마감'));
+  assert.ok(!events.some(e => e.label.startsWith('외교관'))); // 표에만 보이는 시험
 });

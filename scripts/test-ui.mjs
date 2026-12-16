@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import { mkdir, readFile } from 'node:fs/promises';
 import { spawn } from 'node:child_process';
 import { once } from 'node:events';
+import { examEvents } from '../web/model.js';
 const port = process.env.PORT || '4174';
 const baseUrl = process.env.WF_UI_BASE_URL || `http://127.0.0.1:${port}`;
 const server = process.env.WF_UI_BASE_URL ? null : spawn(process.execPath, ['scripts/serve.mjs'], { env: { ...process.env, PORT: port }, stdio: ['ignore', 'pipe', 'inherit'], windowsHide: true });
@@ -15,7 +16,16 @@ try {
   const errors = []; page.on('pageerror', error => errors.push(error.message));
   await page.goto(baseUrl);
   await page.waitForFunction(() => document.querySelector('#loading').style.display === 'none');
+  // 채용 화면의 기관 유형: 유형별 건수 합이 전체와 같고, 고르면 그 유형만 남는다
+  const typeCounts = await page.locator('#institution-type option').evaluateAll(options => options.map(o => [o.value, Number(o.textContent.match(/\((\d+)\)/)[1])]));
+  assert.equal(typeCounts.length, 6);
+  assert.equal(typeCounts.slice(1).reduce((n, [, count]) => n + count, 0), typeCounts[0][1]);
+  await page.selectOption('#institution-type', 'museum');
+  assert.equal(await page.locator('.posting').count(), typeCounts[1][1]);
+  assert.ok((await page.locator('.kind-badge').allTextContents()).every(text => text === '박물관'));
+  await page.selectOption('#institution-type', 'all');
   await page.click('#flip-btn');
+  assert.equal(await page.locator('#job-controls').isVisible(), false);
   await page.waitForSelector('.posting');
   assert.equal(await page.locator('#experience-type').inputValue(), 'nonvolunteer');
   assert.equal(await page.locator('.kind-badge').filter({ hasText: '자원봉사' }).count(), 0);
@@ -47,6 +57,18 @@ try {
   await page.click('#scheduler-btn');
   assert.ok(await page.locator('.cal-event').count() > 0);
   assert.equal(await page.locator('#show-posted').isChecked(), false);
+  // 공채 일정표는 즐겨찾기와 별개로 표와 달력에 나오고, 체크를 끄면 달력에서 사라진다
+  assert.equal(await page.locator('#exam-plan li').count(), 7);
+  const [examYear, examMonth] = examEvents()[0].date.split('-').map(Number);
+  for (let i = 0; i < 36; i++) {
+    const [year, month] = (await page.locator('#cal-title').textContent()).match(/\d+/g).map(Number);
+    if (year === examYear && month === examMonth) break;
+    await page.click(year * 12 + month < examYear * 12 + examMonth ? '#cal-next' : '#cal-prev');
+  }
+  assert.ok(await page.locator('.cal-event.exam').count() > 0);
+  await page.uncheck('#show-exams');
+  assert.equal(await page.locator('.cal-event.exam').count(), 0);
+  await page.check('#show-exams');
   await mkdir('.test-artifacts', { recursive: true });
   await page.screenshot({ path: '.test-artifacts/scheduler.png', fullPage: true });
   // A missing source must not erase the user's saved copy.

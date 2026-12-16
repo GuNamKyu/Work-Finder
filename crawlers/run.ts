@@ -16,6 +16,7 @@ import * as much from './sites/much';
 import * as gmuseum from './sites/gmuseum';
 import * as hangeul from './sites/hangeul';
 import * as gojobs from './sites/gojobs';
+import * as gongmuwon from './sites/gongmuwon';
 import * as kaah from './sites/kaah';
 import * as khs from './sites/khs';
 import * as museumSeoul from './sites/museum-seoul';
@@ -76,6 +77,7 @@ const sites: [SiteConfig, SiteScraper][] = [
   [gmuseum.config, gmuseum.scrape],
   [hangeul.config, hangeul.scrape],
   [gojobs.config, gojobs.scrape],
+  [gongmuwon.config, gongmuwon.scrape],
   [kaah.config, kaah.scrape],
   [khs.config, khs.scrape],
   [museumSeoul.config, museumSeoul.scrape],

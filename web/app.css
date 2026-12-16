@@ -236,6 +236,7 @@ details ul { padding-left: 20px; }
 .cal-legend-dot { width: 8px; height: 8px; border-radius: 50%; }
 .cal-legend-dot.deadline { background: var(--negative); }
 .cal-legend-dot.regdate { background: var(--info-ink); }
+.cal-legend-dot.exam { background: var(--caution); }
 .cal-legend-dot.application, .cal-legend-dot.program, .cal-legend-dot.other { background: var(--accent); }
 
 .calendar-header { display: flex; align-items: center; justify-content: center; gap: 16px; margin: 24px 0 12px; }
@@ -264,8 +265,18 @@ details ul { padding-left: 20px; }
 }
 .cal-event:hover { filter: brightness(0.97); }
 .cal-event.deadline { background: var(--negative-wash); color: #8c2f24; }
+.cal-event.exam { background: none; border-left: 2px solid var(--caution); border-radius: 0; color: var(--caution); cursor: default; white-space: normal; }
 .cal-event.regdate { background: var(--info-wash); color: var(--info-ink); }
 .cal-cell details summary { margin-top: 4px; font-size: 12px; }
+#exam-plan { margin-top: 12px; font-size: 14px; }
+#exam-plan ul { margin-top: 8px; padding: 0; list-style: none; border-top: 1px solid var(--line); }
+#exam-plan li { display: grid; grid-template-columns: 200px 1fr; gap: 4px 16px; padding: 8px 0; border-bottom: 1px solid var(--line); }
+#exam-plan li strong { font-weight: 500; }
+#exam-plan li small { grid-row: 2; font-size: 12px; color: var(--ink-3); }
+#exam-plan li > span { grid-column: 2; grid-row: 1 / span 2; display: flex; flex-wrap: wrap; gap: 2px 16px; color: var(--ink-2); }
+#exam-plan b { font-weight: 500; color: var(--ink); font-variant-numeric: tabular-nums; }
+#exam-plan .past { opacity: 0.5; }
+#exam-plan p { margin-top: 8px; font-size: 13px; color: var(--ink-3); }
 .cal-empty { padding: 48px 24px; text-align: center; color: var(--ink-2); }
 .cal-empty-hint { margin-top: 4px; font-size: 13px; color: var(--ink-3); }
 
@@ -290,6 +301,8 @@ details ul { padding-left: 20px; }
   .cal-cell { min-height: 80px; padding: 3px; }
   .cal-event { font-size: 11px; padding: 1px 3px; }
   .calendar-header h2 { font-size: 17px; }
+  #exam-plan li { grid-template-columns: 1fr; }
+  #exam-plan li small, #exam-plan li > span { grid-column: 1; grid-row: auto; }
 }
 
 @media (prefers-reduced-motion: reduce) {
