@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>문화기관 채용공고</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./app.css?v=20261216-orgtype">
+</head>
+<body>
+
+<header class="header">
+  <div class="header-top">
+    <div class="header-title">
+      <h1 id="page-title">문화기관 채용공고</h1>
+      <p class="subtitle" id="page-subtitle">서울·경기 박물관과 문화재단 공고를 매일 모아 마감과 지원요건을 함께 보여줍니다</p>
+    </div>
+    <nav class="header-btns" aria-label="보기 전환">
+      <button class="flip-btn" id="flip-btn" title="채용공고와 직무경험 공고 사이를 전환">직무경험</button>
+      <button class="scheduler-btn" id="scheduler-btn" aria-pressed="false">스케줄러</button>
+      <button class="scheduler-btn" id="favorites-btn" aria-pressed="false">즐겨찾기</button>
+    </nav>
+  </div>
+  <dl class="meta-bar">
+    <div class="meta-chip"><dt id="meta-label-sites">수집 기관</dt><dd id="site-count">-</dd></div>
+    <div class="meta-chip"><dt>표시 공고</dt><dd id="posting-count">-</dd></div>
+    <div class="meta-chip"><dt>마지막 수집</dt><dd id="crawled-at">-</dd></div>
+  </dl>
+</header>
+<p id="app-message" role="alert"></p>
+<div id="unverified-controls" class="extra-controls">
+  <label><input type="checkbox" id="include-unverified"> 오래된·모집 여부 미확인 공고도 보기</label>
+  <small>기본 목록에서는 제외합니다. 확인된 마감·제외 키워드·개인 숨김은 그대로 적용합니다.</small>
+</div>
+<div id="job-controls" class="extra-controls">
+  <label>기관 유형 <select id="institution-type"></select></label>
+</div>
+<div id="experience-controls" class="extra-controls" hidden>
+  <label>정보 구분 <select id="record-kind"><option value="recruitment">모집 공고</option><option value="program_info">사업 안내·모집 확인 대기</option></select></label>
+  <label>경험 유형 <select id="experience-type"></select></label>
+</div>
+<div id="backup-controls" class="extra-controls" hidden>
+  <button id="backup-export">즐겨찾기 백업 내보내기</button>
+  <label>백업 가져오기 <input id="backup-import" type="file" accept=".json,application/json"></label>
+  <p>즐겨찾기는 이 브라우저에 저장됩니다. 다른 기기·주소에서는 백업을 가져오세요.</p>
+  <p id="unresolved-favorites"></p>
+</div>
+
+<div class="controls">
+  <input type="text" class="search-box" id="search" placeholder="제목·기관 검색" aria-label="공고 제목이나 기관명으로 검색">
+  <button class="filter-btn" data-filter="all">전체</button>
+  <button class="filter-btn" data-filter="new">신규</button>
+  <select class="period-select" id="period-select">
+    <option value="">기간 설정</option>
+    <option value="7">1주 이내</option>
+    <option value="14">2주 이내</option>
+    <option value="21">3주 이내</option>
+    <option value="31">1달 이내</option>
+  </select>
+</div>
+
+<div class="show-hidden-bar" id="show-hidden-bar" style="display:none">
+  <button class="show-hidden-btn" id="show-hidden-btn">숨긴 공고 보기</button>
+  <span class="hidden-count-badge" id="hidden-count-badge"></span>
+  <button class="show-hidden-btn" id="clear-hidden-btn" style="margin-left:auto">모두 복원</button>
+</div>
+<details id="exclusion-controls">
+  <summary>숨김 학습·제외 규칙 <span id="learned-rule-count"></span></summary>
+  <p>서로 다른 유사 공고를 3건 이상 숨기면 제목의 구체적인 반복 문구를 학습합니다. 같은 공고를 다시 숨기거나 새로고침해도 횟수는 늘지 않습니다. 넓은 분야명·기관명만 반복되면 학습하지 않습니다.</p>
+  <div id="learned-rules"></div>
+  <p id="hidden-unresolved"></p>
+  <button id="exclusion-export">제외 규칙 내보내기</button>
+  <p>이 브라우저에서는 즉시 목록에 적용합니다. 서버의 다음 수집·Discord 알림에도 적용하려면 내보낸 JSON을 Work-Finder에서 가져온 뒤 커밋·푸시해야 합니다. 자동 동기화되지 않습니다. 서버 규칙 해제도 새 파일을 다시 반영해야 합니다.</p>
+</details>
+
+<div class="site-nav-wrap">
+  <nav class="site-nav" id="site-nav"></nav>
+  <button class="site-nav-toggle" id="site-nav-toggle" style="display:none">
+    <span class="toggle-text">기관 더보기</span>
+  </button>
+</div>
+
+<main class="content" id="main-content">
+  <div class="loading" id="loading">데이터를 불러오는 중...</div>
+  <div class="posting-list" id="posting-list" style="display:none"></div>
+  <div class="empty-state" id="empty-state" style="display:none">
+    <p>검색 결과가 없습니다</p>
+  </div>
+</main>
+
+<!-- Scheduler calendar view -->
+<div class="scheduler-view" id="scheduler-view" style="display:none">
+  <label class="extra-controls"><input type="checkbox" id="show-posted"> 등록일도 표시 (접수일과 다름)</label>
+  <label class="extra-controls"><input type="checkbox" id="show-exams" checked> 국가공무원 공채 일정 표시</label>
+  <details id="exam-plan"></details>
+  <section id="upcoming-agenda"></section>
+  <section id="undated-favorites"></section>
+  <div class="cal-legend">
+    <div class="cal-legend-item"><span class="cal-legend-dot deadline"></span> 마감일</div>
+    <div class="cal-legend-item"><span class="cal-legend-dot regdate"></span> 등록일</div>
+    <div class="cal-legend-item"><span class="cal-legend-dot application"></span> 접수 시작</div>
+    <div class="cal-legend-item"><span class="cal-legend-dot program"></span> 활동 기간</div>
+    <div class="cal-legend-item"><span class="cal-legend-dot other"></span> 면접·발표 등</div>
+    <div class="cal-legend-item"><span class="cal-legend-dot exam"></span> 공채 일정</div>
+  </div>
+  <div class="calendar-header">
+    <button class="cal-nav-btn" id="cal-prev" aria-label="이전 달"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button>
+    <h2 id="cal-title">2026년 9월</h2>
+    <button class="cal-nav-btn" id="cal-next" aria-label="다음 달"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button>
+  </div>
+  <div class="calendar-grid" id="calendar-grid"></div>
+  <div class="cal-empty" id="cal-empty" style="display:none">
+    <p>즐겨찾기한 공고가 없습니다</p>
+    <p class="cal-empty-hint">공고 오른쪽의 별 버튼으로 즐겨찾기에 추가하면 접수 일정이 달력에 표시됩니다</p>
+  </div>
+</div>
+
+<footer class="footer">
+  <details id="source-status"></details>
+  <p>Work-Finder</p>
+</footer>
+
+<script type="module" src="./app.js?v=20261216-orgtype"></script>
+</body>
+</html>

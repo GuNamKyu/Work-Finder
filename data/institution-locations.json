@@ -102,6 +102,18 @@
     { "id": "hwaseong-cc", "names": ["화성문화원"], "siteIds": [], "area": "경기 화성시", "verified": false, "sourceUrl": "https://kccf.or.kr/bbs/detail.do?bbsId=N000000000000000000017&selMenuId=MK0030&nttId=B202612071012367237504", "note": "한국문화원연합회 경기 지역 게시 공고와 기관명 기준 시 단위, 공식 사이트 미확인" },
     { "id": "onyang-folk-museum", "names": ["(재)구정문화재단 온양민속박물관", "온양민속박물관", "구정문화재단"], "siteIds": [], "area": "충남 아산시", "verified": false, "sourceUrl": "https://museum.or.kr/job2/?mode=view&idx=7223", "note": "기관명(온양) 기준 시 단위, 공고 본문·공식 사이트 주소 미확인" },
     { "id": "paju-cf", "names": ["재단법인파주문화재단", "(재)파주문화재단", "파주문화재단"], "siteIds": [], "area": "경기 파주시", "verified": false, "sourceUrl": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55820732", "note": "사람인 공고 근무지(경기 파주시) 기준, 공식 사이트 미확인" },
-    { "id": "taejin-cf", "names": ["재단법인태진문화재단", "태진문화재단", "플랫폼엘 아트센터"], "siteIds": [], "area": "서울 강남구", "verified": false, "sourceUrl": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55798042", "note": "사람인 공고 근무지(서울 강남구, 플랫폼엘 아트센터) 기준, 공식 사이트 미확인" }
+    { "id": "taejin-cf", "names": ["재단법인태진문화재단", "태진문화재단", "플랫폼엘 아트센터"], "siteIds": [], "area": "서울 강남구", "verified": false, "sourceUrl": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55798042", "note": "사람인 공고 근무지(서울 강남구, 플랫폼엘 아트센터) 기준, 공식 사이트 미확인" },
+    { "id": "geumgang-heritage", "names": ["(재)금강문화유산연구원", "금강문화유산연구원"],"siteIds": [],"area": "대전 유성구", "address": "대전 유성구 동서대로 152 대청빌딩", "verified": false,"sourceUrl": "https://www.kaah.kr/reqopen_view/608", "note": "한국문화유산협회 게시 공고 본문의 주소 기준, 기관 공식 사이트 미확인" },
+    { "id": "sandeul-heritage", "names": ["재단법인 산들문화유산연구원", "(재)산들문화유산연구원", "산들문화유산연구원"],"siteIds": [],"area": "경기 오산시", "verified": false,"sourceUrl": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55892899", "note": "사람인 공고 근무지역(경기 오산시) 기준 시 단위, 기관 공식 사이트 미확인" },
+    { "id": "seorabeol-heritage", "names": ["(재)서라벌문화유산연구원", "서라벌문화유산연구원"],"siteIds": [],"area": "경북 경주시", "verified": false,"sourceUrl": "https://www.kaah.kr/reqopen_view/602", "note": "기관명(서라벌) 기준 시 단위(미검증), 원문 확인 필요" },
+    { "id": "sudoguksan-museum", "names": ["수도국산달동네박물관"],"siteIds": [],"area": "인천 동구", "verified": false,"note": "기관명 기준 구 단위(미검증), 공식 사이트 미확인" },
+    { "id": "kdac", "names": ["한국장애인문화예술원"],"siteIds": [],"area": "서울 종로구", "verified": false,"note": "기관명 기준 구 단위(미검증), 공식 사이트 미확인" },
+    { "id": "daejeon-museum", "names": ["대전시립박물관"],"siteIds": [],"area": "대전 유성구", "verified": false,"note": "기관명 기준 구 단위(미검증), 공식 사이트 미확인" },
+    { "id": "gyeongju-heritage-institute", "names": ["국립경주문화유산연구소"],"siteIds": [],"area": "경북 경주시", "verified": false,"note": "기관명 기준 시 단위(미검증), 공식 사이트 미확인" },
+    { "id": "dobong-cc", "names": ["도봉문화원"],"siteIds": [],"area": "서울 도봉구", "verified": false,"note": "기관명 기준 구 단위(미검증), 공식 사이트 미확인" },
+    { "id": "a2-corp", "names": ["(주)에이투", "에이투"],"siteIds": [],"area": "서울 마포구", "verified": false,"sourceUrl": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55868769", "note": "사람인 공고 근무지역 기준 구 단위" },
+    { "id": "hk-cooking-museum", "names": ["(주)에이치케이", "에이치케이", "한국조리박물관"],"siteIds": [],"area": "경기 안성시", "verified": false,"sourceUrl": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55854413", "note": "사람인 공고 근무지역(경기 안성시·이천시·평택시·충북 음성군) 중 첫 지역, 원문 확인 필요" },
+    { "id": "ilmin-cf", "names": ["(재)일민문화재단", "일민문화재단", "일민미술관"],"siteIds": [],"area": "서울 종로구", "verified": false,"sourceUrl": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55870221", "note": "사람인 공고 근무지역 기준 구 단위" },
+    { "id": "gncpia", "names": ["(주)지앤씨피아", "지앤씨피아"],"siteIds": [],"area": "경기 고양시", "verified": false,"sourceUrl": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55787042", "note": "사람인 공고 근무지역(경기 고양시 덕양구, 고양어린이박물관) 기준 시 단위" }
   ]
 }
