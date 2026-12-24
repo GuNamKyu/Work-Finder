@@ -114,6 +114,10 @@
     { "id": "a2-corp", "names": ["(주)에이투", "에이투"],"siteIds": [],"area": "서울 마포구", "verified": false,"sourceUrl": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55868769", "note": "사람인 공고 근무지역 기준 구 단위" },
     { "id": "hk-cooking-museum", "names": ["(주)에이치케이", "에이치케이", "한국조리박물관"],"siteIds": [],"area": "경기 안성시", "verified": false,"sourceUrl": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55854413", "note": "사람인 공고 근무지역(경기 안성시·이천시·평택시·충북 음성군) 중 첫 지역, 원문 확인 필요" },
     { "id": "ilmin-cf", "names": ["(재)일민문화재단", "일민문화재단", "일민미술관"],"siteIds": [],"area": "서울 종로구", "verified": false,"sourceUrl": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55870221", "note": "사람인 공고 근무지역 기준 구 단위" },
-    { "id": "gncpia", "names": ["(주)지앤씨피아", "지앤씨피아"],"siteIds": [],"area": "경기 고양시", "verified": false,"sourceUrl": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55787042", "note": "사람인 공고 근무지역(경기 고양시 덕양구, 고양어린이박물관) 기준 시 단위" }
+    { "id": "gncpia", "names": ["(주)지앤씨피아", "지앤씨피아"],"siteIds": [],"area": "경기 고양시", "verified": false,"sourceUrl": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55787042", "note": "사람인 공고 근무지역(경기 고양시 덕양구, 고양어린이박물관) 기준 시 단위" },
+    { "id": "jinju-bronze-museum", "names": ["청동기문화박물관", "진주청동기문화박물관"], "siteIds": [], "area": "경남 진주시", "address": "경남 진주시 대평면 호반로 1353", "verified": true, "sourceUrl": "https://www.jinju.go.kr/bronze.web", "note": "공식 사이트 푸터 주소" },
+    { "id": "gaon-heritage", "names": ["(재)가온문화유산연구원", "가온문화유산연구원"], "siteIds": [], "area": "경북 청도군", "address": "경북 청도군 화양읍 동천3길 39", "verified": false, "sourceUrl": "https://www.kaah.kr/reqopen_view/612", "note": "한국문화유산협회 게시 공고의 접수처 주소 기준(근무지역은 청도·고령·경주사무실 외 현장), 기관 공식 사이트 미확인" },
+    { "id": "khu-hyejung-museum", "names": ["경희대학교 혜정박물관", "혜정박물관"], "siteIds": [], "area": "경기 용인시", "verified": false, "sourceUrl": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55920566", "note": "사람인 공고 근무지역(경기 용인시 기흥구, 국제캠퍼스) 기준, 공식 사이트 미확인" },
+    { "id": "cfnb", "names": ["(주)씨에프앤비", "씨에프앤비"], "siteIds": [], "area": "서울 종로구", "verified": false, "sourceUrl": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55906246", "note": "사람인 공고 근무지역(국립민속박물관점) 기준 구 단위" }
   ]
 }
