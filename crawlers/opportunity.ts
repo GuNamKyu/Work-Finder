@@ -11,13 +11,13 @@ import type {
 import { resolveLocation } from './locations.js';
 
 const DAY_MS = 86_400_000;
-const ROLE_KEYWORDS = ['학예', '큐레이터', '박물관', '미술관', '문화재', '국가유산', '자연유산', '문화예술', '문화관광', '유물', '전시', '아카이브', '기록', '고고', '민속', '정책연구'];
+const ROLE_KEYWORDS = ['학예', '큐레이터', '박물관', '미술관', '뮤지엄', '뮤지움', '문화재', '국가유산', '자연유산', '문화예술', '문화관광', '유물', '전시', '아카이브', '기록', '고고', '민속', '정책연구'];
 const GAP_KEYWORDS = ['소장품', '수장고', '등록', 'DB', '데이터베이스', '자료관리', '유물관리', '보존', '수집'];
 const RELATED_KEYWORDS = ['문화', '역사', '교육', '해설', '조사', '연구', '콘텐츠', '행정'];
 const QUALITY_KEYWORDS = ['정규직', '무기계약', '경력인정', '멘토링', '실무', '프로젝트', '인턴', '일경험'];
 const NEGATIVE_KEYWORDS = ['운전원', '조리원', '미화', '시설관리', '경비', '청소'];
-const TITLE_TARGET_KEYWORDS = ['학예', '큐레이터', '박물관', '미술관', '문화재', '국가유산', '자연유산', '문화예술', '문화관광', '유물', '소장품', '수장고', '전시', '아카이브', '기록관리', '고고', '민속', '정책연구'];
-const CULTURAL_ORG_KEYWORDS = ['박물관', '미술관', '기념관', '문화재단', '문화원', '문화예술', '문화유산'];
+const TITLE_TARGET_KEYWORDS = ['학예', '큐레이터', '박물관', '미술관', '뮤지엄', '뮤지움', '문화재', '국가유산', '자연유산', '문화예술', '문화관광', '유물', '소장품', '수장고', '전시', '아카이브', '기록관리', '고고', '민속', '정책연구'];
+const CULTURAL_ORG_KEYWORDS = ['박물관', '미술관', '뮤지엄', '뮤지움', '기념관', '문화재단', '문화원', '문화예술', '문화유산'];
 const NON_TARGET_JOB_KEYWORDS = ['운전원', '조리원', '조리사', '미화', '시설관리', '시설관리원', '경비', '청소원', '청소직', '청소업무', '환경미화'];
 const SCHOOL_KEYWORDS = ['학교', '교육청', '유치원', '초등학교', '중학교', '고등학교'];
 const TEACHER_KEYWORDS = ['기간제교사', '기간제교원', '교사', '교원', '담임', '교과전담'];
@@ -157,7 +157,7 @@ export function classifyRelevance(posting: JobPosting): {
       return { tier: 'adjacent', visible: true, reasons: ['취업지원 사업 — 대상·모집기간 별도 확인'] };
     }
     const role = `${title} ${posting.roleText || ''} ${organization}`;
-    if (/박물관|미술관|학예|문화|유산|기록|전시|아카이브/.test(role)) return { tier: 'target', visible: true, reasons: ['목표 분야 직무경험'] };
+    if (/박물관|미술관|뮤지[엄움]|학예|문화|유산|기록|전시|아카이브/.test(role)) return { tier: 'target', visible: true, reasons: ['목표 분야 직무경험'] };
     if (/경영|사무|공공행정|취업지원/.test(role) && /서울|경기|인천|전국|온라인/.test(posting.region || '')) return { tier: 'adjacent', visible: true, reasons: ['수도권 사무·행정 경험 — 학예 경력인정은 미확인'] };
     return { tier: 'low_relevance', visible: false, reasons: ['목표 분야 또는 수도권 인접 직무경험에 해당하지 않음'] };
   }

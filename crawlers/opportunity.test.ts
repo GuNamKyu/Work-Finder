@@ -85,6 +85,14 @@ test('미술 분야 문화유산 연구직은 제외어 판정에서 보존한�
   assert.equal(passesExclusions(posting), true);
 });
 
+test("'뮤지엄'·'뮤지움' 표기도 박물관으로 보고, 비대상 직무 제외는 그대로 둔다", () => {
+  for (const name of ['해든뮤지움', '인당뮤지엄']) {
+    assert.equal(enrichPosting({ ...base, title: `${name} 에듀케이터 모집 공고`, organization: name }, 'museum-or-kr').relevanceTier, 'target');
+    assert.equal(enrichPosting({ ...base, title: '에듀케이터 모집 공고', organization: name }, 'museum-or-kr').relevanceTier, 'adjacent');
+    assert.equal(enrichPosting({ ...base, title: `${name} 환경미화원 채용`, organization: name }, 'museum-or-kr').userVisible, false);
+  }
+});
+
 test('문화기관의 비대상 직무와 전형 후속 공지는 화면에서 제외한다', () => {
   const cleaner = enrichPosting({ ...base, title: '박물관 환경미화원 채용' }, 'museum');
   const result = enrichPosting({ ...base, title: '박물관 학예직 최종 합격자 발표' }, 'museum');

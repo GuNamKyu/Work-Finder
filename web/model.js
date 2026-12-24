@@ -4,7 +4,7 @@ export const EVENT_LABELS = { posted: '등록', application_start: '접수 시�
 // 채용공고 기관 유형. 게시판 하나에 여러 기관 공고가 섞이므로 소스가 아니라 공고마다 기관명으로 나눈다.
 export const INSTITUTION_LABELS = { museum: '박물관', gallery: '미술관', survey: '조사기관', national: '국가 기관', other: '기타 기관' };
 const GALLERY = /미술관|미술문화재단|디뮤지엄|아트센터|갤러리/;
-const MUSEUM = /박물관|기념관|역사관|문학관|전시관|뮤지엄/;
+const MUSEUM = /박물관|기념관|역사관|문학관|전시관|뮤지[엄움]/;
 const SURVEY = /(문화유산|문화재|문물|고고|매장유산).*(연구원|연구소|조사단)/;
 // 국가유산청·문화체육관광부 산하 공공기관은 이름만으로 구분되지 않아 적어 둔다
 const NATIONAL_BODIES = /국가유산진흥원|한국문화예술교육진흥원|예술경영지원센터|한국학중앙연구원|한국전통문화대학교|한국문학번역원|국사편찬위원회|동북아역사재단|한국도로공사/;

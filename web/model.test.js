@@ -59,6 +59,7 @@ test('기관 유형은 소스가 아니라 공고의 기관으로 나눈다', ()
   assert.equal(type('김포시청'), 'other');
   assert.equal(type('노원문화재단'), 'other');
   // 재단·협회·지자체 부서가 올린 공고는 제목의 기관으로 판단
+  assert.equal(type('해든뮤지움'), 'museum');
   assert.equal(type('경기문화재단', '2027년 실학박물관 편의시설 근로자 채용'), 'museum');
   assert.equal(type('한국박물관협회', '건국대학교 박물관 교육사 채용공고'), 'museum');
   // 업체가 올린 체험 강사 공고는 제목에 박물관이 있어도 박물관 채용이 아니다

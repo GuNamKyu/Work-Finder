@@ -25,6 +25,7 @@ test('뮤지엄 기관은 기관명 노이즈어와 무관하게 박물관 경�
     experienceType: 'volunteer',
   };
   assert.equal(passesExclusions(posting, 'experience', rules), true);
+  assert.equal(passesExclusions({ ...posting, title: '해든뮤지움 자원봉사 모집', organization: '해든뮤지움' }, 'experience', rules), true);
   assert.equal(passesExclusions({ ...posting, title: '보건소 자원봉사 모집', organization: '대구보건대학교' }, 'experience', rules), false);
 });
 test('미술관 직무는 임기제공무원 제외어와 무관하게 수집하되 일반 미술 직무는 제외한다', () => {
