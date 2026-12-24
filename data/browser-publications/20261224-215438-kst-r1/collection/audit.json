@@ -1,0 +1,1094 @@
+{
+  "schemaVersion": 1,
+  "runId": "20261224-215438-kst-r1",
+  "startedAt": "2026-12-24T12:54:38Z",
+  "finishedAt": "2026-12-24T13:08:26.792Z",
+  "sources": [
+    {
+      "siteId": "much",
+      "coverage": "partial",
+      "startedAt": "2026-12-24T12:55:49.048Z",
+      "checkedAt": "2026-12-24T12:55:53.048Z",
+      "elapsedMs": 4000,
+      "metrics": {
+        "listPages": 1,
+        "listRows": 10,
+        "detailOpened": 0,
+        "detailReused": 0
+      },
+      "scope": "목록 1페이지(10행) 확인 2페이지 이후 미확인",
+      "rawObserved": 10,
+      "excluded": 0,
+      "outsideWindow": 5
+    },
+    {
+      "siteId": "gmuseum",
+      "coverage": "partial",
+      "startedAt": "2026-12-24T12:55:53.048Z",
+      "checkedAt": "2026-12-24T12:56:05.330Z",
+      "elapsedMs": 12282,
+      "metrics": {
+        "listPages": 1,
+        "listRows": 10,
+        "detailOpened": 0,
+        "detailReused": 0
+      },
+      "scope": "목록 1페이지(10행) 확인 2페이지 이후 미확인 · 직전과 동일",
+      "rawObserved": 10,
+      "excluded": 0,
+      "outsideWindow": 10
+    },
+    {
+      "siteId": "kaah",
+      "coverage": "partial",
+      "startedAt": "2026-12-24T12:56:05.330Z",
+      "checkedAt": "2026-12-24T12:56:06.751Z",
+      "elapsedMs": 1421,
+      "metrics": {
+        "listPages": 1,
+        "listRows": 15,
+        "detailOpened": 0,
+        "detailReused": 0
+      },
+      "scope": "목록 1페이지(15행) 확인, 전체 : 191건 중 2페이지 이후 미확인",
+      "rawObserved": 15,
+      "excluded": 0,
+      "outsideWindow": 0,
+      "secondaryDuplicates": []
+    },
+    {
+      "siteId": "museum-seoul",
+      "coverage": "partial",
+      "startedAt": "2026-12-24T12:56:06.751Z",
+      "checkedAt": "2026-12-24T12:56:07.962Z",
+      "elapsedMs": 1211,
+      "metrics": {
+        "listPages": 1,
+        "listRows": 10,
+        "detailOpened": 0,
+        "detailReused": 0
+      },
+      "scope": "목록 1페이지(10행) 확인 2페이지 이후 미확인",
+      "rawObserved": 10,
+      "excluded": 0,
+      "outsideWindow": 6
+    },
+    {
+      "siteId": "baekje",
+      "coverage": "partial",
+      "startedAt": "2026-12-24T12:56:07.962Z",
+      "checkedAt": "2026-12-24T12:56:08.745Z",
+      "elapsedMs": 783,
+      "metrics": {
+        "listPages": 1,
+        "listRows": 13,
+        "detailOpened": 0,
+        "detailReused": 0
+      },
+      "scope": "목록 1페이지(13행) 확인 2페이지 이후 미확인",
+      "rawObserved": 13,
+      "excluded": 0,
+      "outsideWindow": 11
+    },
+    {
+      "siteId": "craftmuseum",
+      "coverage": "partial",
+      "startedAt": "2026-12-24T12:56:08.745Z",
+      "checkedAt": "2026-12-24T12:56:09.741Z",
+      "elapsedMs": 996,
+      "metrics": {
+        "listPages": 1,
+        "listRows": 12,
+        "detailOpened": 0,
+        "detailReused": 0
+      },
+      "scope": "목록 1페이지(12행) 확인, 총 5 중 2페이지 이후 미확인 · 직전과 동일",
+      "rawObserved": 12,
+      "excluded": 0,
+      "outsideWindow": 12
+    },
+    {
+      "siteId": "yongsan",
+      "coverage": "partial",
+      "startedAt": "2026-12-24T12:56:09.741Z",
+      "checkedAt": "2026-12-24T12:56:10.627Z",
+      "elapsedMs": 886,
+      "metrics": {
+        "listPages": 1,
+        "listRows": 10,
+        "detailOpened": 0,
+        "detailReused": 0
+      },
+      "scope": "목록 1페이지(10행) 확인, 총 14 건 중 2페이지 이후 미확인 · 직전과 동일",
+      "rawObserved": 10,
+      "excluded": 0,
+      "outsideWindow": 10
+    },
+    {
+      "siteId": "ep-museum",
+      "coverage": "partial",
+      "startedAt": "2026-12-24T12:56:10.627Z",
+      "checkedAt": "2026-12-24T12:56:11.648Z",
+      "elapsedMs": 1021,
+      "metrics": {
+        "listPages": 1,
+        "listRows": 1,
+        "detailOpened": 0,
+        "detailReused": 0
+      },
+      "scope": "목록 1페이지(1행) 확인 2페이지 이후 미확인 · 직전과 동일",
+      "rawObserved": 1,
+      "excluded": 0,
+      "outsideWindow": 1
+    },
+    {
+      "siteId": "warmemo",
+      "coverage": "partial",
+      "startedAt": "2026-12-24T12:56:11.648Z",
+      "checkedAt": "2026-12-24T12:56:12.623Z",
+      "elapsedMs": 975,
+      "metrics": {
+        "listPages": 1,
+        "listRows": 12,
+        "detailOpened": 0,
+        "detailReused": 0
+      },
+      "scope": "목록 1페이지(12행) 확인 2페이지 이후 미확인",
+      "rawObserved": 12,
+      "excluded": 10,
+      "outsideWindow": 1
+    },
+    {
+      "siteId": "nmkpg",
+      "coverage": "partial",
+      "startedAt": "2026-12-24T12:56:12.623Z",
+      "checkedAt": "2026-12-24T12:56:14.947Z",
+      "elapsedMs": 2324,
+      "metrics": {
+        "listPages": 1,
+        "listRows": 9,
+        "detailOpened": 0,
+        "detailReused": 0
+      },
+      "scope": "목록 1페이지(9행) 확인 2페이지 이후 미확인",
+      "rawObserved": 9,
+      "excluded": 6,
+      "outsideWindow": 1
+    },
+    {
+      "siteId": "seosomun",
+      "coverage": "partial",
+      "startedAt": "2026-12-24T12:56:14.947Z",
+      "checkedAt": "2026-12-24T12:56:16.096Z",
+      "elapsedMs": 1149,
+      "metrics": {
+        "listPages": 1,
+        "listRows": 8,
+        "detailOpened": 0,
+        "detailReused": 0
+      },
+      "scope": "목록 1페이지(8행) 확인 2페이지 이후 미확인 · 직전과 동일",
+      "rawObserved": 8,
+      "excluded": 0,
+      "outsideWindow": 6
+    },
+    {
+      "siteId": "kimkoo",
+      "coverage": "partial",
+      "startedAt": "2026-12-24T12:56:16.096Z",
+      "checkedAt": "2026-12-24T12:56:16.935Z",
+      "elapsedMs": 839,
+      "metrics": {
+        "listPages": 1,
+        "listRows": 17,
+        "detailOpened": 0,
+        "detailReused": 0
+      },
+      "scope": "목록 1페이지(17행) 확인 2페이지 이후 미확인 · 직전과 동일",
+      "rawObserved": 17,
+      "excluded": 4,
+      "outsideWindow": 11
+    },
+    {
+      "siteId": "musenet",
+      "coverage": "partial",
+      "startedAt": "2026-12-24T12:56:16.935Z",
+      "checkedAt": "2026-12-24T12:56:46.814Z",
+      "elapsedMs": 29879,
+      "metrics": {
+        "listPages": 1,
+        "listRows": 10,
+        "detailOpened": 0,
+        "detailReused": 0
+      },
+      "scope": "목록 1페이지(10행) 확인 2페이지 이후 미확인 · 직전과 동일",
+      "rawObserved": 10,
+      "excluded": 0,
+      "outsideWindow": 10
+    },
+    {
+      "siteId": "ngcm",
+      "coverage": "partial",
+      "startedAt": "2026-12-24T12:56:46.814Z",
+      "checkedAt": "2026-12-24T12:56:48.747Z",
+      "elapsedMs": 1933,
+      "metrics": {
+        "listPages": 1,
+        "listRows": 10,
+        "detailOpened": 0,
+        "detailReused": 0
+      },
+      "scope": "목록 1페이지(10행) 확인 2페이지 이후 미확인 · 직전과 동일",
+      "rawObserved": 10,
+      "excluded": 0,
+      "outsideWindow": 10
+    },
+    {
+      "siteId": "ggcf",
+      "coverage": "partial",
+      "startedAt": "2026-12-24T12:56:48.747Z",
+      "checkedAt": "2026-12-24T12:56:49.861Z",
+      "elapsedMs": 1114,
+      "metrics": {
+        "listPages": 1,
+        "listRows": 15,
+        "detailOpened": 0,
+        "detailReused": 0
+      },
+      "scope": "목록 1페이지(15행) 확인 2페이지 이후 미확인 · 직전과 동일",
+      "rawObserved": 15,
+      "excluded": 2,
+      "outsideWindow": 7,
+      "secondaryDuplicates": [
+        {
+          "title": "2027년 경기도박물관 편의시설 초단시간 근로자 채용",
+          "matchedSiteId": "musenet",
+          "matchedTitle": "2027년 경기도박물관 편의시설 초단시간 근로자 채용"
+        }
+      ]
+    },
+    {
+      "siteId": "hnart",
+      "coverage": "partial",
+      "startedAt": "2026-12-24T12:56:49.861Z",
+      "checkedAt": "2026-12-24T12:56:50.843Z",
+      "elapsedMs": 982,
+      "metrics": {
+        "listPages": 1,
+        "listRows": 10,
+        "detailOpened": 0,
+        "detailReused": 0
+      },
+      "scope": "목록 1페이지(10행) 확인, 총 374건 중 2페이지 이후 미확인 · 직전과 동일",
+      "rawObserved": 10,
+      "excluded": 6,
+      "outsideWindow": 2
+    },
+    {
+      "siteId": "jfac",
+      "coverage": "partial",
+      "startedAt": "2026-12-24T12:56:50.843Z",
+      "checkedAt": "2026-12-24T12:56:52.582Z",
+      "elapsedMs": 1739,
+      "metrics": {
+        "listPages": 1,
+        "listRows": 11,
+        "detailOpened": 0,
+        "detailReused": 0
+      },
+      "scope": "목록 1페이지(11행) 확인 2페이지 이후 미확인 · 직전과 동일",
+      "rawObserved": 11,
+      "excluded": 7,
+      "outsideWindow": 2
+    },
+    {
+      "siteId": "bcmuseum",
+      "coverage": "partial",
+      "startedAt": "2026-12-24T12:56:52.582Z",
+      "checkedAt": "2026-12-24T12:56:53.597Z",
+      "elapsedMs": 1015,
+      "metrics": {
+        "listPages": 1,
+        "listRows": 10,
+        "detailOpened": 0,
+        "detailReused": 0
+      },
+      "scope": "목록 1페이지(10행) 확인 2페이지 이후 미확인 · 직전과 동일",
+      "rawObserved": 10,
+      "excluded": 0,
+      "outsideWindow": 10
+    },
+    {
+      "siteId": "hsmuseum",
+      "coverage": "partial",
+      "startedAt": "2026-12-24T12:56:53.597Z",
+      "checkedAt": "2026-12-24T12:56:56.261Z",
+      "elapsedMs": 2664,
+      "metrics": {
+        "listPages": 1,
+        "listRows": 18,
+        "detailOpened": 0,
+        "detailReused": 0
+      },
+      "scope": "목록 1페이지(18행) 확인, 전체 446건 중 2페이지 이후 미확인 · 직전과 동일",
+      "rawObserved": 18,
+      "excluded": 0,
+      "outsideWindow": 18
+    },
+    {
+      "siteId": "artic",
+      "coverage": "partial",
+      "startedAt": "2026-12-24T12:56:56.261Z",
+      "checkedAt": "2026-12-24T12:56:57.300Z",
+      "elapsedMs": 1039,
+      "metrics": {
+        "listPages": 1,
+        "listRows": 3,
+        "detailOpened": 0,
+        "detailReused": 0
+      },
+      "scope": "목록 1페이지(3행) 확인, 총 1건 중 2페이지 이후 미확인",
+      "rawObserved": 3,
+      "excluded": 0,
+      "outsideWindow": 1
+    },
+    {
+      "siteId": "anseong",
+      "coverage": "partial",
+      "startedAt": "2026-12-24T12:56:57.300Z",
+      "checkedAt": "2026-12-24T12:56:58.721Z",
+      "elapsedMs": 1421,
+      "metrics": {
+        "listPages": 1,
+        "listRows": 10,
+        "detailOpened": 0,
+        "detailReused": 0
+      },
+      "scope": "목록 1페이지(10행) 확인 2페이지 이후 미확인 · 직전과 동일",
+      "rawObserved": 10,
+      "excluded": 0,
+      "outsideWindow": 9
+    },
+    {
+      "siteId": "ddc",
+      "coverage": "partial",
+      "startedAt": "2026-12-24T12:56:58.721Z",
+      "checkedAt": "2026-12-24T12:56:59.890Z",
+      "elapsedMs": 1169,
+      "metrics": {
+        "listPages": 1,
+        "listRows": 11,
+        "detailOpened": 0,
+        "detailReused": 0
+      },
+      "scope": "목록 1페이지(11행) 확인 2페이지 이후 미확인 · 직전과 동일",
+      "rawObserved": 11,
+      "excluded": 0,
+      "outsideWindow": 9
+    },
+    {
+      "siteId": "kh",
+      "coverage": "partial",
+      "startedAt": "2026-12-24T12:56:59.890Z",
+      "checkedAt": "2026-12-24T12:57:00.880Z",
+      "elapsedMs": 990,
+      "metrics": {
+        "listPages": 1,
+        "listRows": 10,
+        "detailOpened": 0,
+        "detailReused": 0
+      },
+      "scope": "목록 1페이지(10행) 확인, Total : 1213 건 중 2페이지 이후 미확인",
+      "rawObserved": 10,
+      "excluded": 6,
+      "outsideWindow": 2
+    },
+    {
+      "siteId": "arte",
+      "coverage": "partial",
+      "startedAt": "2026-12-24T12:57:00.880Z",
+      "checkedAt": "2026-12-24T12:57:01.866Z",
+      "elapsedMs": 986,
+      "metrics": {
+        "listPages": 1,
+        "listRows": 15,
+        "detailOpened": 0,
+        "detailReused": 0
+      },
+      "scope": "목록 1페이지(15행) 확인, 총 172건 중 2페이지 이후 미확인 · 직전과 동일",
+      "rawObserved": 15,
+      "excluded": 0,
+      "outsideWindow": 15
+    },
+    {
+      "siteId": "gokams",
+      "coverage": "partial",
+      "startedAt": "2026-12-24T12:57:01.866Z",
+      "checkedAt": "2026-12-24T12:57:04.112Z",
+      "elapsedMs": 2246,
+      "metrics": {
+        "listPages": 1,
+        "listRows": 10,
+        "detailOpened": 0,
+        "detailReused": 0
+      },
+      "scope": "목록 1페이지(10행) 확인 2페이지 이후 미확인 · 직전과 동일",
+      "rawObserved": 10,
+      "excluded": 6,
+      "outsideWindow": 4
+    },
+    {
+      "siteId": "yongsan-cf",
+      "coverage": "partial",
+      "startedAt": "2026-12-24T12:57:04.112Z",
+      "checkedAt": "2026-12-24T12:57:05.631Z",
+      "elapsedMs": 1519,
+      "metrics": {
+        "listPages": 1,
+        "listRows": 9,
+        "detailOpened": 0,
+        "detailReused": 0
+      },
+      "scope": "목록 1페이지(9행) 확인 2페이지 이후 미확인 · 직전과 동일",
+      "rawObserved": 9,
+      "excluded": 6,
+      "outsideWindow": 3
+    },
+    {
+      "siteId": "seocho-cf",
+      "coverage": "partial",
+      "startedAt": "2026-12-24T12:57:05.631Z",
+      "checkedAt": "2026-12-24T12:57:07.077Z",
+      "elapsedMs": 1446,
+      "metrics": {
+        "listPages": 1,
+        "listRows": 10,
+        "detailOpened": 0,
+        "detailReused": 0
+      },
+      "scope": "목록 1페이지(10행) 확인 2페이지 이후 미확인 · 직전과 동일",
+      "rawObserved": 10,
+      "excluded": 4,
+      "outsideWindow": 3
+    },
+    {
+      "siteId": "naruart",
+      "coverage": "partial",
+      "startedAt": "2026-12-24T12:57:07.077Z",
+      "checkedAt": "2026-12-24T12:57:07.913Z",
+      "elapsedMs": 836,
+      "metrics": {
+        "listPages": 1,
+        "listRows": 15,
+        "detailOpened": 0,
+        "detailReused": 0
+      },
+      "scope": "목록 1페이지(15행) 확인, 총 208건 중 2페이지 이후 미확인 · 직전과 동일",
+      "rawObserved": 15,
+      "excluded": 11,
+      "outsideWindow": 3
+    },
+    {
+      "siteId": "ddmac",
+      "coverage": "partial",
+      "startedAt": "2026-12-24T12:57:07.913Z",
+      "checkedAt": "2026-12-24T12:57:09.514Z",
+      "elapsedMs": 1601,
+      "metrics": {
+        "listPages": 1,
+        "listRows": 20,
+        "detailOpened": 0,
+        "detailReused": 0
+      },
+      "scope": "목록 1페이지(20행) 확인 2페이지 이후 미확인 · 직전과 동일",
+      "rawObserved": 20,
+      "excluded": 11,
+      "outsideWindow": 7
+    },
+    {
+      "siteId": "efac",
+      "coverage": "partial",
+      "startedAt": "2026-12-24T12:57:09.514Z",
+      "checkedAt": "2026-12-24T12:57:10.247Z",
+      "elapsedMs": 733,
+      "metrics": {
+        "listPages": 1,
+        "listRows": 10,
+        "detailOpened": 0,
+        "detailReused": 0
+      },
+      "scope": "목록 1페이지(10행) 확인 2페이지 이후 미확인",
+      "rawObserved": 10,
+      "excluded": 8,
+      "outsideWindow": 2
+    },
+    {
+      "siteId": "nowonarts",
+      "coverage": "partial",
+      "startedAt": "2026-12-24T12:57:10.247Z",
+      "checkedAt": "2026-12-24T12:57:11.428Z",
+      "elapsedMs": 1181,
+      "metrics": {
+        "listPages": 1,
+        "listRows": 10,
+        "detailOpened": 0,
+        "detailReused": 0
+      },
+      "scope": "목록 1페이지(10행) 확인 2페이지 이후 미확인 · 직전과 동일",
+      "rawObserved": 10,
+      "excluded": 8,
+      "outsideWindow": 0
+    },
+    {
+      "siteId": "idfac",
+      "coverage": "partial",
+      "startedAt": "2026-12-24T12:57:11.428Z",
+      "checkedAt": "2026-12-24T12:57:12.131Z",
+      "elapsedMs": 703,
+      "metrics": {
+        "listPages": 1,
+        "listRows": 15,
+        "detailOpened": 0,
+        "detailReused": 0
+      },
+      "scope": "목록 1페이지(15행) 확인 2페이지 이후 미확인",
+      "rawObserved": 15,
+      "excluded": 10,
+      "outsideWindow": 3
+    },
+    {
+      "siteId": "snart",
+      "coverage": "partial",
+      "startedAt": "2026-12-24T12:57:12.131Z",
+      "checkedAt": "2026-12-24T12:57:13.231Z",
+      "elapsedMs": 1100,
+      "metrics": {
+        "listPages": 1,
+        "listRows": 10,
+        "detailOpened": 0,
+        "detailReused": 0
+      },
+      "scope": "목록 1페이지(10행) 확인, 총 788 건 중 2페이지 이후 미확인",
+      "rawObserved": 10,
+      "excluded": 10,
+      "outsideWindow": 0
+    },
+    {
+      "siteId": "nyjcf",
+      "coverage": "partial",
+      "startedAt": "2026-12-24T12:57:13.231Z",
+      "checkedAt": "2026-12-24T12:57:15.318Z",
+      "elapsedMs": 2087,
+      "metrics": {
+        "listPages": 1,
+        "listRows": 22,
+        "detailOpened": 0,
+        "detailReused": 0
+      },
+      "scope": "목록 1페이지(22행) 확인, 총 22건 중 2페이지 이후 미확인",
+      "rawObserved": 22,
+      "excluded": 17,
+      "outsideWindow": 3
+    },
+    {
+      "siteId": "nsart",
+      "coverage": "partial",
+      "startedAt": "2026-12-24T12:57:15.318Z",
+      "checkedAt": "2026-12-24T12:57:16.280Z",
+      "elapsedMs": 962,
+      "metrics": {
+        "listPages": 1,
+        "listRows": 10,
+        "detailOpened": 0,
+        "detailReused": 0
+      },
+      "scope": "목록 1페이지(10행) 확인, 전체 108건 중 2페이지 이후 미확인",
+      "rawObserved": 10,
+      "excluded": 9,
+      "outsideWindow": 0
+    },
+    {
+      "siteId": "gcart",
+      "coverage": "partial",
+      "startedAt": "2026-12-24T12:57:16.280Z",
+      "checkedAt": "2026-12-24T12:57:17.413Z",
+      "elapsedMs": 1133,
+      "metrics": {
+        "listPages": 1,
+        "listRows": 10,
+        "detailOpened": 0,
+        "detailReused": 0
+      },
+      "scope": "목록 1페이지(10행) 확인, 총 195건 중 2페이지 이후 미확인",
+      "rawObserved": 10,
+      "excluded": 9,
+      "outsideWindow": 1
+    },
+    {
+      "siteId": "museum-go-kr",
+      "coverage": "partial",
+      "startedAt": "2026-12-24T12:57:17.413Z",
+      "checkedAt": "2026-12-24T12:57:18.731Z",
+      "elapsedMs": 1318,
+      "metrics": {
+        "listPages": 1,
+        "listRows": 10,
+        "detailOpened": 0,
+        "detailReused": 0
+      },
+      "scope": "목록 1페이지(10행) 확인, 총 2262 건 중 2페이지 이후 미확인",
+      "rawObserved": 10,
+      "excluded": 0,
+      "outsideWindow": 3
+    },
+    {
+      "siteId": "gogung",
+      "coverage": "partial",
+      "startedAt": "2026-12-24T12:57:18.731Z",
+      "checkedAt": "2026-12-24T12:57:19.668Z",
+      "elapsedMs": 937,
+      "metrics": {
+        "listPages": 1,
+        "listRows": 10,
+        "detailOpened": 0,
+        "detailReused": 0
+      },
+      "scope": "목록 1페이지(10행) 확인, 전체 538 건 중 2페이지 이후 미확인",
+      "rawObserved": 10,
+      "excluded": 0,
+      "outsideWindow": 6
+    },
+    {
+      "siteId": "nfm",
+      "coverage": "partial",
+      "startedAt": "2026-12-24T12:57:19.668Z",
+      "checkedAt": "2026-12-24T12:57:21.800Z",
+      "elapsedMs": 2132,
+      "metrics": {
+        "listPages": 1,
+        "listRows": 10,
+        "detailOpened": 0,
+        "detailReused": 0
+      },
+      "scope": "목록 1페이지(10행) 확인, 전체 1730건 중 2페이지 이후 미확인 · 직전과 동일",
+      "rawObserved": 10,
+      "excluded": 0,
+      "outsideWindow": 9
+    },
+    {
+      "siteId": "seoul",
+      "coverage": "partial",
+      "startedAt": "2026-12-24T12:57:21.800Z",
+      "checkedAt": "2026-12-24T12:57:23.091Z",
+      "elapsedMs": 1291,
+      "metrics": {
+        "listPages": 1,
+        "listRows": 10,
+        "detailOpened": 0,
+        "detailReused": 0
+      },
+      "scope": "목록 1페이지(10행) 확인, 총 9062건 중 2페이지 이후 미확인",
+      "rawObserved": 10,
+      "excluded": 8,
+      "outsideWindow": 0
+    },
+    {
+      "siteId": "namuk",
+      "coverage": "partial",
+      "startedAt": "2026-12-24T12:57:23.091Z",
+      "checkedAt": "2026-12-24T12:57:26.560Z",
+      "elapsedMs": 3469,
+      "metrics": {
+        "listPages": 1,
+        "listRows": 5,
+        "detailOpened": 0,
+        "detailReused": 0
+      },
+      "scope": "목록 1페이지(5행) 확인 2페이지 이후 미확인 · 직전과 동일",
+      "rawObserved": 5,
+      "excluded": 0,
+      "outsideWindow": 5
+    },
+    {
+      "siteId": "gfac",
+      "coverage": "partial",
+      "startedAt": "2026-12-24T12:57:26.560Z",
+      "checkedAt": "2026-12-24T12:57:27.664Z",
+      "elapsedMs": 1104,
+      "metrics": {
+        "listPages": 1,
+        "listRows": 28,
+        "detailOpened": 0,
+        "detailReused": 0
+      },
+      "scope": "목록 1페이지(28행) 확인 2페이지 이후 미확인 · 직전과 동일",
+      "rawObserved": 28,
+      "excluded": 16,
+      "outsideWindow": 12
+    },
+    {
+      "siteId": "history-seoul",
+      "coverage": "partial",
+      "startedAt": "2026-12-24T12:57:27.664Z",
+      "checkedAt": "2026-12-24T12:57:28.613Z",
+      "elapsedMs": 949,
+      "metrics": {
+        "listPages": 1,
+        "listRows": 4,
+        "detailOpened": 0,
+        "detailReused": 0
+      },
+      "scope": "목록 1페이지(4행) 확인, 전체84건 중 2페이지 이후 미확인",
+      "rawObserved": 4,
+      "excluded": 4,
+      "outsideWindow": 0
+    },
+    {
+      "siteId": "namu-sdm",
+      "coverage": "partial",
+      "startedAt": "2026-12-24T12:57:28.613Z",
+      "checkedAt": "2026-12-24T12:57:30.994Z",
+      "elapsedMs": 2381,
+      "metrics": {
+        "listPages": 1,
+        "listRows": 10,
+        "detailOpened": 0,
+        "detailReused": 0
+      },
+      "scope": "목록 1페이지(10행) 확인 2페이지 이후 미확인",
+      "rawObserved": 10,
+      "excluded": 0,
+      "outsideWindow": 3
+    },
+    {
+      "siteId": "hangeul",
+      "coverage": "partial",
+      "startedAt": "2026-12-24T12:57:30.994Z",
+      "checkedAt": "2026-12-24T12:57:32.097Z",
+      "elapsedMs": 1103,
+      "metrics": {
+        "listPages": 1,
+        "listRows": 10,
+        "detailOpened": 0,
+        "detailReused": 0
+      },
+      "scope": "목록 1페이지(10행) 확인, 총 780건 중 2페이지 이후 미확인",
+      "rawObserved": 10,
+      "excluded": 0,
+      "outsideWindow": 4
+    },
+    {
+      "siteId": "khs",
+      "coverage": "partial",
+      "startedAt": "2026-12-24T12:57:32.097Z",
+      "checkedAt": "2026-12-24T12:57:48.703Z",
+      "elapsedMs": 16606,
+      "metrics": {
+        "listPages": 3,
+        "listRows": 30,
+        "detailOpened": 0,
+        "detailReused": 0
+      },
+      "scope": "목록 1~3페이지 30행 확인(2026-12-15까지, 직전 실행 12-22 이후 등록분 포함), 4페이지 이후 미확인. 페이지별 엔진 해시 검증(6fbaab2a·378096a1·d7dd9849)",
+      "rawObserved": 30,
+      "excluded": 24,
+      "outsideWindow": 0,
+      "secondaryDuplicates": [
+        {
+          "title": "2026년 제9차 국립고궁박물관 공무직 등 근로자(조리원, 2교대 안전관리원) 채용 최종합격자 공고",
+          "matchedSiteId": "gogung",
+          "matchedTitle": "2026년 제9차 국립고궁박물관 공무직 등 근로자(조리원, 2교대 안전관리원) 채용 최종합격자 공고"
+        }
+      ]
+    },
+    {
+      "siteId": "kccf",
+      "coverage": "partial",
+      "startedAt": "2026-12-24T12:57:48.703Z",
+      "checkedAt": "2026-12-24T12:57:51.514Z",
+      "elapsedMs": 2811,
+      "metrics": {
+        "listPages": 1,
+        "listRows": 20,
+        "detailOpened": 0,
+        "detailReused": 0
+      },
+      "scope": "서울(SU) 10행·경기(GG) 10행 1페이지 확인, 2페이지 이후 미확인(지역별 엔진 해시 검증: c0645107·6dad61d5). postingId는 직전과 같이 비움",
+      "rawObserved": 20,
+      "excluded": 8,
+      "outsideWindow": 10,
+      "secondaryDuplicates": []
+    },
+    {
+      "siteId": "gongmuwon",
+      "coverage": "partial",
+      "startedAt": "2026-12-24T12:57:51.514Z",
+      "checkedAt": "2026-12-24T12:57:55.730Z",
+      "elapsedMs": 4216,
+      "metrics": {
+        "listPages": 1,
+        "listRows": 4,
+        "detailOpened": 0,
+        "detailReused": 0
+      },
+      "scope": "경력경쟁채용 목록 1페이지(10행, 게시일 2026-11-11까지로 최근 한 달 포함) 중 대상 기관 4행 기록, 2페이지 이후 미확인 · 직전과 동일",
+      "rawObserved": 4,
+      "excluded": 1,
+      "outsideWindow": 2,
+      "secondaryDuplicates": [
+        {
+          "title": "국가유산청 공무원 경력경쟁채용시험 공고(전문임기제 나, 다급)",
+          "matchedSiteId": "khs",
+          "matchedTitle": "국가유산청 공무원 경력경쟁채용시험 공고(전문임기제 나, 다급)"
+        }
+      ]
+    },
+    {
+      "siteId": "gojobs",
+      "coverage": "partial",
+      "startedAt": "2026-12-24T12:57:55.730Z",
+      "checkedAt": "2026-12-24T12:58:17.011Z",
+      "elapsedMs": 21281,
+      "metrics": {
+        "listPages": 3,
+        "listRows": 28,
+        "detailOpened": 0,
+        "detailReused": 0
+      },
+      "scope": "공고명 검색 박물관 1~2페이지·학예 1페이지 확인(중복 제외 28행), 이후 페이지 미확인. 페이지별 엔진 해시 검증(bc9b660c·a2145bdc·b3eec685)",
+      "rawObserved": 28,
+      "excluded": 2,
+      "outsideWindow": 15,
+      "secondaryDuplicates": [
+        {
+          "title": "(합격자발표) 2026년 국립중앙박물관 공무원(연구직) 경력경쟁채용 최종합격자 공고",
+          "matchedSiteId": "museum-go-kr",
+          "matchedTitle": "2026년 국립중앙박물관 공무원[연구직] 경력경쟁채용 최종합격자 공고"
+        },
+        {
+          "title": "2026년 제9차 국립고궁박물관 공무직 등 근로자(조리원, 2교대 안전관리원) 채용 최종합격자 공고",
+          "matchedSiteId": "gogung",
+          "matchedTitle": "2026년 제9차 국립고궁박물관 공무직 등 근로자(조리원, 2교대 안전관리원) 채용 최종합격자 공고"
+        },
+        {
+          "title": "2027년 국립고궁박물관 국립조선왕조실록박물관 청원경찰 채용 공고",
+          "matchedSiteId": "khs",
+          "matchedTitle": "2027년 국립고궁박물관 국립조선왕조실록박물관 청원경찰 채용공고"
+        },
+        {
+          "title": "국립한글박물관 전시운영과 공무직 근로자(전시그래픽 디자인, 전시기획) 채용 공고",
+          "matchedSiteId": "hangeul",
+          "matchedTitle": "국립한글박물관 공무직 근로자(전시그래픽 디자인, 전시기획) 채용 공고"
+        },
+        {
+          "title": "국립대한민국임시정부기념관 한시임기제6호(학예연구사) 채용 서류전형 합격자 발표 및 면접시험 공고",
+          "matchedSiteId": "nmkpg",
+          "matchedTitle": "국립대한민국임시정부기념관 한시임기제6호(학예연구사) 채용 서류전형 합격자 발표 및 면접시험 공고"
+        }
+      ]
+    },
+    {
+      "siteId": "ncs",
+      "coverage": "failed",
+      "startedAt": "2026-12-24T12:58:17.011Z",
+      "checkedAt": "2026-12-24T12:58:17.335Z",
+      "elapsedMs": 324,
+      "metrics": {
+        "listPages": 0,
+        "listRows": 0,
+        "detailOpened": 0,
+        "detailReused": 0
+      },
+      "scope": "목록 주소가 HTTP 400(빈 화면)으로 응답. 분류 필터 주소 2회·기본 주소 1회 확인",
+      "rawObserved": 0,
+      "excluded": 0,
+      "outsideWindow": 0
+    },
+    {
+      "siteId": "job-gg",
+      "coverage": "partial",
+      "startedAt": "2026-12-24T12:58:17.335Z",
+      "checkedAt": "2026-12-24T12:58:24.755Z",
+      "elapsedMs": 7420,
+      "metrics": {
+        "listPages": 2,
+        "listRows": 32,
+        "detailOpened": 0,
+        "detailReused": 0
+      },
+      "scope": "공공일자리 목록 1페이지(16행)와 근무지 남양주시 필터 1페이지(16행) 확인(중복 제외 32행), 이후 페이지 미확인. 남양주시(nyj) 게시판 대체 확인. 페이지별 엔진 해시 검증(2f9256f8·110e2f2c)",
+      "rawObserved": 32,
+      "excluded": 27,
+      "outsideWindow": 0,
+      "secondaryDuplicates": []
+    },
+    {
+      "siteId": "saramin",
+      "coverage": "partial",
+      "startedAt": "2026-12-24T12:58:24.755Z",
+      "checkedAt": "2026-12-24T12:58:27.156Z",
+      "elapsedMs": 2401,
+      "metrics": {
+        "listPages": 2,
+        "listRows": 10,
+        "detailOpened": 0,
+        "detailReused": 0
+      },
+      "scope": "playMCP 사람인 search_saramin_jobs 조회. 근무지 서울·경기 + 검색어 박물관(최신 40건)·학예사(최신 30건, 등록일순)로 조회하고, 제목·회사명에 박물관·미술관·학예·문화재·유산·기념관·도슨트·문화원·문화재단이 있는 10건만 기록. 등록일은 도구가 주지 않아 비움, 마감일은 D-day 표기로 계산(기준 2026-12-24 KST, 채용시 마감은 비움)",
+      "rawObserved": 10,
+      "excluded": 0,
+      "outsideWindow": 0,
+      "secondaryDuplicates": []
+    },
+    {
+      "siteId": "gunpocf",
+      "coverage": "partial",
+      "startedAt": "2026-12-24T12:58:27.156Z",
+      "checkedAt": "2026-12-24T13:00:57.861Z",
+      "elapsedMs": 150705,
+      "metrics": {
+        "listPages": 1,
+        "listRows": 10,
+        "detailOpened": 0,
+        "detailReused": 0
+      },
+      "scope": "목록 1페이지(10행) 확인 2페이지 이후 미확인",
+      "rawObserved": 10,
+      "excluded": 8,
+      "outsideWindow": 1
+    },
+    {
+      "siteId": "kdp-aks",
+      "coverage": "partial",
+      "startedAt": "2026-12-24T13:00:57.861Z",
+      "checkedAt": "2026-12-24T13:01:03.956Z",
+      "elapsedMs": 6095,
+      "metrics": {
+        "listPages": 1,
+        "listRows": 20,
+        "detailOpened": 0,
+        "detailReused": 0
+      },
+      "scope": "목록 1페이지(20행) 확인, 총 2895 건 중 2페이지 이후 미확인",
+      "rawObserved": 20,
+      "excluded": 16,
+      "outsideWindow": 1,
+      "secondaryDuplicates": [
+        {
+          "title": "[종로문화재단] 2026년 제9차 직원(문헌정보) 공개모집 공고(12.24 목)",
+          "matchedSiteId": "jfac",
+          "matchedTitle": "2026년 제9차 종로문화재단 직원 공개모집 공고"
+        }
+      ]
+    },
+    {
+      "siteId": "museum-notice-volunteer",
+      "coverage": "partial",
+      "startedAt": "2026-12-24T12:58:57.878Z",
+      "checkedAt": "2026-12-24T12:58:59.544Z",
+      "elapsedMs": 1666,
+      "metrics": {
+        "listPages": 1,
+        "listRows": 0,
+        "detailOpened": 0,
+        "detailReused": 0
+      },
+      "scope": "알림 게시판 자원봉사 검색 1페이지. 총 232건, 최근 1주일 이내 게시 0건",
+      "rawObserved": 0,
+      "excluded": 0,
+      "outsideWindow": 0
+    },
+    {
+      "siteId": "gjf-youth",
+      "coverage": "partial",
+      "startedAt": "2026-12-24T12:58:54.697Z",
+      "checkedAt": "2026-12-24T12:58:57.878Z",
+      "elapsedMs": 3181,
+      "metrics": {
+        "listPages": 1,
+        "listRows": 7,
+        "detailOpened": 0,
+        "detailReused": 0
+      },
+      "scope": "청년사업 목록 1페이지 7개 사업, 상세·신청 링크 미확인",
+      "rawObserved": 7,
+      "excluded": 1,
+      "outsideWindow": 0
+    },
+    {
+      "siteId": "csv-culture",
+      "coverage": "full",
+      "startedAt": "2026-12-24T12:59:01.384Z",
+      "checkedAt": "2026-12-24T12:59:34.310Z",
+      "elapsedMs": 32926,
+      "metrics": {
+        "listPages": 3,
+        "listRows": 29,
+        "detailOpened": 0,
+        "detailReused": 0
+      },
+      "scope": "간단검색 구분=문화, 모집현황=모집중. 3페이지 전체",
+      "rawObserved": 29,
+      "excluded": 8,
+      "outsideWindow": 0
+    },
+    {
+      "siteId": "1365-volunteer",
+      "coverage": "full",
+      "startedAt": "2026-12-24T12:59:34.310Z",
+      "checkedAt": "2026-12-24T13:00:12.078Z",
+      "elapsedMs": 37768,
+      "metrics": {
+        "listPages": 5,
+        "listRows": 45,
+        "detailOpened": 0,
+        "detailReused": 0
+      },
+      "scope": "시간인증봉사 봉사명=박물관, 서울특별시 25건·경기도 20건 전체",
+      "rawObserved": 45,
+      "excluded": 0,
+      "outsideWindow": 0
+    },
+    {
+      "siteId": "work24-youth",
+      "coverage": "full",
+      "startedAt": "2026-12-24T12:58:52.697Z",
+      "checkedAt": "2026-12-24T12:58:54.697Z",
+      "elapsedMs": 2000,
+      "metrics": {
+        "listPages": 1,
+        "listRows": 37,
+        "detailOpened": 0,
+        "detailReused": 0
+      },
+      "scope": "프로그램 정보 목록 1페이지 전체(48건/페이지)에서 현재 모집 중인 37건, 총 37건",
+      "rawObserved": 37,
+      "excluded": 26,
+      "outsideWindow": 0
+    },
+    {
+      "siteId": "museum-or-kr",
+      "coverage": "partial",
+      "startedAt": "2026-12-24T12:58:17.011Z",
+      "checkedAt": "2026-12-24T13:08:26.792Z",
+      "elapsedMs": 609781,
+      "metrics": {
+        "listPages": 1,
+        "listRows": 11,
+        "detailOpened": 11,
+        "detailReused": 0
+      },
+      "scope": "목록 1페이지(10행, kboard iframe) 확인, 전체 306 중 2페이지 이후 미확인. 1페이지 10건과 이전에 수집한 1건(7220)은 상세 확인",
+      "rawObserved": 11,
+      "excluded": 0,
+      "outsideWindow": 3,
+      "secondaryDuplicates": [
+        {
+          "title": "한성백제박물관 ｢박물관 학예전문직 연수과정」 참여자 모집 공고",
+          "matchedSiteId": "baekje",
+          "matchedTitle": "2027 서울 매력일자리 ｢박물관 학예전문직 연수과정」 참여자 모집 공고"
+        }
+      ]
+    }
+  ]
+}
