@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "runId": "20270101-095422-kst",
+  "recordedAt": "2027-01-01T01:07:28Z",
+  "repositoryCommit": "f96920a",
+  "branch": "main",
+  "workflow": { "file": "publish-browser.yml", "runId": "53066752907", "mode": "data-and-ui", "collectionId": "20270101-095422-kst", "status": "success", "dispatchedWith": "gh CLI" },
+  "snapshot": { "localVerification": "passed", "publishGate": "ok", "manifestFilesMatched": 28, "remoteMainMatchedCommit": true },
+  "publicVerification": { "url": "https://gunamkyu.github.io/Work-Finder/", "publicJsonSha256Matched": 5, "browser": "built-in" }
+}
