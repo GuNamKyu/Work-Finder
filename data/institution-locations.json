@@ -125,6 +125,8 @@
     { "id": "goun-heritage", "names": ["(재)고운문화유산연구원", "고운문화유산연구원"], "siteIds": [], "area": "충남 아산시", "verified": false, "sourceUrl": "https://www.kaah.kr/reqopen_view/615", "note": "한국문화유산협회 게시 공고의 본원 소재지 기준(근무지역은 전국 조사현장), 공식 사이트 미확인" },
     { "id": "seogwipo-public-art-museums", "names": ["서귀포공립미술관"], "siteIds": [], "area": "제주 서귀포시", "verified": false, "sourceUrl": "https://culture.seogwipo.go.kr/artmuseum/index.htm", "note": "서귀포시 문화예술포털 기준 시 단위, 근무 미술관은 공고에서 확인 필요" },
     { "id": "inandcom", "names": ["(주)인앤컴"], "siteIds": [], "area": "경기 수원시", "verified": false, "sourceUrl": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55966191", "note": "사람인 공고 근무지역(경기 수원시 영통구) 기준" },
-    { "id": "versi", "names": ["(주)벗이"], "siteIds": [], "area": "경기 용인시", "verified": false, "sourceUrl": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55965196", "note": "사람인 공고 근무지역(경기 용인시 처인구, 벗이미술관) 기준" }
+    { "id": "versi", "names": ["(주)벗이"], "siteIds": [], "area": "경기 용인시", "verified": false, "sourceUrl": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55965196", "note": "사람인 공고 근무지역(경기 용인시 처인구, 벗이미술관) 기준" },
+    { "id": "hoseo-heritage", "names": ["(재)호서문화유산연구원", "호서문화유산연구원"], "siteIds": [], "area": "충북 청주시", "address": "충북 청주시 서원구 남이면 남석로 376", "verified": false, "sourceUrl": "https://www.kaah.kr/reqopen_view/611", "note": "한국문화유산협회 게시 공고의 접수처 주소 기준, 기관 공식 사이트 미확인" },
+    { "id": "duryu-culture", "names": ["(재)두류문화연구원", "두류문화연구원"], "siteIds": [], "area": "경남 김해시", "address": "경남 김해시 장유로330번길 5", "verified": false, "sourceUrl": "https://www.kaah.kr/reqopen_view/604", "note": "한국문화유산협회 게시 공고의 접수처 주소 기준, 기관 공식 사이트 미확인" }
   ]
 }
