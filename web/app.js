@@ -129,7 +129,7 @@ function card(p) {
     saved && p.userVisible === false && '현재 추천 대상에서 제외됨 · 사용자가 저장한 기록',
     learnedExcluded(p) && '숨김 학습 제외 문구에 일치 · 즐겨찾기 사본은 보존',
   ].filter(Boolean);
-  const period = support ? '접수기간 확인 전' : deadline ? `접수 ${esc(p.applicationStartAt || '시작일 미확인')} ~ ${esc(deadline)}` : /채용\s*시/.test(p.status || '') ? `접수 ${esc(p.applicationStartAt || '진행 중')} ~ 채용 시까지` : '접수 마감일 미확인';
+  const period = support ? '접수기간 확인 전' : deadline ? `접수 ${esc(p.applicationStartAt || '시작일 미확인')} ~ ${esc(deadline)}` : /채용\s*시/.test(p.status || '') ? `접수 ${p.applicationStartAt ? `${esc(p.applicationStartAt)} ~ ` : ''}채용 시까지` : '접수 마감일 미확인';
   const activity = p.programStartAt ? ` · 활동 ${esc(p.programStartAt)} ~ ${esc(p.programEndAt || '종료일 미확인')}` : '';
   const row = (label, value) => value ? `<dt>${label}</dt><dd>${value}</dd>` : '';
   const links = (p.informationLinks || []).filter(l => safeUrl(l.url)).map(l => `<a href="${esc(safeUrl(l.url))}" target="_blank" rel="noopener noreferrer">${esc(l.label)}</a>`).join(' · ');
@@ -138,7 +138,7 @@ function card(p) {
     <div class="posting-report" hidden><dl>
       ${row('근무·기관 위치', locationHtml(p))}
       ${row('수집처', `${esc(p.siteName)}${p.region ? ` · ${esc(p.region)}` : ''}`)}
-      ${row('구분', support ? '사업 안내 · 현재 모집 여부 미확인' : [esc(p.roleText || ''), review, p.relevanceTier === 'target' ? '목표 분야' : '인접 분야', p.lifecycleStatus === 'active_long' ? '장기 모집' : '', p.lifecycleStatus === 'rolling' ? '상시 모집' : ''].filter(Boolean).join(' · '))}
+      ${row('구분', support ? '사업 안내 · 현재 모집 여부 미확인' : [esc(p.roleText || ''), review, p.relevanceTier === 'target' ? '목표 분야' : '인접 분야', p.lifecycleStatus === 'active_long' ? '장기 모집' : '', p.lifecycleStatus === 'rolling' ? (/채용\s*시/.test(p.status || '') ? '채용 시까지 접수' : '상시 모집') : ''].filter(Boolean).join(' · '))}
       ${row('참여대상·자격', esc(p.eligibilityText || ''))}
       ${row('요약', esc(p.summary || ''))}
       ${row('사업 운영기간', p.programPeriodText ? `${esc(p.programPeriodText)} (접수기간 아님)` : '')}
