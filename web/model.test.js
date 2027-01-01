@@ -58,6 +58,8 @@ test('기관 유형은 소스가 아니라 공고의 기관으로 나눈다', ()
   assert.equal(type('건국대 입학처'), 'other');
   assert.equal(type('김포시청'), 'other');
   assert.equal(type('노원문화재단'), 'other');
+  // 제목에 기관이 없으면 상세의 부서·직무로 판단
+  assert.equal(institutionType({ organization: '안양문화예술재단', title: '2027년 제1회 기간제근로자 공개채용 공고', roleText: '박물관운영부 / 학예업무 지원' }), 'museum');
   // 재단·협회·지자체 부서가 올린 공고는 제목의 기관으로 판단
   assert.equal(type('해든뮤지움'), 'museum');
   assert.equal(type('경기문화재단', '2027년 실학박물관 편의시설 근로자 채용'), 'museum');

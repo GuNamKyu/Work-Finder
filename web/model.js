@@ -23,8 +23,8 @@ export function institutionType(p) {
   const org = String(p.organization || p.siteName || '').normalize('NFKC').trim();
   const direct = typeOfName(org);
   if (direct) return direct;
-  // 재단·협회·지자체가 소속·회원 기관 공고를 올린 경우 제목에 적힌 기관으로 판단한다
-  const title = String(p.title || '').normalize('NFKC');
+  // 재단·협회·지자체가 소속·회원 기관 공고를 올린 경우 제목과 상세의 부서·직무에 적힌 기관으로 판단한다
+  const title = `${p.title || ''} ${p.roleText || ''}`.normalize('NFKC');
   if (GALLERY.test(title)) return 'gallery';
   if (MUSEUM.test(title)) return 'museum';
   if (NATIONAL_BODIES.test(title)) return 'national';

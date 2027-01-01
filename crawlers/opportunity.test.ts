@@ -93,6 +93,13 @@ test("'뮤지엄'·'뮤지움' 표기도 박물관으로 보고, 비대상 직�
   }
 });
 
+test('제목이 일반적이어도 상세의 부서·직무가 박물관·학예면 목표 기회로 본다', () => {
+  const generic = { ...base, title: '2027년 제1회 기간제근로자 공개채용 공고', organization: '안양문화예술재단' };
+  assert.equal(enrichPosting({ ...generic, roleText: '박물관운영부 / 학예업무 지원' }, 'museum-or-kr').relevanceTier, 'target');
+  assert.equal(enrichPosting({ ...generic, roleText: '박물관운영부 / 환경미화' }, 'museum-or-kr').relevanceTier, 'adjacent');
+  assert.equal(enrichPosting(generic, 'museum-or-kr').relevanceTier, 'adjacent');
+});
+
 test('문화기관의 비대상 직무와 전형 후속 공지는 화면에서 제외한다', () => {
   const cleaner = enrichPosting({ ...base, title: '박물관 환경미화원 채용' }, 'museum');
   const result = enrichPosting({ ...base, title: '박물관 학예직 최종 합격자 발표' }, 'museum');

@@ -162,6 +162,12 @@ export function classifyRelevance(posting: JobPosting): {
     return { tier: 'low_relevance', visible: false, reasons: ['목표 분야 또는 수도권 인접 직무경험에 해당하지 않음'] };
   }
 
+  // 제목이 "기간제근로자 채용"처럼 일반적이어도 상세의 부서·직무가 목표 분야면 목표 기회다(예: 안양문화예술재단 박물관운영부 학예업무 지원).
+  const roleTargets = keywordHits(posting.roleText || '', TITLE_TARGET_KEYWORDS);
+  if (culturalOrganizations.length > 0 && roleTargets.length > 0 && keywordHits(posting.roleText || '', NON_TARGET_JOB_KEYWORDS).length === 0) {
+    return { tier: 'target', visible: true, reasons: [`목표 직무·분야(상세): ${roleTargets.slice(0, 3).join(', ')}`] };
+  }
+
   if (culturalOrganizations.length > 0) {
     return { tier: 'adjacent', visible: true, reasons: [`문화기관 공고: ${culturalOrganizations.slice(0, 2).join(', ')}`] };
   }
