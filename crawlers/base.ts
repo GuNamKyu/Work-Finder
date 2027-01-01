@@ -158,6 +158,17 @@ export function isNoiseOrganization(org: string): boolean {
   return NOISE_KEYWORDS.some(kw => containsNoiseKeyword(org, kw));
 }
 
+/** 기관 유형과 관계없이 반드시 수집하는 학예 직무(2027-01-01 사용자 지시): 학예·전시기획·유물/소장품 관리·문화유산·고고 조사 */
+const CURATORIAL_DUTY = /학예|큐레이터|레지스트라|전시\s*(?:및\s*\S+\s*)?(?:프로그램\s*)?기획|유물|소장품|수장고|고고|발굴\s*조사|문화유산|국가유산|문화재(?!단)|보존\s*(?:처리|과학)/;
+// 같은 낱말이 있어도 학예 직무 채용이 아닌 공고(강의, 전형 결과, 시설 직무 등)는 사용자가 정한 제외어를 그대로 적용한다
+const NOT_CURATORIAL = /강사|교수|교원|교사|합격|발표|결과|예정자|해설|임원|이사|위촉|휴관|입찰|용역|청원경찰|미화|청소|시설물|조리|운전|경비/;
+const HEAD_ONLY = /(?:센터|실|본부|관|팀|단)장/;
+export function isCuratorialDuty(posting: Pick<JobPosting, 'title' | 'roleText'>): boolean {
+  const title = (posting.title || '').normalize('NFKC');
+  if (NOT_CURATORIAL.test(title) || (HEAD_ONLY.test(title) && !title.includes(','))) return false;
+  return CURATORIAL_DUTY.test(`${title} ${(posting.roleText || '').normalize('NFKC')}`);
+}
+
 /** 박물관·미술관·뮤지엄과 제목의 학예연구 예외를 먼저 적용한 뒤 수동 제외어와 학습 제목 규칙을 평가한다. */
 export function passesExclusions(posting: JobPosting, postingType = posting.postingType || 'job', learnedRules = LEARNED_RULES): boolean {
   // 박물관 채용·경험은 사용자가 명시적으로 수집 대상으로 지정했으므로
@@ -173,6 +184,8 @@ export function passesExclusions(posting: JobPosting, postingType = posting.post
   // 학예연구사·학예연구관·학예연구직은 어느 기관이든 목표 직무다(2026-12-16 사용자 지시, 예: 소방청 학예연구사).
   // 본문에 스친 언급으로 넓어지지 않도록 제목만 본다. 합격자 발표 같은 후속 공지는 이후 관련성 판정에서 숨는다.
   if (/학예\s*연구/.test((posting.title || '').normalize('NFKC'))) return true;
+
+  if (postingType === 'job' && isCuratorialDuty(posting)) return true;
 
   return isJobPosting(posting.title) && !isNoiseOrganization(posting.organization)
     && !matchesRule({ ...posting, postingType }, learnedRules);

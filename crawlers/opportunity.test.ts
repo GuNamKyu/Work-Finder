@@ -100,6 +100,16 @@ test('제목이 일반적이어도 상세의 부서·직무가 박물관·학예
   assert.equal(enrichPosting(generic, 'museum-or-kr').relevanceTier, 'adjacent');
 });
 
+test('학예 직무면 기관 유형과 관계없이, 조사기관은 이름이 달라도 노출한다', () => {
+  const see = (title: string, organization: string, roleText?: string) => enrichPosting({ ...base, title, organization, roleText }, 'x').userVisible;
+  assert.equal(see('[김해시] 지방임기제공무원(시사편찬/문화유산) 임용시험 공고', '김해시'), true);
+  assert.equal(see('직원 채용 공고', '수원시청', '전시 및 교육 프로그램 기획운영'), true);
+  assert.equal(see('(재)한화문물연구원 채용공고', '(재)한화문물연구원'), true);
+  assert.equal(see('(재)두류문화연구원 채용공고', '(재)두류문화연구원'), true);
+  assert.equal(see('서초문화재단 직원 채용 임용예정자 공고', '서초문화재단'), false);
+  assert.equal(see('서대문자연사박물관 매력일자리사업 신규참여자 선발결과', '서대문자연사박물관'), false);
+});
+
 test('문화기관의 비대상 직무와 전형 후속 공지는 화면에서 제외한다', () => {
   const cleaner = enrichPosting({ ...base, title: '박물관 환경미화원 채용' }, 'museum');
   const result = enrichPosting({ ...base, title: '박물관 학예직 최종 합격자 발표' }, 'museum');

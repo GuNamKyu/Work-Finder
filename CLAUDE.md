@@ -49,6 +49,8 @@ export async function scrape(page: Page, config?: SiteConfig): Promise<JobPostin
 - `gongmuwon.ts`(국가공무원 채용시스템 경력경쟁채용)는 교차검증용 소스. 국가유산청·국립중앙박물관 등 기존 게시판에 있는 공고는 `secondaryDuplicates`로만 남고 빠진 공고만 추가된다. 같은 기관이 며칠 간격으로 비슷한 제목의 공고를 내므로 접수 마감일이 다르면 별개 공고로 본다(`DEADLINE_MUST_MATCH`)
 - 국가공무원 공채 연간 일정은 수집 소스가 아니라 `web/model.js`의 `EXAM_PLAN`에 한 해 치를 고정하고 스케줄러에 표시한다. 다음 해 일정 공고(11월쯤)나 변경 공고가 나오면 이 값만 바꾼다
 - 제목에 "학예연구"가 있는 공고는 박물관·미술관 예외처럼 제외어보다 우선해 수집한다(`base.ts`의 `passesExclusions`, 2026-12-16 사용자 지시)
+- 기관이 박물관이 아니어도 학예·전시기획·유물/소장품 관리·문화유산·고고 조사 직무면 제외어보다 우선해 수집·노출한다(`base.ts`의 `isCuratorialDuty`, 2027-01-01 사용자 지시)
+- 접수기간은 목록에 없으면 상세페이지 본문, 그래도 없으면 첨부 공고문 순으로 확인해 적는다(2027-01-01 사용자 지시)
 - 채용 화면의 기관 유형(박물관·미술관·조사기관·국가 기관·기타 기관)은 `web/model.js`의 `institutionType`이 공고별 기관명·제목으로 정한다
 - `saramin.ts`는 playMCP 사람인 도구 전용 소스(workfinder 실행에서 수집). `npm run crawl`에서는 사람인 페이지를 긁지 않고 실패로 남겨 이전 수집분을 보존
 - 수집 기간 규칙: 등록일이 한 달 넘게 지났거나 확인된 접수 마감이 지난 공고는 결과에 넣지 않는다(`resilience.ts`의 `isWithinCollectionWindow`, 결과 병합 `reconcileResults`에서 적용). 게시판에 남은 과거 공고도 이 규칙으로 빠진다

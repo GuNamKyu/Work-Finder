@@ -129,7 +129,7 @@ function card(p) {
     saved && p.userVisible === false && '현재 추천 대상에서 제외됨 · 사용자가 저장한 기록',
     learnedExcluded(p) && '숨김 학습 제외 문구에 일치 · 즐겨찾기 사본은 보존',
   ].filter(Boolean);
-  const period = support ? '접수기간 확인 전' : deadline ? `접수 ${esc(p.applicationStartAt || '시작일 미확인')} ~ ${esc(deadline)}` : '접수 마감일 미확인';
+  const period = support ? '접수기간 확인 전' : deadline ? `접수 ${esc(p.applicationStartAt || '시작일 미확인')} ~ ${esc(deadline)}` : /채용\s*시/.test(p.status || '') ? `접수 ${esc(p.applicationStartAt || '진행 중')} ~ 채용 시까지` : '접수 마감일 미확인';
   const activity = p.programStartAt ? ` · 활동 ${esc(p.programStartAt)} ~ ${esc(p.programEndAt || '종료일 미확인')}` : '';
   const row = (label, value) => value ? `<dt>${label}</dt><dd>${value}</dd>` : '';
   const links = (p.informationLinks || []).filter(l => safeUrl(l.url)).map(l => `<a href="${esc(safeUrl(l.url))}" target="_blank" rel="noopener noreferrer">${esc(l.label)}</a>`).join(' · ');

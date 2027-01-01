@@ -16,15 +16,15 @@ const GAP_KEYWORDS = ['소장품', '수장고', '등록', 'DB', '데이터베이
 const RELATED_KEYWORDS = ['문화', '역사', '교육', '해설', '조사', '연구', '콘텐츠', '행정'];
 const QUALITY_KEYWORDS = ['정규직', '무기계약', '경력인정', '멘토링', '실무', '프로젝트', '인턴', '일경험'];
 const NEGATIVE_KEYWORDS = ['운전원', '조리원', '미화', '시설관리', '경비', '청소'];
-const TITLE_TARGET_KEYWORDS = ['학예', '큐레이터', '박물관', '미술관', '뮤지엄', '뮤지움', '문화재', '국가유산', '자연유산', '문화예술', '문화관광', '유물', '소장품', '수장고', '전시', '아카이브', '기록관리', '고고', '민속', '정책연구'];
-const CULTURAL_ORG_KEYWORDS = ['박물관', '미술관', '뮤지엄', '뮤지움', '기념관', '문화재단', '문화원', '문화예술', '문화유산'];
+const TITLE_TARGET_KEYWORDS = ['학예', '큐레이터', '레지스트라', '문화유산', '박물관', '미술관', '뮤지엄', '뮤지움', '문화재', '국가유산', '자연유산', '문화예술', '문화관광', '유물', '소장품', '수장고', '전시', '아카이브', '기록관리', '고고', '민속', '정책연구'];
+const CULTURAL_ORG_KEYWORDS = ['박물관', '미술관', '뮤지엄', '뮤지움', '기념관', '전시관', '문화재단', '문화원', '문화예술', '문화유산', '문화연구원', '문물', '고고'];
 const NON_TARGET_JOB_KEYWORDS = ['운전원', '조리원', '조리사', '미화', '시설관리', '시설관리원', '경비', '청소원', '청소직', '청소업무', '환경미화'];
 const SCHOOL_KEYWORDS = ['학교', '교육청', '유치원', '초등학교', '중학교', '고등학교'];
 const TEACHER_KEYWORDS = ['기간제교사', '기간제교원', '교사', '교원', '담임', '교과전담'];
 const ADMIN_NOTICE_PATTERNS = [
   /최종\s*합격/, /서류(?:전형)?\s*(?:합격|결과)/, /면접(?:전형)?\s*(?:대상|결과|일정)/,
   /채용\s*(?:결과|합격자)/, /합격자\s*(?:발표|공고)/, /임용\s*(?:결과|후보)/,
-  /채용기준\s*사전\s*공개/, /채용.*(?:면접심사|대면심사)\s*공고/,
+  /선발\s*결과/, /임용\s*예정/, /심사\s*대상자/, /채용기준\s*사전\s*공개/, /채용.*(?:면접심사|대면심사)\s*공고/,
 ];
 const INELIGIBLE_TITLE_PATTERNS = [
   /(?:상임|대표|비상임)?\s*이사/, /본부장/, /관장/, /사장/, /임원/, /상임\s*감사/, /비상임\s*감사/,
@@ -135,7 +135,7 @@ export function classifyRelevance(posting: JobPosting): {
   if (ADMIN_NOTICE_PATTERNS.some(pattern => pattern.test(title))) {
     return { tier: 'administrative_notice', visible: false, reasons: ['채용 기회가 아닌 전형 결과·후속 공지'] };
   }
-  if (posting.postingType !== 'experience' && (!/채용|구인|임용|모집|인력|근로|직원|연구원|학예사/.test(title) || /참여\s*기관\s*모집|유아\s*교육|어린이\s*교육/.test(title))) {
+  if (posting.postingType !== 'experience' && (!/채용|구인|임용|모집|인력|근로|직원|연구원|학예사|임기제|기간제|공무직/.test(title) || /참여\s*기관\s*모집|유아\s*교육|어린이\s*교육/.test(title))) {
     return { tier: 'administrative_notice', visible: false, reasons: ['채용 모집이 아닌 전시·관람·교육 안내'] };
   }
 
@@ -164,7 +164,8 @@ export function classifyRelevance(posting: JobPosting): {
 
   // 제목이 "기간제근로자 채용"처럼 일반적이어도 상세의 부서·직무가 목표 분야면 목표 기회다(예: 안양문화예술재단 박물관운영부 학예업무 지원).
   const roleTargets = keywordHits(posting.roleText || '', TITLE_TARGET_KEYWORDS);
-  if (culturalOrganizations.length > 0 && roleTargets.length > 0 && keywordHits(posting.roleText || '', NON_TARGET_JOB_KEYWORDS).length === 0) {
+  const curatorialRole = /학예|큐레이터|전시.*기획|유물|소장품|수장고|고고|문화유산|국가유산/.test(posting.roleText || '');
+  if ((curatorialRole || (culturalOrganizations.length > 0 && roleTargets.length > 0)) && keywordHits(posting.roleText || '', NON_TARGET_JOB_KEYWORDS).length === 0) {
     return { tier: 'target', visible: true, reasons: [`목표 직무·분야(상세): ${roleTargets.slice(0, 3).join(', ')}`] };
   }
 
